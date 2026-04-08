@@ -1,0 +1,482 @@
+{
+  "program_id": "neuroscience-business-bs",
+  "program_name": "Bachelor of Science in Neuroscience - Business Option",
+  "program_url": "https://catalog.gatech.edu/programs/neuroscience-business-bs/",
+  "college": "College of Sciences",
+  "school": "Neuroscience Program",
+  "degree_type": "BS",
+  "total_hours": 122,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "OR",
+          "name": "Introduction to Computing",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 1301" } },
+            { "type": "COURSE", "course": { "code": "CS 1315" } },
+            { "type": "COURSE", "course": { "code": "CS 1371" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "OR",
+          "name": "Calculus",
+          "hours": 4,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1552" } },
+            { "type": "COURSE", "course": { "code": "MATH 1555" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "notes": "PHYS 2211 and PHYS 2212 are required for the Neuroscience degree and are strongly recommended as the 8h Lab Science courses here. If not used for Core IMPACTS, they are still required and may count toward Free Electives (footnote 1). MATH 1553 (2h) is the linear algebra baseline; MATH 1554 (4h) or MATH 1564 (4h) may substitute with the extra 2h applied to free electives (footnote 2).",
+      "requirements": [
+        {
+          "id": "lab-science",
+          "type": "CATEGORY",
+          "category_code": "LAB_SCIENCE",
+          "category_name": "Lab Science",
+          "hours_required": 8,
+          "footnote_refs": ["1"],
+          "notes": ["PHYS 2211 (4h) + PHYS 2212 (4h) are strongly recommended to satisfy this 8h requirement, as they are also required in Major Requirements. If other lab sciences are used here, PHYS 2211/2212 must still be taken and may count toward Free Electives."]
+        },
+        {
+          "id": "math-1551",
+          "type": "OR",
+          "name": "Differential Calculus",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1551" } },
+            { "type": "COURSE", "course": { "code": "MATH 1550" } }
+          ]
+        },
+        {
+          "id": "math-1553",
+          "type": "OR",
+          "name": "Linear Algebra",
+          "hours": 2,
+          "footnote_refs": ["2"],
+          "notes": ["MATH 1553 (2h) is the baseline. MATH 1554 (4h) or MATH 1564 (4h) may substitute; excess 2h applied to free electives. MATH 1553 or 1554 or 1564 is a prerequisite for NEUR 3002 (footnote 2)."],
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1553" } },
+            { "type": "COURSE", "course": { "code": "MATH 1554" } },
+            { "type": "COURSE", "course": { "code": "MATH 1564" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9,
+          "footnote_refs": ["3", "6"],
+          "notes": [
+            "PSYC 1101 is a prerequisite for NEUR 2001/NEUR 2010 and is recommended as one of the Social Sciences courses (footnote 3).",
+            "ECON 2106 (required for Business Option) satisfies 3h of this requirement (footnote 6)."
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "chem-1310",
+          "type": "OR",
+          "name": "General Chemistry",
+          "hours": 4,
+          "footnote_refs": ["4"],
+          "notes": ["CHEM 1211K may substitute for CHEM 1310. CHEM 1211K and CHEM 1212K are recommended for pre-health students."],
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 1310" } },
+            { "type": "COURSE", "course": { "code": "CHEM 1211K" } }
+          ]
+        },
+        {
+          "id": "chem-1315",
+          "type": "OR",
+          "name": "Organic Chemistry",
+          "hours": 3,
+          "footnote_refs": ["4"],
+          "notes": ["If CHEM 2311 is taken, both CHEM 2311 and CHEM 2312 or CHEM 2313 must be completed to satisfy prerequisites for CHEM 3511 (footnote 4)."],
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 1315" } },
+            { "type": "COURSE", "course": { "code": "CHEM 2311" } }
+          ]
+        },
+        {
+          "id": "bios-1107",
+          "type": "OR",
+          "name": "Biological Principles I",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "BIOS 1107" } },
+            { "type": "COURSE", "course": { "code": "BIOS 1207" } }
+          ]
+        },
+        {
+          "id": "bios-1107L",
+          "type": "OR",
+          "name": "Biological Principles Laboratory",
+          "hours": 1,
+          "children": [
+            { "type": "COURSE", "course": { "code": "BIOS 1107L" } },
+            { "type": "COURSE", "course": { "code": "BIOS 1207L" } }
+          ]
+        },
+        {
+          "id": "neur-2001",
+          "type": "OR",
+          "name": "Principles in Neuroscience",
+          "hours": 4,
+          "notes": ["NEUR 2001 (4h) or NEUR 2010 + NEUR 2010L combined (4h). PSYC 1101 is a prerequisite for these courses and is strongly recommended (footnote 3)."],
+          "children": [
+            { "type": "COURSE", "course": { "code": "NEUR 2001" } },
+            {
+              "type": "AND",
+              "children": [
+                { "type": "COURSE", "course": { "code": "NEUR 2010" } },
+                { "type": "COURSE", "course": { "code": "NEUR 2010L" } }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats",
+          "type": "OR",
+          "name": "Probability and Statistics",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "BIOS 4401" } },
+            { "type": "COURSE", "course": { "code": "BMED 2400" } },
+            { "type": "COURSE", "course": { "code": "ISYE 3770" } },
+            { "type": "COURSE", "course": { "code": "ECE 3077" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2020" } },
+            { "type": "COURSE", "course": { "code": "MATH 3215" } },
+            { "type": "COURSE", "course": { "code": "MATH 3225" } },
+            { "type": "COURSE", "course": { "code": "MATH 3670" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Major Requirements",
+      "section_hours": 30,
+      "notes": "PHYS 2211 and PHYS 2212 are required for the degree. They are strongly recommended as the TMS Lab Sciences (counted in TMS, 0h here). If not used for TMS, they may count toward Free Electives (footnote 1). Minimum Major GPA includes all required NRE and ME courses plus concentration courses.",
+      "requirements": [
+        {
+          "id": "phys-2211",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2211" },
+          "footnote_refs": ["1"],
+          "notes": ["Required degree course. Strongly recommended as one of the TMS Lab Sciences (already counted in TMS section). If not used for TMS, counts toward Free Electives. Hours = 0 in this section (counted in TMS)."]
+        },
+        {
+          "id": "phys-2212",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2212" },
+          "footnote_refs": ["1"],
+          "notes": ["Required degree course. Strongly recommended as one of the TMS Lab Sciences (already counted in TMS section). If not used for TMS, counts toward Free Electives. Hours = 0 in this section (counted in TMS)."]
+        },
+        {
+          "id": "neur-3001",
+          "type": "COURSE",
+          "course": { "code": "NEUR 3001" }
+        },
+        {
+          "id": "neur-3002",
+          "type": "COURSE",
+          "course": { "code": "NEUR 3002" }
+        },
+        {
+          "id": "neur-3003",
+          "type": "COURSE",
+          "course": { "code": "NEUR 3003" }
+        },
+        {
+          "id": "neur-3010",
+          "type": "COURSE",
+          "course": { "code": "NEUR 3010" }
+        },
+        {
+          "id": "chem-3511",
+          "type": "OR",
+          "name": "Biochemistry",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 3511" } },
+            { "type": "COURSE", "course": { "code": "CHEM 3521" } }
+          ]
+        },
+        {
+          "id": "depth-research-constraint",
+          "type": "OR",
+          "name": "Research-Based Elective (required within Depth Electives)",
+          "hours": 0,
+          "footnote_refs": ["5"],
+          "notes": [
+            "At least one research-based elective (NEUR 4001 or NEUR 4601) must be included within the 15h Neuroscience Depth Electives. Hours credited toward depth-pool requirement below (0h counted separately here).",
+            "NEUR Thesis Option: requires at least 5 additional research hours (NEUR 2698, NEUR 2699, NEUR 4698, or NEUR 4699), LMC 4701 (1h), and LMC 4702 (1h; applied to Free Electives). A research proposal and thesis/report are also required (footnote 5)."
+          ],
+          "children": [
+            { "type": "COURSE", "course": { "code": "NEUR 4001" } },
+            { "type": "COURSE", "course": { "code": "NEUR 4601" } }
+          ]
+        },
+        {
+          "id": "depth-pool",
+          "type": "SELECT_HOURS",
+          "name": "Neuroscience Depth Electives",
+          "hours_required": 15,
+          "footnote_refs": ["5"],
+          "notes": [
+            "Must include at least one research-based elective (NEUR 4001 or NEUR 4601); see depth-research-constraint above.",
+            "Catalog guidance: 1 research elective (~4h) + 11h of additional electives = 15h total.",
+            "Eligible courses: BIOS 2600, BIOS 2610, BIOS 3450, BIOS 3451, BIOS 3753, BIOS 3754, BIOS 3755, BIOS 3756, BIOS 4200, BIOS 4238, BIOS 4400, BIOS 4464, BIOS 4471, BIOS 4480, BIOS 4651, BIOS 4746, CHEM 3522, CHEM 4803, MATH 4803, NEUR 2699, NEUR 2803, NEUR 3231, NEUR 3803, NEUR 4001, NEUR 4100, NEUR 4200, NEUR 4238, NEUR 4300, NEUR 4400, NEUR 4601, NEUR 4696, NEUR 4697, NEUR 4699, NEUR 4740, NEUR 4803, PHYS 3250, PHYS 4251, PSYC 2015, PSYC 2103, PSYC 2230, PSYC 3012, PSYC 3040, PSYC 4011, PSYC 4041, PSYC 4090, PSYC 4100, PSYC 4745, PSYC 4803."
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Breadth Electives",
+      "section_hours": 15,
+      "requirements": [
+        {
+          "id": "breadth-electives",
+          "type": "SELECT_HOURS",
+          "name": "Breadth Electives",
+          "hours_required": 15,
+          "notes": [
+            "15 credit hours of approved elective courses outside the Neuroscience depth curriculum.",
+            "Consult your academic advisor for the approved breadth elective course list for the Business Option."
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Business Option",
+      "section_hours": 12,
+      "notes": "ECON 2106 is required for the Business Option and also satisfies 3h of Core IMPACTS Social Sciences (footnote 6). Not counted in section_hours (credited to SS).",
+      "requirements": [
+        {
+          "id": "econ-2106",
+          "type": "COURSE",
+          "course": { "code": "ECON 2106" },
+          "footnote_refs": ["6"],
+          "notes": ["Cross-fulfills 3h of Core IMPACTS Social Sciences (footnote 6). Not counted in section_hours."]
+        },
+        {
+          "id": "acct-2101",
+          "type": "OR",
+          "name": "Accounting",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "ACCT 2101" } },
+            { "type": "COURSE", "course": { "code": "MGT 3000" } }
+          ]
+        },
+        {
+          "id": "business-option-select-one",
+          "type": "SELECT_N",
+          "name": "Business Option — select one",
+          "count": 1,
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "course": { "code": "MGT 3101" } },
+            { "type": "COURSE", "course": { "code": "MGT 3150" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2220" } }
+          ]
+        },
+        {
+          "id": "business-option-select-two",
+          "type": "SELECT_N",
+          "name": "Business Option — select two",
+          "count": 2,
+          "hours": 6,
+          "options": [
+            { "type": "COURSE", "course": { "code": "MGT 3062" } },
+            { "type": "COURSE", "course": { "code": "MGT 3078" } },
+            { "type": "COURSE", "course": { "code": "MGT 3300" } },
+            { "type": "COURSE", "course": { "code": "MGT 3660" } },
+            { "type": "COURSE", "course": { "code": "MGT 4015" } },
+            { "type": "COURSE", "course": { "code": "MGT 4026" } },
+            { "type": "COURSE", "course": { "code": "MGT 4029" } },
+            { "type": "COURSE", "course": { "code": "MGT 4030" } },
+            { "type": "COURSE", "course": { "code": "MGT 4190" } },
+            { "type": "COURSE", "course": { "code": "MGT 4191" } },
+            { "type": "COURSE", "course": { "code": "MGT 4192" } },
+            { "type": "COURSE", "course": { "code": "MGT 4193" } },
+            { "type": "COURSE", "course": { "code": "MGT 4194" } },
+            { "type": "COURSE", "course": { "code": "MGT 4303" } },
+            { "type": "COURSE", "course": { "code": "MGT 4304" } },
+            { "type": "COURSE", "course": { "code": "MGT 4307" } },
+            { "type": "COURSE", "course": { "code": "MGT 4335" } },
+            { "type": "COURSE", "course": { "code": "MGT 4610" } },
+            { "type": "COURSE", "course": { "code": "MGT 4670" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Free Electives",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "free-electives",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives",
+          "hours_required": 2,
+          "pass_fail_allowed": true,
+          "notes": [
+            "If MATH 1554 or MATH 1564 is taken (4h) instead of MATH 1553 (2h), the extra 2h are applied here (footnote 2).",
+            "If PHYS 2211 and PHYS 2212 are not used as TMS Lab Sciences, they may count toward Free Electives (footnote 1).",
+            "NEUR Thesis Option: LMC 4702 (1h) is applied to Free Electives (footnote 5)."
+          ]
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "pass_fail_sections": ["Free Electives"],
+    "notes": [
+      "Pass-fail grading is permitted for Free Electives only. All required courses must be taken for a letter grade.",
+      "PHYS 2211 and PHYS 2212 are strongly recommended as TMS Lab Sciences (8h). They are required for the degree regardless (footnote 1).",
+      "ECON 2106 (Business Option) cross-fulfills 3h of Core IMPACTS Social Sciences (footnote 6).",
+      "MATH 1553 or 1554 or 1564 is a prerequisite for NEUR 3002 (footnote 2).",
+      "PSYC 1101 is a prerequisite for NEUR 2001/NEUR 2010 and is strongly recommended as a Social Sciences course (footnote 3).",
+      "CHEM 2311 + CHEM 2312 or CHEM 2313 must both be completed to fulfill prerequisites for CHEM 3511 if taken in place of CHEM 1315 (footnote 4).",
+      "Depth Electives: at least one research-based elective (NEUR 4001 or NEUR 4601) must be included in the 15h."
+    ]
+  },
+
+  "conditional_rules": [
+    {
+      "id": "econ-fulfills-ss",
+      "description": "ECON 2106 (Business Option requirement) satisfies 3h of Core IMPACTS Social Sciences.",
+      "type": "CROSS_FULFILLMENT",
+      "source_section": "Business Option",
+      "source_requirement_id": "econ-2106",
+      "target_section": "Core IMPACTS - Social Sciences",
+      "hours": 3
+    },
+    {
+      "id": "phys-fulfills-tms",
+      "description": "PHYS 2211 and PHYS 2212 (Major Requirements) are strongly recommended as the TMS Lab Sciences.",
+      "type": "CROSS_FULFILLMENT",
+      "source_section": "Major Requirements",
+      "source_requirement_ids": ["phys-2211", "phys-2212"],
+      "target_section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "hours": 8
+    }
+  ],
+
+  "footnotes": {
+    "1": "PHYS 2211 and PHYS 2212 are Neuroscience degree requirements and serve as prerequisites for other required courses. It is highly recommended that students complete these courses as the Lab Sciences for Core IMPACTS TMS. If they are not taken as Core IMPACTS courses, they are still required and must be taken for a letter grade and may count toward Free Electives.",
+    "2": "MATH 1553 or MATH 1554 or MATH 1564 is a prerequisite for NEUR 3002. MATH 1553 (2 cr.) is preferred but MATH 1554 (Linear Algebra, 4 cr.) or MATH 1564 (Linear Algebra with Vector Spaces, 4 cr.) can satisfy this requirement, with the excess 2 cr. applied to Free Electives.",
+    "3": "PSYC 1101 is a prerequisite for NEUR 2001/NEUR 2010, a major required course. It is recommended that students take PSYC 1101 as one of their Social Sciences courses.",
+    "4": "Both CHEM 2311 and CHEM 2312 or CHEM 2313 must be completed to fulfill the prerequisite requirements for CHEM 3511 (if CHEM 2311 is taken instead of CHEM 1315).",
+    "5": "The Research Option (NEUR Thesis Option) requires at least 5 additional hours of research (NEUR 2698, NEUR 2699, NEUR 4698, or NEUR 4699), LMC 4701 (1 credit), and LMC 4702 (1 credit; applied to Free Electives). A research proposal and thesis/report is also required to complete the Research Option.",
+    "6": "ECON 2106 is required for the Business Option. ECON 2106 will also fulfill 3 hours of Social Sciences hours."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/neuroscience-business-bs/",
+    "catalog_notes": "First Neuroscience program file. Total hours = 122. College of Sciences. IP = CS 1301 OR CS 1315 OR CS 1371 (three options). MQ = MATH 1552 OR MATH 1555 (Calculus for Life Sciences, unusual for GT programs). TMS Lab Science = 8h (PHYS 2211+2212 recommended). FoS = 18h (CHEM 1310=4 + CHEM 1315=3 + BIOS 1107=3 + BIOS 1107L=1 + NEUR 2001=4 + Stats=3). Major Req = 30h: PHYS 2211+2212 at 0h (counted in TMS) + NEUR 3001/3002/3003/3010 + CHEM 3511 (5×3=15h) + research constraint (0h) + depth pool (15h). Breadth Electives = 15h (no catalog course list provided). Business Option = 12h: ECON 2106 at 0h (→SS) + ACCT 2101 + select-one + select-two. FE = 2h. NEUR 2001 OR NEUR 2010+2010L modeled as OR with AND child. Section sums: 2+3+4+6+3+6+12+9+18+30+15+12+2 = 122."
+  }
+}

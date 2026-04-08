@@ -1,0 +1,525 @@
+{
+  "program_id": "industrial-engineering-analytics-data-science-bs",
+  "program_name": "Bachelor of Science in Industrial Engineering - Analytics and Data Science",
+  "program_url": "https://catalog.gatech.edu/programs/industrial-engineering-analytics-data-science-bs/",
+  "college": "College of Engineering",
+  "school": "H. Milton Stewart School of Industrial and Systems Engineering",
+  "degree_type": "BS",
+  "total_hours": 128,
+  "catalog_year": "2025-2026",
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "COURSE",
+          "course": { "code": "CS 1301" }
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "phys-2211",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2211" }
+        },
+        {
+          "id": "phys-2212",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2212" }
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "math-1553",
+          "type": "COURSE",
+          "course": { "code": "MATH 1553" },
+          "min_grade": "C",
+          "footnote_refs": ["1", "2"]
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "notes": "One economics course (ECON 2100, 2101, 2105, or 2106) is required and satisfies 3 of the 9 Social Sciences credit hours (footnote 12). PSYC 1101 (strongly recommended for the Ethics requirement) also satisfies 3 hours of Social Sciences (footnote 4).",
+      "requirements": [
+        {
+          "id": "economics-requirement",
+          "type": "OR",
+          "name": "Economics Requirement",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "ECON 2100" } },
+            { "type": "COURSE", "course": { "code": "ECON 2101" } },
+            { "type": "COURSE", "course": { "code": "ECON 2105" } },
+            { "type": "COURSE", "course": { "code": "ECON 2106" } }
+          ],
+          "footnote_refs": ["12"]
+        },
+        {
+          "id": "social-sciences-remaining",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 6
+        }
+      ]
+    },
+    {
+      "section": "Field of Study",
+      "section_hours": 17,
+      "notes": "Alternate math path (footnote 2): MATH 1554 (4 hrs) + MATH 2550 (2 hrs) may substitute for MATH 1553 + MATH 2551; 2 hrs from MATH 1554 may be credited to Field of Study, giving 19 Field of Study hours. Only one EAS course may be used toward ISYE Lab Science requirements across both Field of Study and Concentration lab science slots (footnote 3).",
+      "requirements": [
+        {
+          "id": "cs-2316",
+          "type": "COURSE",
+          "course": { "code": "CS 2316" }
+        },
+        {
+          "id": "math-multivariable",
+          "type": "OR",
+          "name": "Multivariable Calculus",
+          "hours": 4,
+          "min_grade": "C",
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 2551" } },
+            { "type": "COURSE", "course": { "code": "MATH 2550" } },
+            { "type": "COURSE", "course": { "code": "MATH 2561" } }
+          ],
+          "footnote_refs": ["1", "2"]
+        },
+        {
+          "id": "accounting",
+          "type": "OR",
+          "name": "Accounting",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "ACCT 2101" } },
+            { "type": "COURSE", "course": { "code": "MGT 3000" } }
+          ]
+        },
+        {
+          "id": "isye-2027",
+          "type": "COURSE",
+          "course": { "code": "ISYE 2027" }
+        },
+        {
+          "id": "fos-lab-science",
+          "type": "SELECT_HOURS",
+          "name": "Lab Science",
+          "hours_required": 4,
+          "notes": ["Any approved laboratory science course (4 credit hours). Only one EAS course may be used toward ISYE Lab Science requirements across both Field of Study and Concentration lab science slots combined (footnote 3)."],
+          "footnote_refs": ["3"]
+        }
+      ]
+    },
+    {
+      "section": "Major Requirements",
+      "section_hours": 23,
+      "notes": "Economics Requirement (footnote 12) is satisfied within the Social Sciences section. Ethics Requirement (footnote 4): PSYC 1101 is strongly recommended and satisfies the Ethics requirement while also counting toward Social Sciences hours. Environmental Requirement (footnote 5): students must complete one qualifying environmental course; qualifying courses may count toward Engineering Electives, Concentration Breadth Electives, Lab Science, or Free Electives. Students must achieve a minimum GPA of 2.0 in BSIE Major Requirements to graduate.",
+      "requirements": [
+        {
+          "id": "ethics-requirement",
+          "type": "SELECT_HOURS",
+          "name": "Ethics Requirement",
+          "hours_required": 0,
+          "notes": ["Required constraint: student must complete one Ethics-qualifying course. PSYC 1101 is strongly recommended and counts toward Social Sciences. See footnote 4 for guidance."],
+          "options": [
+            { "type": "COURSE", "course": { "code": "PSYC 1101" } }
+          ],
+          "footnote_refs": ["4"]
+        },
+        {
+          "id": "environmental-requirement",
+          "type": "SELECT_HOURS",
+          "name": "Environmental Requirement",
+          "hours_required": 0,
+          "notes": ["Required constraint: student must complete one course satisfying the Environmental requirement. Qualifying courses count toward Engineering Electives, Concentration Breadth Electives, Lab Science (FoS or Concentration), or Free Electives depending on course chosen. See footnote 5 for the full list of qualifying courses."],
+          "options": [
+            { "type": "COURSE", "course": { "code": "BIOS 1107" } },
+            { "type": "COURSE", "course": { "code": "BIOS 2300" } },
+            { "type": "COURSE", "course": { "code": "CEE 2300" } },
+            { "type": "COURSE", "course": { "code": "CEE 4300" } },
+            { "type": "COURSE", "course": { "code": "EAS 1600" } },
+            { "type": "COURSE", "course": { "code": "EAS 1601" } },
+            { "type": "COURSE", "course": { "code": "EAS 2600" } },
+            { "type": "COURSE", "course": { "code": "EAS 2750" } },
+            { "type": "COURSE", "course": { "code": "EAS 3110" } },
+            { "type": "COURSE", "course": { "code": "EAS 4480" } },
+            { "type": "COURSE", "course": { "code": "ECON 4440" } },
+            { "type": "COURSE", "course": { "code": "ISYE 4501" } },
+            { "type": "COURSE", "course": { "code": "SLS 3120" } },
+            { "type": "COURSE", "course": { "code": "PHYS 2750" } }
+          ],
+          "footnote_refs": ["5"]
+        },
+        {
+          "id": "cs-4400",
+          "type": "COURSE",
+          "course": { "code": "CS 4400" }
+        },
+        {
+          "id": "isye-3030",
+          "type": "COURSE",
+          "course": { "code": "ISYE 3030" }
+        },
+        {
+          "id": "isye-3025",
+          "type": "COURSE",
+          "course": { "code": "ISYE 3025" }
+        },
+        {
+          "id": "isye-3044",
+          "type": "COURSE",
+          "course": { "code": "ISYE 3044" }
+        },
+        {
+          "id": "isye-3133",
+          "type": "COURSE",
+          "course": { "code": "ISYE 3133" }
+        },
+        {
+          "id": "isye-3232",
+          "type": "COURSE",
+          "course": { "code": "ISYE 3232" }
+        },
+        {
+          "id": "isye-4031",
+          "type": "COURSE",
+          "course": { "code": "ISYE 4031" }
+        },
+        {
+          "id": "isye-4106",
+          "type": "COURSE",
+          "course": { "code": "ISYE 4106" }
+        }
+      ]
+    },
+    {
+      "section": "Engineering Electives",
+      "section_hours": 9,
+      "notes": "At least 9 credit hours total. 3 hours must come from the ECE requirement (ECE 2020, ECE 2026, or ECE 3710+3741). Remaining 6 hours from Group 1 and/or Group 2: at least 2 hours from Group 1, at most 4 hours from Group 2 (footnote 8). At most one computing course (CS or CX) across all engineering electives (footnote 7). Students must complete courses from at least two different eligible engineering elective subjects (footnote 6). Excess credits may count toward Free Electives.",
+      "requirements": [
+        {
+          "id": "ece-requirement",
+          "type": "OR",
+          "name": "ECE Requirement (Select One)",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "ECE 2020" } },
+            { "type": "COURSE", "course": { "code": "ECE 2026" } },
+            {
+              "type": "AND",
+              "children": [
+                { "type": "COURSE", "course": { "code": "ECE 3710" } },
+                { "type": "COURSE", "course": { "code": "ECE 3741" } }
+              ]
+            }
+          ],
+          "footnote_refs": ["6"]
+        },
+        {
+          "id": "group-1-2-electives",
+          "type": "SELECT_HOURS",
+          "name": "Engineering Electives Group 1 and Group 2",
+          "hours_required": 6,
+          "notes": [
+            "Group 1 courses: AE 2220, AE 3450, BMED 3100, CHBE 2100, CHBE 2110, CHBE 4763, CHBE 4764, COE 2001, COE 3001, CEE 2040, CEE 2300, CEE 3010, CEE 4100, CEE 4300, CEE 4600, CS 2110, CS 4641, CX 4010, CX 4240, CX 4242, ECE 2020, ECE 2026, ECE 2040, ECE 3710, ECE 3741, ECE 4606, ME 2202, ME 3322, ME 3720, MSE 2001, MSE 3012, MSE 3015, NRE 3301.",
+            "Group 2 courses: AE 4370, AE 4701, AE 4793, ARCH 6271, BIOS 2400, BIOS 4740, BMED 2300, BMED 3400, BMED 4751, CHBE 4793, COE 3002, CEE 4225, CEE 4330, CEE 4793, CP 4310, CP 4510, ECE 2031, ECE 4755, ME 2110, ME 3057, ME 4740, ME 4793, MSE 2021, MSE 3720, MSE 4751, MSE 4755, MSE 4793.",
+            "Minimum 2 hrs from Group 1; maximum 4 hrs from Group 2. At most 1 computing (CS or CX) course total across engineering electives."
+          ],
+          "options": [
+            { "type": "COURSE", "course": { "code": "AE 2220" } },
+            { "type": "COURSE", "course": { "code": "AE 3450" } },
+            { "type": "COURSE", "course": { "code": "BMED 3100" } },
+            { "type": "COURSE", "course": { "code": "CHBE 2100" } },
+            { "type": "COURSE", "course": { "code": "CHBE 2110" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4763" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4764" } },
+            { "type": "COURSE", "course": { "code": "COE 2001" } },
+            { "type": "COURSE", "course": { "code": "COE 3001" } },
+            { "type": "COURSE", "course": { "code": "CEE 2040" } },
+            { "type": "COURSE", "course": { "code": "CEE 2300" } },
+            { "type": "COURSE", "course": { "code": "CEE 3010" } },
+            { "type": "COURSE", "course": { "code": "CEE 4100" } },
+            { "type": "COURSE", "course": { "code": "CEE 4300" } },
+            { "type": "COURSE", "course": { "code": "CEE 4600" } },
+            { "type": "COURSE", "course": { "code": "CS 2110" } },
+            { "type": "COURSE", "course": { "code": "CS 4641" } },
+            { "type": "COURSE", "course": { "code": "CX 4010" } },
+            { "type": "COURSE", "course": { "code": "CX 4240" } },
+            { "type": "COURSE", "course": { "code": "CX 4242" } },
+            { "type": "COURSE", "course": { "code": "ECE 2020" } },
+            { "type": "COURSE", "course": { "code": "ECE 2026" } },
+            { "type": "COURSE", "course": { "code": "ECE 2040" } },
+            { "type": "COURSE", "course": { "code": "ECE 3710" } },
+            { "type": "COURSE", "course": { "code": "ECE 3741" } },
+            { "type": "COURSE", "course": { "code": "ECE 4606" } },
+            { "type": "COURSE", "course": { "code": "ME 2202" } },
+            { "type": "COURSE", "course": { "code": "ME 3322" } },
+            { "type": "COURSE", "course": { "code": "ME 3720" } },
+            { "type": "COURSE", "course": { "code": "MSE 2001" } },
+            { "type": "COURSE", "course": { "code": "MSE 3012" } },
+            { "type": "COURSE", "course": { "code": "MSE 3015" } },
+            { "type": "COURSE", "course": { "code": "NRE 3301" } },
+            { "type": "COURSE", "course": { "code": "AE 4370" } },
+            { "type": "COURSE", "course": { "code": "AE 4701" } },
+            { "type": "COURSE", "course": { "code": "AE 4793" } },
+            { "type": "COURSE", "course": { "code": "ARCH 6271" } },
+            { "type": "COURSE", "course": { "code": "BIOS 2400" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4740" } },
+            { "type": "COURSE", "course": { "code": "BMED 2300" } },
+            { "type": "COURSE", "course": { "code": "BMED 3400" } },
+            { "type": "COURSE", "course": { "code": "BMED 4751" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4793" } },
+            { "type": "COURSE", "course": { "code": "COE 3002" } },
+            { "type": "COURSE", "course": { "code": "CEE 4225" } },
+            { "type": "COURSE", "course": { "code": "CEE 4330" } },
+            { "type": "COURSE", "course": { "code": "CEE 4793" } },
+            { "type": "COURSE", "course": { "code": "CP 4310" } },
+            { "type": "COURSE", "course": { "code": "CP 4510" } },
+            { "type": "COURSE", "course": { "code": "ECE 2031" } },
+            { "type": "COURSE", "course": { "code": "ECE 4755" } },
+            { "type": "COURSE", "course": { "code": "ME 2110" } },
+            { "type": "COURSE", "course": { "code": "ME 3057" } },
+            { "type": "COURSE", "course": { "code": "ME 4740" } },
+            { "type": "COURSE", "course": { "code": "ME 4793" } },
+            { "type": "COURSE", "course": { "code": "MSE 2021" } },
+            { "type": "COURSE", "course": { "code": "MSE 3720" } },
+            { "type": "COURSE", "course": { "code": "MSE 4751" } },
+            { "type": "COURSE", "course": { "code": "MSE 4755" } },
+            { "type": "COURSE", "course": { "code": "MSE 4793" } }
+          ],
+          "constraints": {
+            "min_hours_group_1": 2,
+            "max_hours_group_2": 4,
+            "max_computing_courses": 1,
+            "notes": "At least 2 credit hours must come from Group 1. At most 4 credit hours may come from Group 2. At most 1 computing course (CS or CX prefix, including cross-listed courses) allowed across all engineering electives. VIP courses (Group 2) require ISyE Associate Undergraduate Chair approval; at least 3 but no more than 4 VIP credits may count (footnote 9)."
+          },
+          "footnote_refs": ["6", "7", "8", "9"]
+        }
+      ]
+    },
+    {
+      "section": "Analytics and Data Science Concentration",
+      "section_hours": 23,
+      "notes": "Students must complete five concentration courses: one from Group A, two from Group B, and two from the Analytics Breadth Electives. At least four of the five concentration courses must be ISYE courses (footnote 10). If ISYE 3106 is selected as a breadth elective, it must be completed before ISYE 4106 Senior Design. A course counted toward Engineering Electives may not also count toward Concentration requirements.",
+      "requirements": [
+        {
+          "id": "math-2603",
+          "type": "COURSE",
+          "course": { "code": "MATH 2603" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "concentration-lab-science",
+          "type": "SELECT_HOURS",
+          "name": "Lab Science",
+          "hours_required": 4,
+          "notes": ["Any approved laboratory science course (4 credit hours). Only one EAS course may be used toward ISYE Lab Science requirements across both Field of Study and Concentration lab science slots combined (footnote 3)."],
+          "footnote_refs": ["3"]
+        },
+        {
+          "id": "concentration-group-a",
+          "type": "SELECT_N",
+          "name": "Group A (Select One)",
+          "count": 1,
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "course": { "code": "ISYE 4133" } },
+            { "type": "COURSE", "course": { "code": "ISYE 4232" } },
+            { "type": "COURSE", "course": { "code": "ISYE 4045" } },
+            { "type": "COURSE", "course": { "code": "ISYE 4134" } }
+          ],
+          "footnote_refs": ["10"]
+        },
+        {
+          "id": "concentration-group-b",
+          "type": "SELECT_N",
+          "name": "Group B (Select Two)",
+          "count": 2,
+          "hours": 6,
+          "notes": ["CS 4641 and ISYE 4803 (Intro to Machine Learning) are alternatives; only one may be selected to satisfy a single Group B slot. At least 4 of the 5 total concentration courses must be ISYE courses (footnote 10)."],
+          "options": [
+            { "type": "COURSE", "course": { "code": "ISYE 4034" } },
+            { "type": "COURSE", "course": { "code": "CX 4240" } },
+            { "type": "COURSE", "course": { "code": "ISYE 4803", "name": "Intro to Machine Learning" } },
+            { "type": "COURSE", "course": { "code": "CS 4641" } },
+            { "type": "COURSE", "course": { "code": "ISYE 4803", "name": "On-Line Learning and Decision Making" } },
+            { "type": "COURSE", "course": { "code": "ISYE 4803", "name": "Nonlin Opt: App to ML&Eng" } },
+            { "type": "COURSE", "course": { "code": "ISYE 4803", "name": "Foundations of Modern Data Sci" } }
+          ],
+          "footnote_refs": ["10"]
+        },
+        {
+          "id": "analytics-breadth-electives",
+          "type": "SELECT_N",
+          "name": "Analytics Breadth Electives (Select Two)",
+          "count": 2,
+          "hours": 6,
+          "notes": ["At least 4 of the 5 total concentration courses must be ISYE courses (footnote 10). If ISYE 3106 is selected, it must be taken before ISYE 4106 Senior Design."],
+          "options": [
+            { "type": "COURSE", "course": { "code": "ECON 3150" } },
+            { "type": "COURSE", "course": { "code": "ECON 4340" } },
+            { "type": "COURSE", "course": { "code": "ECON 4350" } },
+            { "type": "COURSE", "course": { "code": "ISYE 3039" } },
+            { "type": "COURSE", "course": { "code": "ISYE 3103" } },
+            { "type": "COURSE", "course": { "code": "ISYE 3104" } },
+            { "type": "COURSE", "course": { "code": "ISYE 3106" } },
+            { "type": "COURSE", "course": { "code": "ISYE 4111" } },
+            { "type": "COURSE", "course": { "code": "ISYE 4301" } },
+            { "type": "COURSE", "course": { "code": "ISYE 4311" } },
+            { "type": "COURSE", "course": { "code": "ISYE 4803", "name": "Advanced Manufacturing" } },
+            { "type": "COURSE", "course": { "code": "ISYE 4803", "name": "Design of Experiments" } },
+            { "type": "COURSE", "course": { "code": "ISYE 4803", "name": "Facility Layout and Warehousing" } },
+            { "type": "COURSE", "course": { "code": "ISYE 4803", "name": "Health Systems Engineering" } },
+            { "type": "COURSE", "course": { "code": "ISYE 4803", "name": "Reliability Engineering" } },
+            { "type": "COURSE", "course": { "code": "ISYE 4803", "name": "Systems Design for IEs" } },
+            { "type": "COURSE", "course": { "code": "MATH 4262" } },
+            { "type": "COURSE", "course": { "code": "MGT 3078" } }
+          ],
+          "footnote_refs": ["10"]
+        }
+      ]
+    },
+    {
+      "section": "Free Electives",
+      "section_hours": 11,
+      "notes": "Pass-fail grading allowed only for Free Electives. Engineering elective credits in excess of the required 9 hours may count toward Free Electives. MATH 1113, MGT 2250, ISYE 3770, and PHYS 2XXX (AP credit) are not allowed.",
+      "requirements": [
+        {
+          "id": "free-electives",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives",
+          "hours_required": 11,
+          "pass_fail_allowed": true,
+          "options": [],
+          "constraints": {
+            "notes": "Pass-fail grading permitted. MATH 1113, MGT 2250, ISYE 3770, and PHYS 2XXX (AP credit) not allowed."
+          },
+          "footnote_refs": ["11"]
+        }
+      ]
+    }
+  ],
+  "global_constraints": {
+    "max_hours_pass_fail": 11,
+    "notes": [
+      "Pass-fail grading is allowed only for Free Electives.",
+      "Students must earn a minimum grade of C in all required MATH courses in the BSIE curriculum (footnote 1): MATH 1552, MATH 1551, MATH 1553, multivariable calculus, and MATH 2603.",
+      "Students must achieve a minimum GPA of 2.0 in the BSIE Major Requirements to graduate.",
+      "Economics Requirement (footnote 12): one of ECON 2100, 2101, 2105, or 2106 is required and satisfies 3 hours of Social Sciences.",
+      "Ethics Requirement (footnote 4): PSYC 1101 is strongly recommended; satisfies Ethics and counts toward Social Sciences. The hours count in Social Sciences, not as additional credit.",
+      "Environmental Requirement (footnote 5): one qualifying course required; hours count toward Engineering Electives, Concentration Breadth, Lab Science, or Free Electives. Qualifying courses: BIOS 1107+1107L, BIOS 2300, CEE 2300, CEE 4300, EAS 1600, EAS 1601, EAS 2600, EAS 2750, EAS 3110, EAS 4480, ECON 4440, ISYE 4803 'Energy and Environmental Analysis', ISYE 4501, SLS 3120, PHYS 2750.",
+      "Only one EAS course may satisfy ISYE Lab Science requirements across both Field of Study and Concentration lab science slots (footnote 3).",
+      "Engineering elective constraints (footnote 6-9): at least 9 total credit hours; 3 must be ECE (ECE 2020, ECE 2026, or ECE 3710+3741); remaining 6 must include at least 2 hrs from Group 1 and at most 4 hrs from Group 2; at most 1 computing (CS/CX) course; must span at least 2 different subjects; excess credits count as free electives.",
+      "Concentration constraint (footnote 10): of the 5 required concentration courses (1 Group A + 2 Group B + 2 Breadth), at least 4 must be ISYE courses.",
+      "A course may not simultaneously satisfy both Engineering Elective and Concentration requirements.",
+      "CS 4641 and ISYE 4803 (Intro to Machine Learning) are alternatives within Group B; only one may satisfy a single Group B slot.",
+      "Free elective exclusions (footnote 11): MATH 1113, MGT 2250, ISYE 3770, and PHYS 2XXX (AP credit) not allowed."
+    ],
+    "excluded_courses": ["MATH 1113", "MGT 2250", "ISYE 3770"]
+  },
+  "conditional_rules": [],
+  "footnotes": {
+    "1": "Students must earn a C or better in all required MATH courses in the BSIE curriculum.",
+    "2": "Students may also complete MATH 1554 and MATH 2550 to satisfy math requirements. If the MATH 1554/MATH 2550 combination is taken, two hours from MATH 1554 may be credited to Field of Study, giving 19 Field of Study hours.",
+    "3": "Only one EAS course can be used toward ISYE Lab Science requirements (Field of Study and Concentration lab science slots combined).",
+    "4": "It is strongly recommended that students complete PSYC 1101 to satisfy the Ethics requirement. PSYC 1101 also satisfies 3 hours of Core IMPACTS Social Sciences.",
+    "5": "Students must choose one of the following to meet the Environmental requirement: BIOS 1107 and BIOS 1107L, BIOS 2300, CEE 2300, CEE 4300, EAS 1600, EAS 1601, EAS 2600, EAS 2750, EAS 3110, EAS 4480, ECON 4440, ISYE 4803 titled 'Energy and Environmental Analysis', ISYE 4501, SLS 3120, or PHYS 2750.",
+    "6": "Students must take at least nine credits of engineering electives. Three credits must be chosen from ECE 2020, ECE 2026, or ECE 3710 AND ECE 3741. Students must complete courses from two different eligible engineering elective subjects. Engineering elective credits taken in excess of nine required may count toward free electives.",
+    "7": "At most one computing course (CS or CX) is allowed across all engineering electives, including courses cross-listed with CS or CX.",
+    "8": "In addition to the ECE requirement, take at least two additional credits from Group 1 and no more than four credits from Group 2.",
+    "9": "To count as Group 2 Engineering Elective credit, all VIP courses must be approved by the ISyE Associate Undergraduate Chair; at least 3 but no more than 4 credits of VIP coursework may count toward Engineering Electives.",
+    "10": "Students must complete five concentration courses: one from Group A, two from Group B, and two from the Analytics Breadth Electives. A minimum of four of the five concentration courses must be ISYE courses. If ISYE 3106 Cornerstone Design is taken as a breadth elective, it must be taken prior to ISYE 4106 Senior Design.",
+    "11": "MATH 1113, MGT 2250, ISYE 3770, and PHYS 2XXX (AP credit) are not allowed as free electives.",
+    "12": "Engineering students must complete one of ECON 2100, ECON 2101, ECON 2105, or ECON 2106. The course also satisfies 3 hours of Core IMPACTS Social Sciences."
+  },
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/industrial-engineering-analytics-data-science-bs/"
+  }
+}

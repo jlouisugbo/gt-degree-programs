@@ -1,0 +1,443 @@
+{
+  "program_id": "electrical-engineering-robotics-autonomous-systems-circuit-technology-bs",
+  "program_name": "Bachelor of Science in Electrical Engineering - Thread: Robotics & Autonomous Systems and Circuit Technology",
+  "program_url": "https://catalog.gatech.edu/programs/electrical-engineering-robotics-autonomous-systems-circuit-technology-bs/",
+  "college": "College of Engineering",
+  "school": "School of Electrical and Computer Engineering",
+  "degree_type": "BS",
+  "total_hours": 129,
+  "catalog_year": "2025-2026",
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "COURSE",
+          "course": { "code": "CS 1301" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "notes": "One Ethics course must be completed during the program and may satisfy hours within this section (see footnote 1 for the list of approved Ethics courses).",
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "footnote_refs": ["1"]
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 14,
+      "requirements": [
+        {
+          "id": "phys-2211",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2211" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "phys-2212",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2212" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "math-1554",
+          "type": "COURSE",
+          "course": { "code": "MATH 1554" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "notes": "One economics course (ECON 2100, 2101, 2105, or 2106) is required and satisfies 3 of the 9 Social Sciences credit hours (see footnote 10).",
+      "requirements": [
+        {
+          "id": "economics-requirement",
+          "type": "OR",
+          "name": "Economics Requirement",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "ECON 2100" } },
+            { "type": "COURSE", "course": { "code": "ECON 2101" } },
+            { "type": "COURSE", "course": { "code": "ECON 2105" } },
+            { "type": "COURSE", "course": { "code": "ECON 2106" } }
+          ],
+          "footnote_refs": ["10"]
+        },
+        {
+          "id": "social-sciences-remaining",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 6
+        }
+      ]
+    },
+    {
+      "section": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "ece-2020",
+          "type": "COURSE",
+          "course": { "code": "ECE 2020" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "chemistry",
+          "type": "OR",
+          "name": "Chemistry",
+          "hours": 4,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 1310" } },
+            { "type": "COURSE", "course": { "code": "CHEM 1211K" } }
+          ]
+        },
+        {
+          "id": "math-2551",
+          "type": "COURSE",
+          "course": { "code": "MATH 2551" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "math-2552",
+          "type": "COURSE",
+          "course": { "code": "MATH 2552" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "science-elective",
+          "type": "SELECT_HOURS",
+          "name": "Science Elective",
+          "hours_required": 3,
+          "notes": ["Select any academic course from the Schools of Biological Sciences, Chemistry, Earth and Atmospheric Sciences, or Physics. Research credits may not apply."],
+          "footnote_refs": ["3"]
+        }
+      ]
+    },
+    {
+      "section": "Major Requirements",
+      "section_hours": 26,
+      "notes": "The Economics Requirement (footnote 10) is satisfied within the Social Sciences section. The Ethics Requirement (footnote 1) is satisfied within the Arts, Humanities, and Ethics section. Courses cross-listed with ECE must be taken under the ECE number.",
+      "requirements": [
+        {
+          "id": "probability-statistics",
+          "type": "OR",
+          "name": "Probability and Statistics",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CEE 3770" } },
+            { "type": "COURSE", "course": { "code": "ISYE 3770" } },
+            { "type": "COURSE", "course": { "code": "MATH 3670" } },
+            { "type": "COURSE", "course": { "code": "ECE 3077" } }
+          ],
+          "footnote_refs": ["6"]
+        },
+        {
+          "id": "ece-1100",
+          "type": "COURSE",
+          "course": { "code": "ECE 1100" }
+        },
+        {
+          "id": "ece-2026",
+          "type": "COURSE",
+          "course": { "code": "ECE 2026" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "ece-2031",
+          "type": "COURSE",
+          "course": { "code": "ECE 2031" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "ece-2035",
+          "type": "OR",
+          "name": "Programming for Hardware/Software Systems",
+          "hours": 4,
+          "min_grade": "C",
+          "children": [
+            { "type": "COURSE", "course": { "code": "ECE 2035" } },
+            { "type": "COURSE", "course": { "code": "ECE 2036" } }
+          ],
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "ece-2040",
+          "type": "COURSE",
+          "course": { "code": "ECE 2040" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "ece-3005",
+          "type": "COURSE",
+          "course": { "code": "ECE 3005" }
+        },
+        {
+          "id": "ece-3025",
+          "type": "COURSE",
+          "course": { "code": "ECE 3025" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "ece-3040",
+          "type": "COURSE",
+          "course": { "code": "ECE 3040" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "ece-3043",
+          "type": "COURSE",
+          "course": { "code": "ECE 3043" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        }
+      ]
+    },
+    {
+      "section": "Circuit Technology",
+      "section_hours": 12,
+      "notes": "No single course may satisfy requirements in both Circuit Technology and Robotics & Autonomous Systems threads (see footnote 8).",
+      "requirements": [
+        {
+          "id": "ece-3400",
+          "type": "COURSE",
+          "course": { "code": "ECE 3400" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "ece-4452",
+          "type": "COURSE",
+          "course": { "code": "ECE 4452" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "circuit-technology-select",
+          "type": "OR",
+          "name": "Circuit Technology Elective (Select One)",
+          "hours": 3,
+          "min_grade": "C",
+          "children": [
+            { "type": "COURSE", "course": { "code": "ECE 4043" } },
+            { "type": "COURSE", "course": { "code": "ECE 4415" } },
+            { "type": "COURSE", "course": { "code": "ECE 4420" } },
+            { "type": "COURSE", "course": { "code": "ECE 4430" } },
+            { "type": "COURSE", "course": { "code": "ECE 4435" } },
+            { "type": "COURSE", "course": { "code": "ECE 4445" } },
+            { "type": "COURSE", "course": { "code": "ECE 4446" } },
+            { "type": "COURSE", "course": { "code": "ECE 4502" } },
+            { "type": "COURSE", "course": { "code": "ECE 4370" } },
+            { "type": "COURSE", "course": { "code": "ECE 4391" } }
+          ],
+          "footnote_refs": ["2", "8"]
+        },
+        {
+          "id": "circuit-technology-ece-elective",
+          "type": "SELECT_HOURS",
+          "name": "Circuit Technology ECE 3000/4000-level Elective",
+          "hours_required": 3,
+          "notes": ["Any ECE course at the 3000-level or higher (subject to School approval); see footnote 4 for exclusions and constraints. No single course may also satisfy the Robotics & Autonomous Systems thread (footnote 8)."],
+          "footnote_refs": ["4", "8"]
+        }
+      ]
+    },
+    {
+      "section": "Robotics & Autonomous Systems",
+      "section_hours": 13,
+      "notes": "No single course may satisfy requirements in both Robotics & Autonomous Systems and Circuit Technology threads (see footnote 8).",
+      "requirements": [
+        {
+          "id": "ece-3550",
+          "type": "COURSE",
+          "course": { "code": "ECE 3550" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "ece-4550",
+          "type": "COURSE",
+          "course": { "code": "ECE 4550" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "ras-select",
+          "type": "OR",
+          "name": "Robotics & Autonomous Systems Elective (Select One)",
+          "hours": 3,
+          "min_grade": "C",
+          "children": [
+            { "type": "COURSE", "course": { "code": "ECE 3084" } },
+            { "type": "COURSE", "course": { "code": "ECE 3251" } },
+            { "type": "COURSE", "course": { "code": "ECE 4560" } },
+            { "type": "COURSE", "course": { "code": "ECE 4570" } },
+            { "type": "COURSE", "course": { "code": "ECE 4580" } }
+          ],
+          "footnote_refs": ["2", "8"]
+        },
+        {
+          "id": "ras-ece-elective",
+          "type": "SELECT_HOURS",
+          "name": "Robotics & Autonomous Systems ECE 3000/4000-level Elective",
+          "hours_required": 3,
+          "notes": ["Any ECE course at the 3000-level or higher (subject to School approval); see footnote 4 for exclusions and constraints. No single course may also satisfy the Circuit Technology thread (footnote 8)."],
+          "footnote_refs": ["4", "8"]
+        }
+      ]
+    },
+    {
+      "section": "Culminating Senior Design (Capstone)",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "senior-design",
+          "type": "SELECT_HOURS",
+          "name": "Culminating Senior Design",
+          "hours_required": 3,
+          "options": [],
+          "constraints": "Select one of: (a) ECE two-semester 4000-level Culminating Design I + Culminating Design II; (b) approved single-semester capstone (requires completion of the prerequisite ECE Design Fundamentals junior course, which counts as a free elective); (c) eligible VIP project meeting the requirements at vip.gatech.edu. Total available free elective hours depend on the senior design path chosen (see footnote 9).",
+          "min_grade": "C",
+          "footnote_refs": ["2", "7"]
+        }
+      ]
+    },
+    {
+      "section": "Free Electives",
+      "section_hours": 10,
+      "notes": "The total number of available free elective hours depends on choices made in the threads and the Senior Design path chosen (see footnote 9). ECE 3710, ECE 3741, HPS 1XXX, LMC 2661, LMC 2662, LMC 3661, LMC 3662, MATH 1113, and PHYS 2XXX (AP Credit) are not allowed. Maximum 6 credit hours of Special Problems or research may be applied.",
+      "requirements": [
+        {
+          "id": "free-electives",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives",
+          "hours_required": 10,
+          "pass_fail_allowed": true,
+          "options": [],
+          "constraints": {
+            "max_hours_pass_fail": 6,
+            "notes": "Pass-fail grading is permitted for Free Electives (and ECE 1100 and ECE 3005). ECE 3710, ECE 3741, HPS 1XXX, LMC 2661, LMC 2662, LMC 3661, LMC 3662, MATH 1113, and PHYS 2XXX (AP Credit) are excluded. Maximum of 6 credit hours of Special Problems or research may be applied toward the degree."
+          },
+          "footnote_refs": ["5", "9"]
+        }
+      ]
+    }
+  ],
+  "global_constraints": {
+    "max_hours_pass_fail": 6,
+    "notes": [
+      "Pass-fail grading is only permitted for Free Electives, ECE 1100, and ECE 3005.",
+      "Courses cross-listed with ECE must be taken under the ECE number.",
+      "No single course may satisfy requirements in both selected threads (footnote 8). If a course is required in both threads, it is completed once and the second occurrence is replaced by an equivalent number of ECE 3000/4000 elective hours."
+    ],
+    "excluded_courses": ["ECE 3710", "ECE 3741", "LMC 2661", "LMC 2662", "LMC 3661", "LMC 3662", "MATH 1113"]
+  },
+  "conditional_rules": [],
+  "footnotes": {
+    "1": "Students must complete one Ethics course during their program. Satisfies hours within the Arts, Humanities, and Ethics section. See catalog for the complete list of approved Ethics courses.",
+    "2": "Minimum grade of C required.",
+    "3": "Science Elective: select any academic course from the Schools of Biological Sciences, Chemistry, Earth and Atmospheric Sciences, or Physics. Research credits may not apply.",
+    "4": "ECE electives must be ECE courses at the 3000-level or higher (subject to School approval). Exclusions: Junior Design Fundamentals course and ECE 3077. Special problems, undergraduate research, and similar courses may not be included, except for up to 3 credit hours for one ECE Undergraduate Research sequence (ECE 3951+ECE 3952 or ECE 4951+ECE 4952), or ECE 4699 for Research Option students.",
+    "5": "The following courses are not allowed as free electives: ECE 3710, ECE 3741, HPS 1XXX, LMC 2661, LMC 2662, LMC 3661, LMC 3662, MATH 1113, and PHYS 2XXX (AP Credit). Maximum of 6 credit hours of Special Problems or research may be applied toward the degree.",
+    "6": "Probability/Statistics requirement: CEE 3770, ISYE 3770, MATH 3670, or ECE 3077. Must be taken for Letter Grade.",
+    "7": "Senior Design may be satisfied by: (a) ECE two-semester 4000-level Culminating Design I + Culminating Design II; (b) an approved single-semester capstone (requires the prerequisite ECE Design Fundamentals junior course, which counts as a free elective); (c) eligible VIP project — see vip.gatech.edu for requirements.",
+    "8": "No single course may be used to satisfy requirements in both selected threads. If required in both threads, complete it once and replace the second occurrence with ECE 3000/4000 elective hours. If required in one thread and optional in the other, it may not satisfy any element of the second thread. If optional in both threads, it counts toward one only.",
+    "9": "Total available free elective hours depend on choices made in the thread requirements and the Senior Design path selected.",
+    "10": "Engineering students must complete one of ECON 2100, ECON 2101, ECON 2105, or ECON 2106. This course also satisfies 3 hours of Core IMPACTS Social Sciences."
+  },
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/electrical-engineering-robotics-autonomous-systems-circuit-technology-bs/"
+  }
+}

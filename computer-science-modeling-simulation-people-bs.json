@@ -1,0 +1,435 @@
+{
+  "program_id": "computer-science-modeling-simulation-people-bs",
+  "program_name": "Bachelor of Science in Computer Science - Thread: Modeling-Simulation and People",
+  "program_url": "https://catalog.gatech.edu/programs/computer-science-modeling-simulation-people-bs/",
+  "college": "College of Computing",
+  "school": "School of Computer Science",
+  "degree_type": "BS",
+  "total_hours": 126,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "COURSE",
+          "course": { "code": "CS 1301" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552" }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 14,
+      "requirements": [
+        {
+          "id": "lab-science",
+          "type": "SELECT_HOURS",
+          "name": "Lab Science",
+          "hours_required": 8,
+          "notes": ["Two of the three lab science courses (8 hrs here plus PHYS 2211 in Field of Study) must form a recognized sequence (footnote 2)."],
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551" }
+        },
+        {
+          "id": "linear-algebra",
+          "type": "OR",
+          "name": "Linear Algebra",
+          "hours": 4,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1554" } },
+            { "type": "COURSE", "course": { "code": "MATH 1564" } }
+          ],
+          "footnote_refs": ["4"]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9,
+          "notes": ["PSYC 1101 (Introduction to Psychology) is highly encouraged as it serves as a prerequisite to other required courses in this thread (footnote 5)."],
+          "footnote_refs": ["5"]
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 16,
+      "requirements": [
+        {
+          "id": "phys-2211",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2211" },
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "cs-1100",
+          "type": "COURSE",
+          "course": { "code": "CS 1100" },
+          "pass_fail_allowed": true
+        },
+        {
+          "id": "cs-1331",
+          "type": "COURSE",
+          "course": { "code": "CS 1331" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "cs-1332",
+          "type": "COURSE",
+          "course": { "code": "CS 1332" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "cs-2050",
+          "type": "OR",
+          "name": "Discrete Mathematics",
+          "hours": 3,
+          "min_grade": "C",
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 2050" } },
+            { "type": "COURSE", "course": { "code": "CS 2051" } }
+          ],
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "math-2550",
+          "type": "COURSE",
+          "course": { "code": "MATH 2550" },
+          "footnote_refs": ["4"]
+        }
+      ]
+    },
+
+    {
+      "section": "Major Requirements",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "cs-2340",
+          "type": "COURSE",
+          "course": { "code": "CS 2340" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "ethics-professionalism",
+          "type": "OR",
+          "name": "Ethics and Professionalism",
+          "hours": 3,
+          "min_grade": "C",
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 3001" } },
+            { "type": "COURSE", "course": { "code": "CS 4001" } },
+            { "type": "COURSE", "course": { "code": "CS 4002" } },
+            { "type": "COURSE", "course": { "code": "CS 4003" } },
+            { "type": "COURSE", "course": { "code": "CS 4726" } },
+            { "type": "COURSE", "course": { "code": "SLS 3110" } }
+          ],
+          "footnote_refs": ["1"]
+        }
+      ]
+    },
+
+    {
+      "section": "Junior Design Option (Capstone)",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "junior-design",
+          "type": "SELECT_HOURS",
+          "name": "Junior Design",
+          "hours_required": 6,
+          "options": [
+            { "type": "COURSE", "course": { "code": "LMC 3432" } },
+            { "type": "COURSE", "course": { "code": "LMC 3431" } },
+            { "type": "COURSE", "course": { "code": "CS 3311" } },
+            { "type": "COURSE", "course": { "code": "CS 3312" } },
+            { "type": "COURSE", "course": { "code": "LMC 3403" } },
+            { "type": "COURSE", "course": { "code": "CS 2701" } },
+            { "type": "COURSE", "course": { "code": "CS 4699" } },
+            { "type": "COURSE", "course": { "code": "CS 4723" } }
+          ],
+          "constraints": "Select one of five options: (1) LMC 3432 + LMC 3431 + CS 3311 + CS 3312; (2) ECE VIP courses + LMC 3403 — at least 3 semesters of VIP (5 credit hours) + LMC 3403 = 8h; (3) Georgia Tech Research Option; (4) CREATE-X: CS 2701 (3h) + CS 4699-I2P (3h) + LMC 3403 (3h) = 9h, or CS 4699-I2P (6h) + LMC 3403 (3h) = 9h; (5) CS 4723 (3h) + LMC 3403 (3h) = 6h. Six credits count as Major Requirements; overage credits (VIP/CREATE-X) may be used as free electives.",
+          "min_grade": "C",
+          "footnote_refs": ["1", "3"]
+        }
+      ]
+    },
+
+    {
+      "section": "Concentration",
+      "section_hours": 36,
+      "requirements": [
+        {
+          "id": "cs-2110",
+          "type": "COURSE",
+          "course": { "code": "CS 2110" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "cs-2200",
+          "type": "COURSE",
+          "course": { "code": "CS 2200" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "cs-3510",
+          "type": "OR",
+          "name": "Design and Analysis of Algorithms",
+          "hours": 3,
+          "min_grade": "C",
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 3510" } },
+            { "type": "COURSE", "course": { "code": "CS 3511" } }
+          ],
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "math-2552",
+          "type": "COURSE",
+          "course": { "code": "MATH 2552" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "psyc-2012",
+          "type": "COURSE",
+          "course": { "code": "PSYC 2012" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "hci",
+          "type": "OR",
+          "name": "Human-Computer Interface",
+          "hours": 3,
+          "min_grade": "C",
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 3750" } },
+            { "type": "COURSE", "course": { "code": "CS 3751" } }
+          ],
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "computational-science-engineering",
+          "type": "SELECT_N",
+          "name": "Computational Science and Engineering",
+          "count": 2,
+          "hours": 6,
+          "min_grade": "C",
+          "options": [
+            { "type": "COURSE", "course": { "code": "CS 4641" } },
+            { "type": "COURSE", "course": { "code": "CX 4140" } },
+            { "type": "COURSE", "course": { "code": "CX 4220" } },
+            { "type": "COURSE", "course": { "code": "CX 4230" } },
+            { "type": "COURSE", "course": { "code": "CX 4640" } }
+          ],
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "human-centered-technology",
+          "type": "SELECT_N",
+          "name": "Human-Centered Technology",
+          "count": 2,
+          "hours": 6,
+          "min_grade": "C",
+          "options": [
+            { "type": "COURSE", "course": { "code": "CS 3790" } },
+            { "type": "COURSE", "course": { "code": "CS 4660" } },
+            { "type": "COURSE", "course": { "code": "CS 4460" } },
+            { "type": "COURSE", "course": { "code": "CS 4470" } },
+            { "type": "COURSE", "course": { "code": "CS 4472" } },
+            { "type": "COURSE", "course": { "code": "CS 4605" } },
+            { "type": "COURSE", "course": { "code": "CS 4745" } }
+          ],
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "social-behavioral-science",
+          "type": "SELECT_N",
+          "name": "Social/Behavioral Science for Computing",
+          "count": 1,
+          "hours": 3,
+          "min_grade": "C",
+          "options": [
+            { "type": "COURSE", "course": { "code": "PSYC 2210" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2760" } },
+            { "type": "COURSE", "course": { "code": "PSYC 3040" } }
+          ],
+          "footnote_refs": ["1"]
+        }
+      ]
+    },
+
+    {
+      "section": "Other Required Courses",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "math-3012",
+          "type": "COURSE",
+          "course": { "code": "MATH 3012" }
+        },
+        {
+          "id": "probability-statistics",
+          "type": "OR",
+          "name": "Probability and Statistics",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 3215" } },
+            { "type": "COURSE", "course": { "code": "MATH 3670" } },
+            { "type": "COURSE", "course": { "code": "CEE 3770" } },
+            { "type": "COURSE", "course": { "code": "ISYE 3770" } },
+            {
+              "type": "AND",
+              "children": [
+                { "type": "COURSE", "course": { "code": "ISYE 2027" } },
+                { "type": "COURSE", "course": { "code": "ISYE 3030" } }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Free Electives",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "free-electives",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives",
+          "hours_required": 9,
+          "pass_fail_allowed": true,
+          "options": [],
+          "constraints": {
+            "max_hours_pass_fail": 6,
+            "notes": "Pass-fail grading is permitted for Free Electives up to a maximum of 6 credit hours."
+          }
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "max_hours_pass_fail": 6,
+    "notes": [
+      "Pass-fail grading is only permitted for Free Electives (max 6 credit hours) and CS 1100."
+    ],
+    "excluded_courses": []
+  },
+
+  "conditional_rules": [],
+
+  "footnotes": {
+    "1": "Minimum grade of C required.",
+    "2": "Two of the three lab science courses (8 hrs from TMS and PHYS 2211 from Field of Study) must form a recognized sequence.",
+    "3": "Junior Design Options: (1) LMC 3432, LMC 3431, CS 3311, CS 3312; (2) ECE VIP courses + LMC 3403 — at least 3 semesters of VIP (5 credit hours total) + LMC 3403 = 8h; (3) Georgia Tech Research Option; (4) CREATE-X: CS 2701 (3h) + CS 4699-I2P (3h) + LMC 3403 (3h) = 9h, or CS 4699-I2P (6h) + LMC 3403 (3h) = 9h; (5) CS 4723 (3h) + LMC 3403 (3h) = 6h. Six credits count as Major Requirements; overage may be used as free electives.",
+    "4": "Two credit hours of MATH 1554 may count along with MATH 2550 to give Field of Study 18 credit hours.",
+    "5": "PSYC 1101 (Introduction to Psychology) is highly encouraged as it serves as a prerequisite to other required courses in this thread. It may count toward the 9 Social Sciences credit hours."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/computer-science-modeling-simulation-people-bs/"
+  }
+}

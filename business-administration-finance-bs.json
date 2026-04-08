@@ -1,0 +1,272 @@
+{
+  "program_id": "business-administration-finance-bs",
+  "program_name": "Bachelor of Science in Business Administration - Finance",
+  "program_url": "https://catalog.gatech.edu/programs/business-administration-finance-bs/",
+  "college": "Scheller College of Business",
+  "school": "Scheller College of Business",
+  "degree_type": "BS",
+  "total_hours": 122,
+  "catalog_year": "2025-2026",
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "OR",
+          "name": "Introduction to Computing",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 1301" } },
+            { "type": "COURSE", "course": { "code": "CS 1315" } }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "OR",
+          "name": "Mathematics and Quantitative Skills",
+          "hours": 4,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1552" } },
+            { "type": "COURSE", "course": { "code": "MATH 1712" } }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "lab-science-1",
+          "type": "SELECT_HOURS",
+          "name": "Lab Science",
+          "hours_required": 4,
+          "notes": ["Any approved laboratory science course (4 credit hours)."]
+        },
+        {
+          "id": "lab-science-2",
+          "type": "SELECT_HOURS",
+          "name": "Lab Science",
+          "hours_required": 4,
+          "notes": ["Any approved laboratory science course (4 credit hours). Must be a different course from the first lab science requirement."]
+        },
+        {
+          "id": "tms-math",
+          "type": "OR",
+          "name": "Mathematics",
+          "hours": 4,
+          "children": [
+            {
+              "type": "AND",
+              "children": [
+                { "type": "COURSE", "course": { "code": "MATH 1551" } },
+                { "type": "COURSE", "course": { "code": "MATH 1553" } }
+              ]
+            },
+            { "type": "COURSE", "course": { "code": "MATH 1711" } }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9
+        }
+      ]
+    },
+    {
+      "section": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        { "id": "acct-2101", "type": "COURSE", "course": { "code": "ACCT 2101" } },
+        { "id": "acct-2102", "type": "COURSE", "course": { "code": "ACCT 2102" } },
+        { "id": "econ-2105", "type": "COURSE", "course": { "code": "ECON 2105" } },
+        { "id": "mgt-2106", "type": "COURSE", "course": { "code": "MGT 2106" } },
+        { "id": "econ-2106", "type": "COURSE", "course": { "code": "ECON 2106" } },
+        { "id": "mgt-2210", "type": "COURSE", "course": { "code": "MGT 2210" } }
+      ]
+    },
+    {
+      "section": "Major Requirements",
+      "section_hours": 31,
+      "requirements": [
+        { "id": "lmc-3403", "type": "COURSE", "course": { "code": "LMC 3403" } },
+        { "id": "mgt-3062", "type": "COURSE", "course": { "code": "MGT 3062" } },
+        { "id": "mgt-2250", "type": "COURSE", "course": { "code": "MGT 2250" } },
+        { "id": "mgt-2255", "type": "COURSE", "course": { "code": "MGT 2255" } },
+        { "id": "mgt-3101", "type": "COURSE", "course": { "code": "MGT 3101" } },
+        { "id": "mgt-3102", "type": "COURSE", "course": { "code": "MGT 3102" } },
+        { "id": "mgt-3300", "type": "COURSE", "course": { "code": "MGT 3300" } },
+        { "id": "mgt-3501", "type": "COURSE", "course": { "code": "MGT 3501" } },
+        { "id": "mgt-3599", "type": "COURSE", "course": { "code": "MGT 3599" } },
+        { "id": "mgt-3660", "type": "COURSE", "course": { "code": "MGT 3660" } },
+        { "id": "mgt-3659", "type": "COURSE", "course": { "code": "MGT 3659" } }
+      ]
+    },
+    {
+      "section": "Finance Concentration",
+      "section_hours": 18,
+      "notes": "Minimum grade of C required for all Finance Concentration courses (footnote 2). One MGT 4910 Special Problems course (3 credit hours) may substitute for one concentration elective with Academic Advisor approval, provided it is taught by a College of Business Finance faculty member (footnote 3).",
+      "requirements": [
+        {
+          "id": "mgt-3076",
+          "type": "COURSE",
+          "course": { "code": "MGT 3076" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "mgt-3079",
+          "type": "COURSE",
+          "course": { "code": "MGT 3079" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "mgt-4070",
+          "type": "COURSE",
+          "course": { "code": "MGT 4070" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "finance-concentration-electives",
+          "type": "SELECT_N",
+          "name": "Finance Concentration Electives (Select Three)",
+          "count": 3,
+          "hours": 9,
+          "min_grade": "C",
+          "options": [
+            { "type": "COURSE", "course": { "code": "MGT 3075" } },
+            { "type": "COURSE", "course": { "code": "MGT 3082" } },
+            { "type": "COURSE", "course": { "code": "MGT 3084" } },
+            { "type": "COURSE", "course": { "code": "MGT 4026" } },
+            { "type": "COURSE", "course": { "code": "MGT 4066" } },
+            { "type": "COURSE", "course": { "code": "MGT 4067" } },
+            { "type": "COURSE", "course": { "code": "MGT 4068" } },
+            { "type": "COURSE", "course": { "code": "MGT 4072" } },
+            { "type": "COURSE", "course": { "code": "MGT 4073" } },
+            { "type": "COURSE", "course": { "code": "MGT 4074" } }
+          ],
+          "footnote_refs": ["2", "3"]
+        }
+      ]
+    },
+    {
+      "section": "Free Electives",
+      "section_hours": 10,
+      "notes": "Pass-fail grading is allowed only for Free Electives. Maximum 3 credit hours of internship, maximum 9 credit hours of undergraduate research, and maximum 3 credit hours of Special Problems or Independent Study may count toward Free Electives.",
+      "requirements": [
+        {
+          "id": "free-electives",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives",
+          "hours_required": 10,
+          "pass_fail_allowed": true,
+          "options": [],
+          "constraints": {
+            "max_hours_internship": 3,
+            "max_hours_research": 9,
+            "max_hours_special_problems": 3,
+            "notes": "Pass-fail grading permitted. Maximum 3 credit hours of internship; maximum 9 credit hours of undergraduate research; maximum 3 credit hours of Special Problems or Independent Study."
+          },
+          "footnote_refs": ["1"]
+        }
+      ]
+    }
+  ],
+  "global_constraints": {
+    "max_hours_pass_fail": 10,
+    "notes": [
+      "Pass-fail grading is allowed only for Free Electives. All other coursework requires a letter grade.",
+      "Minimum grade of C required for all Finance Concentration courses (footnote 2).",
+      "Finance Concentration elective Special Problems substitution (footnote 3): one MGT 4910 (Special Problems, 3 credit hours) may substitute for one concentration elective, subject to Academic Advisor approval. The section must be taught by a College of Business Finance faculty member.",
+      "Free Elective limits (footnote 1): maximum 3 credit hours of internship, maximum 9 credit hours of undergraduate research, and maximum 3 credit hours of Special Problems or Independent Study.",
+      "TMS math option: MATH 1551 (Differential Calculus, 2 hrs) and MATH 1553 (Introduction to Linear Algebra, 2 hrs) must be taken together as a pair to satisfy the 4-credit TMS math requirement. MATH 1711 (Finite Mathematics) is an equivalent single-course alternative."
+    ],
+    "excluded_courses": []
+  },
+  "conditional_rules": [],
+  "footnotes": {
+    "1": "Maximum 3 credit hours of internship; maximum 9 credit hours of undergraduate research; maximum 3 credit hours of Special Problems or Independent Study may count toward Free Electives.",
+    "2": "Minimum grade of C required.",
+    "3": "Consult your Academic Advisor for approval to use one Special Problems MGT 4910 course (3 credit hours) for a concentration elective. The course must be taught by a College of Business Finance faculty member."
+  },
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/business-administration-finance-bs/"
+  }
+}

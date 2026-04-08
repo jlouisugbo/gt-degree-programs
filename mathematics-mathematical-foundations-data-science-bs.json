@@ -1,0 +1,382 @@
+{
+  "program_id": "mathematics-mathematical-foundations-data-science-bs",
+  "program_name": "Bachelor of Science in Mathematics - Mathematical Foundations in Data Science",
+  "program_url": "https://catalog.gatech.edu/programs/mathematics-mathematical-foundations-data-science-bs/",
+  "college": "College of Sciences",
+  "school": "School of Mathematics",
+  "degree_type": "BS",
+  "total_hours": 122,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "COURSE",
+          "course": { "code": "CS 1301" }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552" }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "lab-science",
+          "type": "SELECT_HOURS",
+          "name": "Lab Science",
+          "hours_required": 8
+        },
+        {
+          "id": "math-1551",
+          "type": "OR",
+          "name": "Differential Calculus",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1551" } },
+            { "type": "COURSE", "course": { "code": "MATH 1550" } }
+          ]
+        },
+        {
+          "id": "math-1553",
+          "type": "OR",
+          "name": "Linear Algebra",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1553" } },
+            { "type": "COURSE", "course": { "code": "MATH 1554" } },
+            { "type": "COURSE", "course": { "code": "MATH 1564" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "phys-2212",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2212" },
+          "notes": ["If PHYS 2231 is taken instead, the extra credit hour goes toward Free Electives."]
+        },
+        {
+          "id": "cs-1331",
+          "type": "COURSE",
+          "course": { "code": "CS 1331" }
+        },
+        {
+          "id": "math-2551",
+          "type": "OR",
+          "name": "Multivariable Calculus",
+          "hours": 4,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 2551" } },
+            { "type": "COURSE", "course": { "code": "MATH 2561" } }
+          ]
+        },
+        {
+          "id": "math-2552",
+          "type": "OR",
+          "name": "Differential Equations",
+          "hours": 4,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 2552" } },
+            { "type": "COURSE", "course": { "code": "MATH 2562" } }
+          ]
+        },
+        {
+          "id": "math-2106",
+          "type": "COURSE",
+          "course": { "code": "MATH 2106" }
+        }
+      ]
+    },
+
+    {
+      "section": "Bridging Courses",
+      "section_hours": 9,
+      "requirements": [
+        { "id": "math-3012", "type": "COURSE", "course": { "code": "MATH 3012" } },
+        { "id": "math-3235", "type": "COURSE", "course": { "code": "MATH 3235" } },
+        { "id": "math-3406", "type": "COURSE", "course": { "code": "MATH 3406" } }
+      ]
+    },
+
+    {
+      "section": "Upper Level Foundation Courses",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "math-4107",
+          "type": "COURSE",
+          "course": { "code": "MATH 4107" },
+          "min_grade": "C"
+        },
+        {
+          "id": "math-4317",
+          "type": "COURSE",
+          "course": { "code": "MATH 4317" },
+          "min_grade": "C"
+        },
+        {
+          "id": "math-4320",
+          "type": "COURSE",
+          "course": { "code": "MATH 4320" },
+          "min_grade": "C"
+        }
+      ]
+    },
+
+    {
+      "section": "Mathematical Foundations in Data Science Concentration",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "conc-stat-theory",
+          "type": "OR",
+          "name": "Statistical Theory",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 3236" } },
+            { "type": "COURSE", "course": { "code": "MATH 4261" } }
+          ]
+        },
+        {
+          "id": "math-4210",
+          "type": "COURSE",
+          "course": { "code": "MATH 4210" }
+        },
+        {
+          "id": "math-4640",
+          "type": "COURSE",
+          "course": { "code": "MATH 4640" }
+        },
+        {
+          "id": "conc-select",
+          "type": "SELECT_HOURS",
+          "name": "MFDS Concentration Electives — select 9 credits",
+          "hours_required": 9,
+          "notes": [
+            "ISYE 3133 and MATH 4580 are listed as equivalent alternatives (linear programming / optimization); either satisfies the same content area within the pool.",
+            "MATH 4022, MATH 4032, and MATH 4221 are Group A courses; all other options here are in Group B. Selecting from these helps satisfy the four-Group-A requirement."
+          ],
+          "options": [
+            { "type": "COURSE", "course": { "code": "MATH 4022" } },
+            { "type": "COURSE", "course": { "code": "MATH 4032" } },
+            { "type": "COURSE", "course": { "code": "MATH 4221" } },
+            { "type": "COURSE", "course": { "code": "MATH 4222" } },
+            { "type": "COURSE", "course": { "code": "MATH 4255" } },
+            { "type": "COURSE", "course": { "code": "MATH 4262" } },
+            { "type": "COURSE", "course": { "code": "MATH 4641" } },
+            { "type": "COURSE", "course": { "code": "MATH 4280" } },
+            { "type": "COURSE", "course": { "code": "CS 4641" } },
+            { "type": "COURSE", "course": { "code": "CX 4240" } },
+            { "type": "COURSE", "course": { "code": "ISYE 3133" } },
+            { "type": "COURSE", "course": { "code": "MATH 4580" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Mathematics Elective",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "math-elective",
+          "type": "SELECT_HOURS",
+          "name": "Mathematics Elective",
+          "hours_required": 3,
+          "notes": [
+            "If the student has completed four or more courses from Group A (counting the three required concentration courses plus any Group A course from the concentration select-9 or this elective), this elective may come from Group A or Group B.",
+            "If four Group A courses have NOT been completed, this elective must come from Group A.",
+            "If the four-Group-A requirement is still not met after the concentration and this elective, the remaining Group A courses must be completed as Free Electives.",
+            "The three required concentration courses in Group A are: MATH 3236 (or MATH 4261), MATH 4210, and MATH 4640. Group A options in the select-9 are MATH 4022, MATH 4032, and MATH 4221.",
+            "Group A: MATH 3236, MATH 4022, MATH 4032, MATH 4108, MATH 4150, MATH 4210, MATH 4221, MATH 4261, MATH 4318, MATH 4347, MATH 4431, MATH 4432, MATH 4441, MATH 4541, MATH 4640.",
+            "Group B: MATH 4080, MATH 4090, MATH 4222, MATH 4255, MATH 4262, MATH 4280, MATH 4348, MATH 4542, MATH 4580, MATH 4581, MATH 4641, MATH 4699, MATH 4755, MATH 4777, MATH 4782, MATH 4801, MATH 4802, CS 3510, CS 3511, CS 4510, CS 4540, CS 4641, CX 4140, CX 4240, ISYE 3133, ISYE 4133."
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Engineering or Science Electives",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "eng-sci-electives",
+          "type": "SELECT_HOURS",
+          "name": "Engineering or Science Electives",
+          "hours_required": 9,
+          "notes": [
+            "Must be 3000-level or higher courses from: BIOS, CHEM, EAS, PHYS, PSYC, ECON, CS, CX, AE, BMED, CEE, CHBE, ECE, ISYE, MSE, ME.",
+            "CEE 3770, ISYE 3770, CS 4001, and CS 4002 are not allowed toward this requirement.",
+            "At least two courses must be from the same school."
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Free Electives",
+      "section_hours": 11,
+      "requirements": [
+        {
+          "id": "free-electives",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives",
+          "hours_required": 11,
+          "pass_fail_allowed": true,
+          "notes": [
+            "Pass-fail grading is permitted for Free Electives only.",
+            "MATH 1113, MATH 11X3, MATH 3670, CEE 3770, and ISYE 3770 are restricted from Free Electives.",
+            "If PHYS 2231 is taken instead of PHYS 2212, the extra credit hour applies here.",
+            "If the four-Group-A requirement is not met through the concentration and Math Elective, remaining Group A courses must be taken here."
+          ]
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "pass_fail_sections": ["Free Electives"],
+    "notes": [
+      "Pass-fail grading is only permitted for Free Electives.",
+      "Four courses from Group A must be completed across the concentration and Math Elective. The required concentration courses MATH 3236 (or MATH 4261), MATH 4210, and MATH 4640 are all in Group A, providing three of the four required. The fourth must come from the concentration select-9 (Group A options: MATH 4022, MATH 4032, MATH 4221) or the Math Elective.",
+      "If four Group A courses are not achieved through the concentration and Math Elective, remaining Group A courses must be completed as Free Electives.",
+      "Math Elective may come from Group B only if four Group A courses have already been completed.",
+      "MATH 1113, MATH 11X3, MATH 3670, CEE 3770, and ISYE 3770 are restricted from Free Electives.",
+      "Engineering or Science Electives: at least two courses must be from the same school; CEE 3770, ISYE 3770, CS 4001, and CS 4002 are excluded."
+    ]
+  },
+
+  "conditional_rules": [
+    {
+      "id": "group-a-four-course-requirement",
+      "description": "Four courses from Group A must be completed. The three required concentration courses (MATH 3236 or MATH 4261, MATH 4210, MATH 4640) satisfy three of the four. The fourth can come from the concentration select-9 (MATH 4022, MATH 4032, or MATH 4221) or the Math Elective. If not met, remaining Group A courses go to Free Electives.",
+      "group_a_courses": [
+        "MATH 3236", "MATH 4022", "MATH 4032", "MATH 4108", "MATH 4150",
+        "MATH 4210", "MATH 4221", "MATH 4261", "MATH 4318", "MATH 4347",
+        "MATH 4431", "MATH 4432", "MATH 4441", "MATH 4541", "MATH 4640"
+      ],
+      "group_b_courses": [
+        "MATH 4080", "MATH 4090", "MATH 4222", "MATH 4255", "MATH 4262",
+        "MATH 4280", "MATH 4348", "MATH 4542", "MATH 4580", "MATH 4581",
+        "MATH 4641", "MATH 4699", "MATH 4755", "MATH 4777", "MATH 4782",
+        "MATH 4801", "MATH 4802", "CS 3510", "CS 3511", "CS 4510",
+        "CS 4540", "CS 4641", "CX 4140", "CX 4240", "ISYE 3133", "ISYE 4133"
+      ],
+      "rule": "If student completes 4+ Group A courses across the concentration and Math Elective, Group B courses are eligible for the Math Elective. Otherwise the Math Elective must come from Group A. Any Group A deficit must be covered in Free Electives."
+    }
+  ],
+
+  "footnotes": {
+    "1": "If PHYS 2231 is taken instead of PHYS 2212, the extra credit hour goes toward Free Electives.",
+    "2": "MATH 4107, MATH 4317, and MATH 4320 each require a grade of C or higher.",
+    "3": "MATH 4699 (Undergraduate Research) must be an approved topic related to the concentration and can be used once.",
+    "4": "CEE 3770, ISYE 3770, CS 4001, and CS 4002 are not allowed for Engineering or Science Electives.",
+    "5": "Two courses in Engineering or Science Electives must be from the same school.",
+    "6": "MATH 1113, MATH 11X3, MATH 3670, CEE 3770, and ISYE 3770 are restricted from Free Electives."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/mathematics-mathematical-foundations-data-science-bs/",
+    "catalog_notes": "Second Mathematics program file. MFDS concentration differs from Applied Math in three required courses: OR(MATH 3236, MATH 4261) + MATH 4210 + MATH 4640 = 9h, plus select-9 from 12 options (including ISYE 3133 OR MATH 4580 as equivalent alternatives). Group A analysis: all three required concentration courses are in Group A; select-9 has three Group A options (MATH 4022, 4032, 4221). Same footnotes, Group A/B constraint, and Free Elective restrictions as Applied Mathematics concentration."
+  }
+}

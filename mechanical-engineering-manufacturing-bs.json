@@ -1,0 +1,348 @@
+{
+  "id": "mechanical-engineering-manufacturing-bs",
+  "name": "Mechanical Engineering - Manufacturing",
+  "degree_type": "BS",
+  "total_hours": 129,
+  "college": "College of Engineering",
+  "department": "George W. Woodruff School of Mechanical Engineering",
+  "catalog_year": "2025-2026",
+  "sections": [
+    {
+      "id": "wellness",
+      "title": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness-course",
+          "type": "OR",
+          "courses": [
+            {"code": "APPH 1040"},
+            {"code": "APPH 1050"},
+            {"code": "APPH 1060"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "title": "Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "ip-cs1371",
+          "type": "COURSE",
+          "course": {"code": "CS 1371"}
+        }
+      ]
+    },
+    {
+      "id": "math-quantitative",
+      "title": "Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "mq-math1552",
+          "type": "COURSE",
+          "course": {"code": "MATH 1552"}
+        }
+      ]
+    },
+    {
+      "id": "political-science",
+      "title": "Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "ps-us-history",
+          "type": "OR",
+          "courses": [
+            {"code": "HIST 2111"},
+            {"code": "HIST 2112"},
+            {"code": "INTA 1200"},
+            {"code": "POL 1101"},
+            {"code": "PUBP 3000"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "humanities-ethics",
+      "title": "Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "notes": "Ethics Overlay (footnote 1): must be satisfied by a GT-approved Ethics course from the HUM or SS category. Pass-fail is allowed for the Ethics Overlay course only.",
+      "requirements": [
+        {
+          "id": "hum-any",
+          "type": "CATEGORY",
+          "category": "HUM",
+          "hours": 6
+        }
+      ]
+    },
+    {
+      "id": "communicating-writing",
+      "title": "Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "writing-engl1101",
+          "type": "COURSE",
+          "course": {"code": "ENGL 1101"}
+        },
+        {
+          "id": "writing-engl1102",
+          "type": "COURSE",
+          "course": {"code": "ENGL 1102"}
+        }
+      ]
+    },
+    {
+      "id": "technology-math-sciences",
+      "title": "Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "notes": "Linear algebra option: MATH 1553 (Introduction to Linear Algebra, 2 hrs, standard), MATH 1554 (Linear Algebra, 4 hrs), or MATH 1564 (Linear Algebra with Abstract Vector Spaces, 2 hrs). Minimum grade C required in all MATH courses (footnote 2).",
+      "requirements": [
+        {
+          "id": "tms-phys2211",
+          "type": "COURSE",
+          "course": {"code": "PHYS 2211"}
+        },
+        {
+          "id": "tms-phys2212",
+          "type": "COURSE",
+          "course": {"code": "PHYS 2212"}
+        },
+        {
+          "id": "tms-math1551",
+          "type": "COURSE",
+          "course": {"code": "MATH 1551"}
+        },
+        {
+          "id": "tms-linear-algebra",
+          "type": "OR",
+          "description": "Linear algebra: MATH 1553 (2 hrs, standard), MATH 1554 (4 hrs), or MATH 1564 (2 hrs). Minimum grade C required (footnote 2).",
+          "courses": [
+            {"code": "MATH 1553"},
+            {"code": "MATH 1554"},
+            {"code": "MATH 1564"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social-sciences",
+      "title": "Social Sciences",
+      "section_hours": 9,
+      "notes": "Economics requirement (footnote 7): one of ECON 2100, ECON 2101, ECON 2105, ECON 2106 must be completed and satisfies 3 hours of Social Sciences (not a separate credit requirement).",
+      "requirements": [
+        {
+          "id": "ss-any",
+          "type": "CATEGORY",
+          "category": "SS",
+          "hours": 9
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "title": "Field of Study",
+      "section_hours": 18,
+      "notes": "CHEM 1211K may substitute for CHEM 1310 (footnote 6). CHEM 1211K and CHEM 1212K are recommended for pre-health students. Minimum grade C required in all MATH courses (footnote 2).",
+      "requirements": [
+        {
+          "id": "fos-chem",
+          "type": "OR",
+          "description": "General Chemistry: CHEM 1310 (Principles of General Chemistry for Engineers, 4 hrs) or CHEM 1211K (substitute, 4 hrs per footnote 6).",
+          "courses": [
+            {"code": "CHEM 1310"},
+            {"code": "CHEM 1211K"}
+          ]
+        },
+        {
+          "id": "fos-me1670",
+          "type": "COURSE",
+          "course": {"code": "ME 1670"}
+        },
+        {
+          "id": "fos-math2551",
+          "type": "COURSE",
+          "course": {"code": "MATH 2551"}
+        },
+        {
+          "id": "fos-math2552",
+          "type": "COURSE",
+          "course": {"code": "MATH 2552"}
+        },
+        {
+          "id": "fos-mse2001",
+          "type": "COURSE",
+          "course": {"code": "MSE 2001"}
+        }
+      ]
+    },
+    {
+      "id": "major-requirements",
+      "title": "Major Requirements",
+      "section_hours": 45,
+      "notes": "Minimum Major GPA of 2.0 required for graduation. Major GPA includes all Core ME Requirements (COE 2001, ME 2016, ME 2110, ME 2202, ME 3017, ME 3057, ME 3058, ME 3322, ME 3340, ME 3345, COE 3001, ME 3210, Senior Design), plus MSE 2001 (FOS), ECE 3710, ECE 3741, ISYE 3025, and all Concentration courses. If a course is repeated, only the latest grade counts. Minimum grade C required in all MATH courses (footnote 2). ECE 3710 is 2 credit hours for the BSME program; paired with ECE 3741 (1 hr) = 3 combined hours. Economics requirement (footnote 7): one of ECON 2100, ECON 2101, ECON 2105, ECON 2106 satisfies 3 hrs of Social Sciences — not a separate credit requirement here. Ethics requirement (footnote 1): one GT-approved Ethics course required; may come from HUM or SS category.",
+      "requirements": [
+        {
+          "id": "major-coe2001",
+          "type": "COURSE",
+          "course": {"code": "COE 2001"}
+        },
+        {
+          "id": "major-me2016",
+          "type": "COURSE",
+          "course": {"code": "ME 2016"}
+        },
+        {
+          "id": "major-me2110",
+          "type": "COURSE",
+          "course": {"code": "ME 2110"}
+        },
+        {
+          "id": "major-me2202",
+          "type": "COURSE",
+          "course": {"code": "ME 2202"}
+        },
+        {
+          "id": "major-me3017",
+          "type": "COURSE",
+          "course": {"code": "ME 3017"}
+        },
+        {
+          "id": "major-me3057",
+          "type": "COURSE",
+          "course": {"code": "ME 3057"}
+        },
+        {
+          "id": "major-me3058",
+          "type": "COURSE",
+          "course": {"code": "ME 3058"}
+        },
+        {
+          "id": "major-me3322",
+          "type": "COURSE",
+          "course": {"code": "ME 3322"}
+        },
+        {
+          "id": "major-me3340",
+          "type": "COURSE",
+          "course": {"code": "ME 3340"}
+        },
+        {
+          "id": "major-me3345",
+          "type": "COURSE",
+          "course": {"code": "ME 3345"}
+        },
+        {
+          "id": "major-coe3001",
+          "type": "COURSE",
+          "course": {"code": "COE 3001"}
+        },
+        {
+          "id": "major-me3210",
+          "type": "COURSE",
+          "course": {"code": "ME 3210"}
+        },
+        {
+          "id": "major-senior-design",
+          "type": "OR",
+          "description": "Senior Design (3 credit hours): ME 4182 (Mechanical Design Engineering) or ME 4723 (Interdisciplinary Capstone Design).",
+          "courses": [
+            {"code": "ME 4182"},
+            {"code": "ME 4723"}
+          ]
+        },
+        {
+          "id": "major-ece3710",
+          "type": "COURSE",
+          "course": {"code": "ECE 3710"}
+        },
+        {
+          "id": "major-ece3741",
+          "type": "COURSE",
+          "course": {"code": "ECE 3741"}
+        },
+        {
+          "id": "major-isye3025",
+          "type": "COURSE",
+          "course": {"code": "ISYE 3025"}
+        },
+        {
+          "id": "major-prob-stats",
+          "type": "OR",
+          "description": "Probability and Statistics (3 credit hours): MATH 3670 (Probability and Statistics with Applications), ECE 3077 (Prob/Stats for ECE), or ISYE 3770 (Statistics and Applications). Minimum grade C required (footnote 2).",
+          "courses": [
+            {"code": "MATH 3670"},
+            {"code": "ECE 3077"},
+            {"code": "ISYE 3770"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manufacturing-concentration",
+      "title": "Manufacturing Concentration",
+      "section_hours": 15,
+      "notes": "Includes two required courses (ME 3180 and ME 4215) plus three elective courses from the approved pool. Maximum 3 credit hours total from VIP courses and research/special problems (ME 4699, etc.) may count toward Concentration Electives (footnote 5).",
+      "requirements": [
+        {
+          "id": "conc-me3180",
+          "type": "COURSE",
+          "course": {"code": "ME 3180"}
+        },
+        {
+          "id": "conc-me4215",
+          "type": "COURSE",
+          "course": {"code": "ME 4215"}
+        },
+        {
+          "id": "conc-select-three",
+          "type": "SELECT_N",
+          "description": "Select three (9 credit hours) from: ME 4214, ME 4405, ME 4452, ME 4699 (Undergraduate Research), ME 4766, ME 4793. Maximum 3 hrs of VIP and research courses (ME 4699, etc.) toward Concentration (footnote 5).",
+          "count": 3,
+          "hours": 9,
+          "courses": [
+            {"code": "ME 4214"},
+            {"code": "ME 4405"},
+            {"code": "ME 4452"},
+            {"code": "ME 4699"},
+            {"code": "ME 4766"},
+            {"code": "ME 4793"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "title": "Free Electives",
+      "section_hours": 6,
+      "notes": "May not include CEE 2040, PHYS 2802, PHYS 2XXX AP credit equivalents, or MGT 2250 (footnote 4). No pass-fail except the Ethics Overlay course. At least 3 credit hours across Concentration Electives or Free Electives must be a 3000-level or higher ME course (footnote 3); excluded ME courses: ME 3141, ME 3700, ME 3720, ME 3743, ME 3744, ME 4699, ME 4741, ME 4742, ME 4753, ME 4903. VIP/research limits: maximum 6 hrs VIP or 6 hrs research (2699, 4699, 4903 any department), combined total not exceeding 9 hrs toward the degree (footnote 5).",
+      "requirements": [
+        {
+          "id": "free-electives-hours",
+          "type": "SELECT_HOURS",
+          "description": "Free elective coursework (6 credit hours). Excluded: CEE 2040, PHYS 2802, PHYS 2XXX AP equivalents, MGT 2250 (footnote 4). No pass-fail except Ethics Overlay.",
+          "hours": 6,
+          "category": "FREE_ELECTIVE"
+        }
+      ]
+    }
+  ],
+  "global_constraints": {
+    "notes": [
+      "No pass-fail grading allowed for any course except the Ethics Overlay requirement.",
+      "Ethics requirement (footnote 1): students must complete one GT-approved Ethics course during their program. May come from the HUM or SS category. Pass-fail allowed for this course only.",
+      "Minimum grade C required in all required MATH courses (footnote 2).",
+      "Minimum Major GPA of 2.0 required for graduation. Major GPA includes all required ME and COE courses in Core ME Requirements, plus MSE 2001 (FOS), ECE 3710, ECE 3741, ISYE 3025, and all Concentration courses. If a course is repeated, only the latest grade is included.",
+      "Upper-division ME elective requirement (footnote 3): at least 3 credit hours within Concentration Electives or Free Electives must be a 3000-level or higher ME course. Excluded ME courses: ME 3141, ME 3700, ME 3720, ME 3743, ME 3744, ME 4699, ME 4741, ME 4742, ME 4753, ME 4903.",
+      "Free elective exclusions (footnote 4): CEE 2040, PHYS 2802, PHYS 2XXX AP credit equivalents, and MGT 2250 may not count as free electives.",
+      "VIP and research credit limits (footnote 5): maximum 6 credit hours of VIP courses OR maximum 6 credit hours of undergraduate research and special problems (2699, 4699, 4903 from any department) may count toward degree requirements; combined total from both groups may not exceed 9 credit hours.",
+      "CHEM 1310 substitution (footnote 6): CHEM 1211K may substitute for CHEM 1310 in Field of Study. CHEM 1211K and CHEM 1212K are recommended for pre-health students.",
+      "Economics requirement (footnote 7): students must complete one of ECON 2100, ECON 2101, ECON 2105, ECON 2106. This course also satisfies 3 hours of Social Sciences and is not an additional credit requirement.",
+      "ECE 3710 credit hours: listed as 2 credit hours for the BSME program. ECE 3710 (2 hrs) paired with ECE 3741 (1 hr) = 3 combined hours in Other Engineering Requirements."
+    ]
+  }
+}

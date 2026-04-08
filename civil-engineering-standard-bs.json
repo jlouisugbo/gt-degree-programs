@@ -1,0 +1,419 @@
+{
+  "program_id": "civil-engineering-standard-bs",
+  "program_name": "Bachelor of Science in Civil Engineering (Standard)",
+  "program_url": "https://catalog.gatech.edu/programs/civil-engineering-bs/",
+  "college": "College of Engineering",
+  "school": "School of Civil and Environmental Engineering",
+  "degree_type": "BS",
+  "total_hours": 128,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "COURSE",
+          "course": { "code": "CS 1371" }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552" },
+          "min_grade": "C",
+          "footnote_refs": ["3"]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "phys-2211",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2211" },
+          "min_grade": "C",
+          "footnote_refs": ["2", "3"]
+        },
+        {
+          "id": "phys-2212",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2212" }
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551" },
+          "min_grade": "C",
+          "footnote_refs": ["3"]
+        },
+        {
+          "id": "linear-algebra",
+          "type": "OR",
+          "name": "Linear Algebra",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1553" } },
+            { "type": "COURSE", "course": { "code": "MATH 1554" } },
+            { "type": "COURSE", "course": { "code": "MATH 1564" } }
+          ],
+          "min_grade": "C",
+          "footnote_refs": ["3"]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9,
+          "notes": ["One required Economics course (ECON 2100, 2101, 2105, or 2106) from Major Requirements may count toward 3 of these 9 hours; see footnote 6."]
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "coe-2001",
+          "type": "COURSE",
+          "course": { "code": "COE 2001" },
+          "min_grade": "C",
+          "footnote_refs": ["3"]
+        },
+        {
+          "id": "math-2551",
+          "type": "COURSE",
+          "course": { "code": "MATH 2551" }
+        },
+        {
+          "id": "math-2552",
+          "type": "COURSE",
+          "course": { "code": "MATH 2552" },
+          "min_grade": "C",
+          "footnote_refs": ["3"]
+        },
+        {
+          "id": "chem-1310",
+          "type": "COURSE",
+          "course": { "code": "CHEM 1310" },
+          "min_grade": "C",
+          "footnote_refs": ["3"]
+        },
+        {
+          "id": "life-earth-science",
+          "type": "OR",
+          "name": "Life or Earth Science",
+          "hours": 4,
+          "children": [
+            {
+              "type": "AND",
+              "children": [
+                { "type": "COURSE", "course": { "code": "BIOS 1107" } },
+                { "type": "COURSE", "course": { "code": "BIOS 1107L" } }
+              ]
+            },
+            {
+              "type": "AND",
+              "children": [
+                { "type": "COURSE", "course": { "code": "BIOS 1108" } },
+                { "type": "COURSE", "course": { "code": "BIOS 1108L" } }
+              ]
+            },
+            { "type": "COURSE", "course": { "code": "EAS 2600" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Major Requirements",
+      "section_hours": 29,
+      "requirements": [
+        {
+          "id": "ethics-req",
+          "type": "SELECT_HOURS",
+          "name": "Ethics Requirement",
+          "hours_required": 3,
+          "options": [],
+          "constraints": "Any course from the GT Ethics approved course list. See advisor or https://catalog.gatech.edu for the current list.",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "economics-req",
+          "type": "OR",
+          "name": "Economics Requirement",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "ECON 2100" } },
+            { "type": "COURSE", "course": { "code": "ECON 2101" } },
+            { "type": "COURSE", "course": { "code": "ECON 2105" } },
+            { "type": "COURSE", "course": { "code": "ECON 2106" } }
+          ],
+          "notes": ["These 3 hours come from the Core IMPACTS Social Science budget — this course does not add additional hours beyond the 128 total; see footnote 6."],
+          "footnote_refs": ["6"]
+        },
+        {
+          "id": "cee-1070",
+          "type": "COURSE",
+          "course": { "code": "CEE 1070" }
+        },
+        {
+          "id": "cee-1090",
+          "type": "COURSE",
+          "course": { "code": "CEE 1090" }
+        },
+        {
+          "id": "cee-2040",
+          "type": "COURSE",
+          "course": { "code": "CEE 2040" }
+        },
+        {
+          "id": "cee-2090",
+          "type": "COURSE",
+          "course": { "code": "CEE 2090" }
+        },
+        {
+          "id": "cee-2300",
+          "type": "COURSE",
+          "course": { "code": "CEE 2300" }
+        },
+        {
+          "id": "cee-3020",
+          "type": "COURSE",
+          "course": { "code": "CEE 3020" }
+        },
+        {
+          "id": "cee-3040",
+          "type": "COURSE",
+          "course": { "code": "CEE 3040" }
+        },
+        {
+          "id": "cee-3090",
+          "type": "COURSE",
+          "course": { "code": "CEE 3090" }
+        },
+        {
+          "id": "statistics",
+          "type": "OR",
+          "name": "Statistics and Applications",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CEE 3770" } },
+            { "type": "COURSE", "course": { "code": "ISYE 3770" } },
+            { "type": "COURSE", "course": { "code": "MATH 3670" } }
+          ]
+        },
+        {
+          "id": "cee-4090",
+          "type": "COURSE",
+          "course": { "code": "CEE 4090" }
+        }
+      ]
+    },
+
+    {
+      "section": "College of Engineering Requirements",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "coe-3001",
+          "type": "COURSE",
+          "course": { "code": "COE 3001" }
+        }
+      ]
+    },
+
+    {
+      "section": "CE Breadth Electives",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "ce-breadth",
+          "type": "SELECT_N",
+          "name": "CE Breadth Electives",
+          "count": 3,
+          "hours": 9,
+          "options": [
+            { "type": "COURSE", "course": { "code": "CEE 3051" } },
+            { "type": "COURSE", "course": { "code": "CEE 4100" } },
+            { "type": "COURSE", "course": { "code": "CEE 4200" } },
+            { "type": "COURSE", "course": { "code": "CEE 4300" } },
+            { "type": "COURSE", "course": { "code": "CEE 3400" } },
+            { "type": "COURSE", "course": { "code": "CEE 4600" } }
+          ],
+          "notes": ["At least one of the three selected courses must be CEE 4200 (Hydraulic Engineering) or CEE 3400 (Introduction to Geotechnical Engineering)."]
+        }
+      ]
+    },
+
+    {
+      "section": "CE Technical Electives",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "ce-technical-electives",
+          "type": "SELECT_HOURS",
+          "name": "CE Technical Electives",
+          "hours_required": 18,
+          "options": [],
+          "constraints": "Any 3000-level or higher CEE course except CEE 4801, CEE 8811, and CEE 8812. Maximum 3 credit hours combined from CEE 4699 and CEE 4900. Only one non-CEE course allowed from: CHBE 2130, ME 3322, MSE 3001, COA 4010, CP 4010, CP 4020, CP 4310, CP 4510.",
+          "notes": ["Students must maintain a minimum GPA of 2.0 in all CEE courses."],
+          "footnote_refs": ["4"]
+        }
+      ]
+    },
+
+    {
+      "section": "Approved Electives",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "approved-electives",
+          "type": "SELECT_HOURS",
+          "name": "Approved Electives",
+          "hours_required": 6,
+          "options": [],
+          "constraints": "Maximum 3 credit hours of CEE 2699 allowed. MATH 1113, PHYS 2802, and PHYS 2XXX (AP credit) are not permitted.",
+          "footnote_refs": ["5"]
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "max_hours_pass_fail": 0,
+    "excluded_courses": ["CEE 4801"],
+    "notes": "No pass/fail grading allowed for any course in this program, with the exception of CS 1171 (which is inherently graded P/F)."
+  },
+
+  "conditional_rules": [
+    {
+      "if_completed": { "code": "PHYS 2231" },
+      "then_fulfills": ["phys-2211"],
+      "additional_hours_to": "approved-electives",
+      "description": "If PHYS 2231 (5 credit hours) is taken instead of PHYS 2211, it satisfies the PHYS 2211 requirement and the extra hour applies to Approved Electives. (Catalog labels this 'Free Electives'; mapped to Approved Electives since no Free Electives section exists.)"
+    },
+    {
+      "if_completed": { "code": "ECON 2100" },
+      "then_fulfills": [],
+      "additional_hours_to": "social-sciences",
+      "description": "ECON 2100 satisfies the Economics Requirement and may also be applied toward 3 hours of Core IMPACTS Social Science."
+    },
+    {
+      "if_completed": { "code": "ECON 2101" },
+      "then_fulfills": [],
+      "additional_hours_to": "social-sciences",
+      "description": "ECON 2101 satisfies the Economics Requirement and may also be applied toward 3 hours of Core IMPACTS Social Science."
+    },
+    {
+      "if_completed": { "code": "ECON 2105" },
+      "then_fulfills": [],
+      "additional_hours_to": "social-sciences",
+      "description": "ECON 2105 satisfies the Economics Requirement and may also be applied toward 3 hours of Core IMPACTS Social Science."
+    },
+    {
+      "if_completed": { "code": "ECON 2106" },
+      "then_fulfills": [],
+      "additional_hours_to": "social-sciences",
+      "description": "ECON 2106 satisfies the Economics Requirement and may also be applied toward 3 hours of Core IMPACTS Social Science."
+    }
+  ],
+
+  "footnotes": {
+    "1": "Students must complete one Ethics course during their program. See advisor or https://catalog.gatech.edu for the current approved Ethics course list.",
+    "2": "If PHYS 2231 is taken instead of PHYS 2211, the extra credit hour applies to Approved Electives.",
+    "3": "Minimum grade of C required.",
+    "4": "CE Technical Electives must be 3000-level or higher CEE courses. Exceptions: CEE 4801, CEE 8811, and CEE 8812 are excluded. Maximum of 3 combined credit hours of CEE 4699 and CEE 4900. Only one non-CEE course is allowed, chosen from: CHBE 2130, ME 3322, MSE 3001, COA 4010, CP 4010, CP 4020, CP 4310, CP 4510.",
+    "5": "Maximum 3 credit hours of CEE 2699 allowed toward Approved Electives. MATH 1113, PHYS 2802, and PHYS 2XXX (AP credit) are not permitted.",
+    "6": "The Economics Requirement may be fulfilled by one of ECON 2100, 2101, 2105, or 2106. That same course may also be applied toward Core IMPACTS Social Science credit hours, subject to advisor approval."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/civil-engineering-bs/",
+    "notes": "Economics Requirement (3 hrs) is cross-counted with Social Sciences (9 hrs). The economics-req node is included in Major Requirements but its 3 hours come from the SS budget; section_hours for Major = 29 (excludes ECON). Total section_hours correctly sums to 128."
+  }
+}

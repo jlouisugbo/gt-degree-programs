@@ -1,0 +1,363 @@
+{
+  "id": "physics-business-option-bs",
+  "name": "Physics - Business Option",
+  "degree_type": "BS",
+  "total_hours": 122,
+  "college": "College of Sciences",
+  "department": "School of Physics",
+  "catalog_year": "2025-2026",
+  "sections": [
+    {
+      "id": "wellness",
+      "title": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness-course",
+          "type": "OR",
+          "courses": [
+            {"code": "APPH 1040"},
+            {"code": "APPH 1050"},
+            {"code": "APPH 1060"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "title": "Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "ip-cs",
+          "type": "OR",
+          "courses": [
+            {"code": "CS 1301"},
+            {"code": "CS 1371"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-quantitative",
+      "title": "Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "mq-math1552",
+          "type": "COURSE",
+          "course": {"code": "MATH 1552"}
+        }
+      ]
+    },
+    {
+      "id": "political-science",
+      "title": "Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "ps-us-history",
+          "type": "OR",
+          "courses": [
+            {"code": "HIST 2111"},
+            {"code": "HIST 2112"},
+            {"code": "INTA 1200"},
+            {"code": "POL 1101"},
+            {"code": "PUBP 3000"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "communicating-writing",
+      "title": "Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "writing-engl1101",
+          "type": "COURSE",
+          "course": {"code": "ENGL 1101"}
+        },
+        {
+          "id": "writing-engl1102",
+          "type": "COURSE",
+          "course": {"code": "ENGL 1102"}
+        }
+      ]
+    },
+    {
+      "id": "humanities-ethics",
+      "title": "Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "hum-any",
+          "type": "CATEGORY",
+          "category": "HUM",
+          "hours": 6
+        }
+      ]
+    },
+    {
+      "id": "technology-math-sciences",
+      "title": "Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "notes": "Linear algebra option: MATH 1553 (2 hrs, standard), MATH 1554 (Linear Algebra, 4 hrs), or MATH 1564 (Linear Algebra with Abstract Vector Spaces, 2 hrs). Footnote 1: if PHYS 2231 (studio version) is taken instead of PHYS 2211, the extra credit hour counts toward Physics or Technical Electives. Footnote 6: if PHYS 2232 is taken instead of PHYS 2212, the extra credit hour counts toward Physics or Technical Electives.",
+      "requirements": [
+        {
+          "id": "tms-phys2211",
+          "type": "OR",
+          "description": "Introductory Physics I (4 credit hours): PHYS 2211 (standard) or PHYS 2231 (studio version; extra hour goes to Physics/Tech Electives per footnote 1).",
+          "courses": [
+            {"code": "PHYS 2211"},
+            {"code": "PHYS 2231"}
+          ]
+        },
+        {
+          "id": "tms-phys2212",
+          "type": "OR",
+          "description": "Introductory Physics II (4 credit hours): PHYS 2212 (standard) or PHYS 2232 (studio version; extra hour goes to Physics/Tech Electives per footnote 6).",
+          "courses": [
+            {"code": "PHYS 2212"},
+            {"code": "PHYS 2232"}
+          ]
+        },
+        {
+          "id": "tms-math1551",
+          "type": "COURSE",
+          "course": {"code": "MATH 1551"}
+        },
+        {
+          "id": "tms-linear-algebra",
+          "type": "OR",
+          "description": "Linear algebra: MATH 1553 (2 hrs, standard), MATH 1554 (4 hrs), or MATH 1564 (2 hrs).",
+          "courses": [
+            {"code": "MATH 1553"},
+            {"code": "MATH 1554"},
+            {"code": "MATH 1564"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social-sciences",
+      "title": "Social Sciences",
+      "section_hours": 9,
+      "notes": "ECON 2106 (Principles of Microeconomics) is required for the Business Option and satisfies 3 hours of Social Sciences (footnote 7). Students pursuing the Business Option should ensure ECON 2106 is used here.",
+      "requirements": [
+        {
+          "id": "ss-any",
+          "type": "CATEGORY",
+          "category": "SS",
+          "hours": 9
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "title": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "fos-math2551",
+          "type": "COURSE",
+          "course": {"code": "MATH 2551"}
+        },
+        {
+          "id": "fos-math2552",
+          "type": "COURSE",
+          "course": {"code": "MATH 2552"}
+        },
+        {
+          "id": "fos-chem",
+          "type": "OR",
+          "description": "General Chemistry (4 credit hours): CHEM 1310 (Principles of General Chemistry for Engineers) or CHEM 1211K (Chemical Principles I).",
+          "courses": [
+            {"code": "CHEM 1310"},
+            {"code": "CHEM 1211K"}
+          ]
+        },
+        {
+          "id": "fos-phys2213",
+          "type": "COURSE",
+          "course": {"code": "PHYS 2213"}
+        },
+        {
+          "id": "fos-phys2xxx-elective",
+          "type": "SELECT_HOURS",
+          "description": "Any PHYS 2XXX course not already counted in Field of Study or TMS requirements — 3 credit hours; MATH 2106 (Foundations of Mathematical Proof) is an approved alternative.",
+          "hours": 3,
+          "category": "PHYS_2XXX_ELECTIVE"
+        }
+      ]
+    },
+    {
+      "id": "upper-level-physics",
+      "title": "Upper-Level Physics",
+      "section_hours": 26,
+      "notes": "Minimum 2.0 GPA in all PHYS courses at the 3000-level or higher is required for graduation.",
+      "requirements": [
+        {
+          "id": "phys-3122",
+          "type": "COURSE",
+          "course": {"code": "PHYS 3122"}
+        },
+        {
+          "id": "phys-3123",
+          "type": "COURSE",
+          "course": {"code": "PHYS 3123"}
+        },
+        {
+          "id": "phys-3141",
+          "type": "COURSE",
+          "course": {"code": "PHYS 3141"}
+        },
+        {
+          "id": "phys-3143",
+          "type": "COURSE",
+          "course": {"code": "PHYS 3143"}
+        },
+        {
+          "id": "phys-3201",
+          "type": "COURSE",
+          "course": {"code": "PHYS 3201"}
+        },
+        {
+          "id": "phys-4142",
+          "type": "COURSE",
+          "course": {"code": "PHYS 4142"}
+        },
+        {
+          "id": "phys-4143",
+          "type": "COURSE",
+          "course": {"code": "PHYS 4143"}
+        },
+        {
+          "id": "phys-4321",
+          "type": "COURSE",
+          "course": {"code": "PHYS 4321"}
+        },
+        {
+          "id": "phys-4604",
+          "type": "COURSE",
+          "course": {"code": "PHYS 4604"}
+        },
+        {
+          "id": "phys-4605",
+          "type": "COURSE",
+          "course": {"code": "PHYS 4605"}
+        }
+      ]
+    },
+    {
+      "id": "physics-technical-electives",
+      "title": "Physics or Technical Electives",
+      "section_hours": 18,
+      "notes": "Approved courses (footnote 2): any PHYS course, or CHEM 3411, CHEM 3412, CHEM 3511, EAS 2750, EAS 4300, EAS 4430, MATH 2106, MATH 3215, MATH 3235, MATH 4320, MATH 4347, MATH 4348, MATH 4581, NRE 3301, NRE 4610. Minimum of one lab course from PHYS 3208, PHYS 3209, or PHYS 4322 required (footnote 3). Maximum of 6 credit hours below 3000-level (footnote 4). Maximum of 9 credit hours of PHYS 2699 or PHYS 4699 (footnote 5).",
+      "requirements": [
+        {
+          "id": "phys-lab-requirement",
+          "type": "SELECT_N",
+          "description": "Laboratory requirement (footnote 3): at least one course from PHYS 3208, PHYS 3209, or PHYS 4322 must be completed as part of Physics or Technical Electives.",
+          "count": 1,
+          "hours": 3,
+          "courses": [
+            {"code": "PHYS 3208"},
+            {"code": "PHYS 3209"},
+            {"code": "PHYS 4322"}
+          ]
+        },
+        {
+          "id": "phys-tech-remaining",
+          "type": "SELECT_HOURS",
+          "description": "Additional Physics or Technical Electives — 15 credit hours from any PHYS course or approved technical courses: CHEM 3411, CHEM 3412, CHEM 3511, EAS 2750, EAS 4300, EAS 4430, MATH 2106, MATH 3215, MATH 3235, MATH 4320, MATH 4347, MATH 4348, MATH 4581, NRE 3301, NRE 4610 (footnote 2). Max 6 hrs below 3000-level (footnote 4). Max 9 hrs PHYS 2699/4699 (footnote 5).",
+          "hours": 15,
+          "category": "PHYS_TECH_ELECTIVE"
+        }
+      ]
+    },
+    {
+      "id": "business-option",
+      "title": "Business Option",
+      "section_hours": 12,
+      "notes": "ECON 2106 (Principles of Microeconomics) is required for the Business Option and must be completed, but its 3 credit hours count toward Core IMPACTS Social Sciences — not added to this section's hours (footnote 7).",
+      "requirements": [
+        {
+          "id": "bus-acct-mgt",
+          "type": "OR",
+          "description": "Accounting requirement (3 credit hours): ACCT 2101 (Accounting I: Financial Accounting) or MGT 3000 (Financial and Managerial Accounting).",
+          "courses": [
+            {"code": "ACCT 2101"},
+            {"code": "MGT 3000"}
+          ]
+        },
+        {
+          "id": "bus-ob",
+          "type": "OR",
+          "description": "Organizational Behavior/Management requirement (3 credit hours): MGT 3101 (Organizational Behavior), MGT 3150 (Principles of Management), or PSYC 2220 (Industrial/Organizational Psychology).",
+          "courses": [
+            {"code": "MGT 3101"},
+            {"code": "MGT 3150"},
+            {"code": "PSYC 2220"}
+          ]
+        },
+        {
+          "id": "bus-select-two",
+          "type": "SELECT_N",
+          "description": "Choose two courses (6 credit hours) from the approved MGT elective pool.",
+          "count": 2,
+          "hours": 6,
+          "courses": [
+            {"code": "MGT 3062"},
+            {"code": "MGT 3078"},
+            {"code": "MGT 3300"},
+            {"code": "MGT 3660"},
+            {"code": "MGT 4015"},
+            {"code": "MGT 4026"},
+            {"code": "MGT 4029"},
+            {"code": "MGT 4030"},
+            {"code": "MGT 4190"},
+            {"code": "MGT 4191"},
+            {"code": "MGT 4192"},
+            {"code": "MGT 4193"},
+            {"code": "MGT 4194"},
+            {"code": "MGT 4303"},
+            {"code": "MGT 4304"},
+            {"code": "MGT 4307"},
+            {"code": "MGT 4335"},
+            {"code": "MGT 4610"},
+            {"code": "MGT 4670"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "title": "Free Electives",
+      "section_hours": 3,
+      "notes": "Pass-fail grading is ONLY allowed for Free Electives in this program (not for Ethics overlay or any other requirement).",
+      "requirements": [
+        {
+          "id": "free-electives-hours",
+          "type": "SELECT_HOURS",
+          "description": "Free elective coursework (3 credit hours). Pass-fail is permitted for free electives only.",
+          "hours": 3,
+          "category": "FREE_ELECTIVE"
+        }
+      ]
+    }
+  ],
+  "global_constraints": {
+    "notes": [
+      "Pass-fail grading is ONLY allowed for Free Electives. No pass-fail permitted for any other section including Ethics courses.",
+      "Minimum 2.0 GPA in all PHYS courses at the 3000-level or higher required for graduation.",
+      "ECON 2106 (Principles of Microeconomics) is required for the Business Option (footnote 7). Its 3 credit hours satisfy 3 hours of Core IMPACTS Social Sciences and are not counted additionally in the Business Option section.",
+      "Studio physics substitutions (footnotes 1 and 6): if PHYS 2231 is taken instead of PHYS 2211, or PHYS 2232 instead of PHYS 2212, the extra credit hour from the studio version counts toward Physics or Technical Electives.",
+      "Physics or Technical Electives approved courses (footnote 2): any PHYS course, or CHEM 3411, CHEM 3412, CHEM 3511, EAS 2750, EAS 4300, EAS 4430, MATH 2106, MATH 3215, MATH 3235, MATH 4320, MATH 4347, MATH 4348, MATH 4581, NRE 3301, NRE 4610.",
+      "Lab course requirement (footnote 3): at least one course from PHYS 3208, PHYS 3209, or PHYS 4322 must be taken as part of Physics or Technical Electives.",
+      "Physics or Technical Electives level limit (footnote 4): maximum 6 credit hours below the 3000-level.",
+      "Physics research credit limit (footnote 5): maximum 9 credit hours of PHYS 2699 or PHYS 4699 may count toward Physics or Technical Electives.",
+      "Field of Study PHYS 2XXX slot: any PHYS 2XXX course not already used in TMS or FOS, or MATH 2106, satisfies the 3-credit-hour requirement."
+    ]
+  }
+}

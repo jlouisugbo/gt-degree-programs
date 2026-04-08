@@ -1,0 +1,333 @@
+{
+  "id": "mathematics-pure-mathematics-bs",
+  "name": "Mathematics - Pure Mathematics",
+  "degree_type": "BS",
+  "total_hours": 122,
+  "college": "College of Sciences",
+  "department": "School of Mathematics",
+  "catalog_year": "2025-2026",
+  "sections": [
+    {
+      "id": "wellness",
+      "title": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness-course",
+          "type": "OR",
+          "courses": [
+            {"code": "APPH 1040"},
+            {"code": "APPH 1050"},
+            {"code": "APPH 1060"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "title": "Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "ip-cs1301",
+          "type": "COURSE",
+          "course": {"code": "CS 1301"}
+        }
+      ]
+    },
+    {
+      "id": "math-quantitative",
+      "title": "Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "mq-math1552",
+          "type": "COURSE",
+          "course": {"code": "MATH 1552"}
+        }
+      ]
+    },
+    {
+      "id": "political-science",
+      "title": "Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "ps-us-history",
+          "type": "OR",
+          "courses": [
+            {"code": "HIST 2111"},
+            {"code": "HIST 2112"},
+            {"code": "INTA 1200"},
+            {"code": "POL 1101"},
+            {"code": "PUBP 3000"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "humanities-ethics",
+      "title": "Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "hum-any",
+          "type": "CATEGORY",
+          "category": "HUM",
+          "hours": 6
+        }
+      ]
+    },
+    {
+      "id": "communicating-writing",
+      "title": "Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "writing-engl1101",
+          "type": "COURSE",
+          "course": {"code": "ENGL 1101"}
+        },
+        {
+          "id": "writing-engl1102",
+          "type": "COURSE",
+          "course": {"code": "ENGL 1102"}
+        }
+      ]
+    },
+    {
+      "id": "technology-math-sciences",
+      "title": "Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "notes": "Lab Science (8 hrs) typically consists of two 4-credit laboratory science courses. If PHYS 2231 is taken, the extra credit hour goes toward Free Electives (footnote 1). If MATH 1554 (4 hrs) is used for the linear algebra slot instead of MATH 1553 (2 hrs), the 2 extra hours are accounted for outside TMS.",
+      "requirements": [
+        {
+          "id": "tms-lab-science",
+          "type": "SELECT_HOURS",
+          "description": "Laboratory Science (8 credit hours) — typically two 4-credit approved laboratory science courses. If PHYS 2231 is taken, the extra credit hour above the requirement goes toward Free Electives (footnote 1).",
+          "hours": 8,
+          "category": "LAB_SCIENCE"
+        },
+        {
+          "id": "tms-diff-calc",
+          "type": "OR",
+          "description": "Differential Calculus (2 credit hours): MATH 1551 (Differential Calculus) or MATH 1550 (Introduction to Differential Calculus).",
+          "courses": [
+            {"code": "MATH 1551"},
+            {"code": "MATH 1550"}
+          ]
+        },
+        {
+          "id": "tms-linear-algebra",
+          "type": "OR",
+          "description": "Linear Algebra (2 credit hours standard): MATH 1553 (Introduction to Linear Algebra, 2 hrs), MATH 1554 (Linear Algebra, 4 hrs), or MATH 1564 (Linear Algebra with Abstract Vector Spaces, 2 hrs). Note: MATH 1554 is 4 credit hours; the 2 extra hours above this 2-hr slot are accounted for outside TMS.",
+          "courses": [
+            {"code": "MATH 1553"},
+            {"code": "MATH 1554"},
+            {"code": "MATH 1564"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social-sciences",
+      "title": "Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "ss-any",
+          "type": "CATEGORY",
+          "category": "SS",
+          "hours": 9
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "title": "Field of Study",
+      "section_hours": 36,
+      "notes": "Minimum grade of C required for MATH 4107, MATH 4317, and MATH 4320 (footnote 2). Includes base FOS courses, Bridging Courses, and Upper Level Foundation Courses.",
+      "requirements": [
+        {
+          "id": "fos-phys2212",
+          "type": "COURSE",
+          "course": {"code": "PHYS 2212"}
+        },
+        {
+          "id": "fos-cs1331",
+          "type": "COURSE",
+          "course": {"code": "CS 1331"}
+        },
+        {
+          "id": "fos-multivariable-calc",
+          "type": "OR",
+          "description": "Multivariable Calculus (4 credit hours): MATH 2551 or MATH 2561 (Honors).",
+          "courses": [
+            {"code": "MATH 2551"},
+            {"code": "MATH 2561"}
+          ]
+        },
+        {
+          "id": "fos-diff-equations",
+          "type": "OR",
+          "description": "Differential Equations (4 credit hours): MATH 2552 or MATH 2562 (Honors).",
+          "courses": [
+            {"code": "MATH 2552"},
+            {"code": "MATH 2562"}
+          ]
+        },
+        {
+          "id": "fos-math2106",
+          "type": "COURSE",
+          "course": {"code": "MATH 2106"}
+        },
+        {
+          "id": "fos-bridge-math3012",
+          "type": "COURSE",
+          "course": {"code": "MATH 3012"}
+        },
+        {
+          "id": "fos-bridge-math3235",
+          "type": "COURSE",
+          "course": {"code": "MATH 3235"}
+        },
+        {
+          "id": "fos-bridge-math3406",
+          "type": "COURSE",
+          "course": {"code": "MATH 3406"}
+        },
+        {
+          "id": "fos-upper-math4107",
+          "type": "COURSE",
+          "course": {"code": "MATH 4107"}
+        },
+        {
+          "id": "fos-upper-math4317",
+          "type": "COURSE",
+          "course": {"code": "MATH 4317"}
+        },
+        {
+          "id": "fos-upper-math4320",
+          "type": "COURSE",
+          "course": {"code": "MATH 4320"}
+        }
+      ]
+    },
+    {
+      "id": "pure-math-concentration",
+      "title": "Pure Mathematics Concentration",
+      "section_hours": 18,
+      "notes": "No double-counting: MATH 4108, MATH 4150, MATH 4431, MATH 4432, and MATH 4441 appear in both the OR fixed slots and the select-9 pool. A course used to satisfy an OR fixed slot may not also be counted toward the select-9 requirement. Group A/B constraint: MATH 4318 (Group A) + the OR algebra slot (MATH 4108 or MATH 4150, both Group A) + the OR topology/geometry slot (MATH 4431, MATH 4432, or MATH 4441, all Group A) guarantee 3 Group A courses; a 4th is needed from select-9 or Math Elective. See global_constraints for full Group A and Group B lists. MATH 4699 must be an approved topic related to the concentration and can only be used once (footnote 3).",
+      "requirements": [
+        {
+          "id": "conc-math4318",
+          "type": "COURSE",
+          "course": {"code": "MATH 4318"}
+        },
+        {
+          "id": "conc-algebra2",
+          "type": "OR",
+          "description": "Abstract Algebra II or Number Theory (3 credit hours, both Group A): MATH 4108 (Introduction to Abstract Algebra II) or MATH 4150 (Introduction to Number Theory). The chosen course may not also be used in the select-9 requirement.",
+          "courses": [
+            {"code": "MATH 4108"},
+            {"code": "MATH 4150"}
+          ]
+        },
+        {
+          "id": "conc-topology-geometry",
+          "type": "OR",
+          "description": "Topology or Geometry (3 credit hours, all Group A): MATH 4431 (Introductory Topology), MATH 4432 (Introduction to Algebraic Topology), or MATH 4441 (Differential Geometry). The chosen course may not also be used in the select-9 requirement.",
+          "courses": [
+            {"code": "MATH 4431"},
+            {"code": "MATH 4432"},
+            {"code": "MATH 4441"}
+          ]
+        },
+        {
+          "id": "conc-select9",
+          "type": "SELECT_N",
+          "description": "Select 9 credit hours (3 courses) from the concentration elective pool. Courses used to satisfy the OR fixed slots above (MATH 4108, MATH 4150, MATH 4431, MATH 4432, MATH 4441) may not be double-counted here. Group A courses in pool: MATH 4022, MATH 4032, MATH 4108, MATH 4150, MATH 4221, MATH 4347, MATH 4431, MATH 4432, MATH 4441, MATH 4541. Group B courses in pool: MATH 4222, MATH 4348, MATH 4542, MATH 4699. MATH 4699 must be an approved concentration-related topic and can only be used once (footnote 3).",
+          "count": 3,
+          "hours": 9,
+          "courses": [
+            {"code": "MATH 4022"},
+            {"code": "MATH 4032"},
+            {"code": "MATH 4108"},
+            {"code": "MATH 4150"},
+            {"code": "MATH 4221"},
+            {"code": "MATH 4222"},
+            {"code": "MATH 4347"},
+            {"code": "MATH 4348"},
+            {"code": "MATH 4431"},
+            {"code": "MATH 4432"},
+            {"code": "MATH 4441"},
+            {"code": "MATH 4541"},
+            {"code": "MATH 4542"},
+            {"code": "MATH 4699"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-elective",
+      "title": "Mathematics Elective",
+      "section_hours": 3,
+      "notes": "Group A/B rule: if 4 Group A courses have been completed across the concentration and this elective combined, the elective may be from Group A or Group B. Otherwise, this elective must come from Group A. Group A: MATH 3236, MATH 4022, MATH 4032, MATH 4108, MATH 4150, MATH 4210, MATH 4221, MATH 4261, MATH 4318, MATH 4347, MATH 4431, MATH 4432, MATH 4441, MATH 4541, MATH 4640. Group B (allowed only if 4 Group A complete): MATH 4080/MATH 4090, MATH 4222, MATH 4255, MATH 4262, MATH 4280, MATH 4348, MATH 4542, MATH 4580, MATH 4581, MATH 4641, MATH 4699, MATH 4755, MATH 4777, MATH 4782, MATH 4801, MATH 4802, CS 3510/CS 3511, CS 4510, CS 4540, CS 4641, CX 4140, CX 4240, ISYE 3133, ISYE 4133.",
+      "requirements": [
+        {
+          "id": "math-elective-course",
+          "type": "SELECT_HOURS",
+          "description": "Mathematics Elective (3 credit hours). Must come from Group A unless 4 Group A courses are already satisfied across the concentration and this elective; then Group B is also allowed. See section notes for full Group A and Group B lists.",
+          "hours": 3,
+          "category": "MATH_ELECTIVE"
+        }
+      ]
+    },
+    {
+      "id": "engineering-science-electives",
+      "title": "Engineering or Science Electives",
+      "section_hours": 9,
+      "notes": "Eligible departments: BIOS, CHEM, EAS, PHYS, PSYC, ECON, CS, CX, AE, BMED, CEE, CHBE, ECE, ISYE, MSE, ME — at the 3000 level or higher (footnote 4). CEE 3770, ISYE 3770, CS 4001, and CS 4002 are not allowed (footnote 4). Two courses must be from the same school/department (footnote 5). May not duplicate other degree requirements.",
+      "requirements": [
+        {
+          "id": "eng-sci-electives",
+          "type": "SELECT_HOURS",
+          "description": "Engineering or Science Electives (9 credit hours) from BIOS, CHEM, EAS, PHYS, PSYC, ECON, CS, CX, AE, BMED, CEE, CHBE, ECE, ISYE, MSE, or ME at 3000-level or higher. Excluded: CEE 3770, ISYE 3770, CS 4001, CS 4002. At least two of the three courses must share the same school/department (footnote 5).",
+          "hours": 9,
+          "category": "ENG_SCI_ELECTIVE"
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "title": "Free Electives",
+      "section_hours": 11,
+      "notes": "Restricted courses not allowed as free electives (footnote 6): MATH 1113, MATH 11X3 (any 1000-level MATH course with pattern 11x3), MATH 3670, CEE 3770, ISYE 3770. If fewer than 4 Group A courses are completed through concentration + Math Elective, the shortfall must be made up here using Group A courses. Pass-fail only allowed for Free Electives.",
+      "requirements": [
+        {
+          "id": "free-electives-hours",
+          "type": "SELECT_HOURS",
+          "description": "Free elective coursework (11 credit hours). Excluded: MATH 1113, MATH 11X3, MATH 3670, CEE 3770, ISYE 3770. If 4 Group A courses are not completed through concentration and Math Elective, remaining Group A shortfall must be taken here.",
+          "hours": 11,
+          "category": "FREE_ELECTIVE"
+        }
+      ]
+    }
+  ],
+  "global_constraints": {
+    "notes": [
+      "Pass-fail only allowed for Free Electives.",
+      "Minimum grade of C required for MATH 4107, MATH 4317, and MATH 4320 (footnote 2).",
+      "Group A/B constraint: Four courses from Group A must be completed. The concentration guarantees at least 3 Group A courses: MATH 4318 (fixed, Group A) + one of MATH 4108/MATH 4150 (both Group A) + one of MATH 4431/MATH 4432/MATH 4441 (all Group A). A 4th Group A course is needed from the select-9 pool, the Math Elective, or Free Electives. If 4 Group A courses are satisfied via concentration + Math Elective, the Math Elective may come from Group A or Group B; otherwise Math Elective must be Group A, and any remaining deficit must be completed as Free Electives from Group A.",
+      "Group A list: MATH 3236, MATH 4022, MATH 4032, MATH 4108, MATH 4150, MATH 4210, MATH 4221, MATH 4261, MATH 4318, MATH 4347, MATH 4431, MATH 4432, MATH 4441, MATH 4541, MATH 4640.",
+      "Group B list (allowed for Math Elective only if 4 Group A courses are complete): MATH 4080/MATH 4090, MATH 4222, MATH 4255, MATH 4262, MATH 4280, MATH 4348, MATH 4542, MATH 4580, MATH 4581, MATH 4641, MATH 4699, MATH 4755, MATH 4777, MATH 4782, MATH 4801, MATH 4802, CS 3510/CS 3511, CS 4510, CS 4540, CS 4641, CX 4140, CX 4240, ISYE 3133, ISYE 4133.",
+      "No double-counting in concentration: MATH 4108, MATH 4150, MATH 4431, MATH 4432, and MATH 4441 appear in both the OR fixed slots and the select-9 elective pool. A course used to satisfy an OR slot may not also be counted toward the select-9 requirement.",
+      "MATH 4699 restriction (footnote 3): MATH 4699 (Undergraduate Research) must be an approved topic related to the Pure Mathematics concentration and can only be used once across the degree.",
+      "Engineering/Science Elective restrictions (footnote 4): Courses must be from BIOS, CHEM, EAS, PHYS, PSYC, ECON, CS, CX, AE, BMED, CEE, CHBE, ECE, ISYE, MSE, or ME at the 3000-level or higher. CEE 3770, ISYE 3770, CS 4001, and CS 4002 are excluded.",
+      "Engineering/Science Elective same-school rule (footnote 5): At least two of the three Engineering or Science Elective courses must be from the same school/department.",
+      "Free Elective exclusions (footnote 6): MATH 1113, MATH 11X3 (1000-level MATH courses with the 11x3 pattern), MATH 3670, CEE 3770, and ISYE 3770 may not count toward free electives.",
+      "PHYS 2231 note (footnote 1): If PHYS 2231 is taken (e.g., as a lab science component), any extra credit hour beyond what is needed for TMS Lab Science goes toward Free Electives.",
+      "Field of Study includes three subsections: Base FOS courses (PHYS 2212, CS 1331, MATH 2551, MATH 2552, MATH 2106 = 18 hrs), Bridging Courses (MATH 3012, MATH 3235, MATH 3406 = 9 hrs), and Upper Level Foundation Courses (MATH 4107, MATH 4317, MATH 4320 = 9 hrs), totaling 36 hrs."
+    ]
+  }
+}

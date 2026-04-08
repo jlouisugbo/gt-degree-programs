@@ -1,0 +1,369 @@
+{
+  "id": "electrical-engineering-circuit-technology-telecommunications-bs",
+  "name": "Electrical Engineering - Circuit Technology and Telecommunications",
+  "degree_type": "BS",
+  "total_hours": 129,
+  "college": "College of Engineering",
+  "department": "School of Electrical and Computer Engineering",
+  "catalog_year": "2025-2026",
+  "sections": [
+    {
+      "id": "wellness",
+      "title": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness-course",
+          "type": "OR",
+          "courses": [
+            {"code": "APPH 1040"},
+            {"code": "APPH 1050"},
+            {"code": "APPH 1060"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "title": "Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "ip-cs1301",
+          "type": "COURSE",
+          "course": {"code": "CS 1301"}
+        }
+      ]
+    },
+    {
+      "id": "math-quantitative",
+      "title": "Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "mq-math1552",
+          "type": "COURSE",
+          "course": {"code": "MATH 1552"}
+        }
+      ]
+    },
+    {
+      "id": "political-science",
+      "title": "Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "ps-us-history",
+          "type": "OR",
+          "courses": [
+            {"code": "HIST 2111"},
+            {"code": "HIST 2112"},
+            {"code": "INTA 1200"},
+            {"code": "POL 1101"},
+            {"code": "PUBP 3000"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "humanities-ethics",
+      "title": "Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "notes": "At least one course must satisfy the Ethics requirement (footnote 1). Ethics-approved courses count toward these 6 hours. For a complete list of Ethics courses see the GT catalog.",
+      "requirements": [
+        {
+          "id": "hum-any",
+          "type": "CATEGORY",
+          "category": "HUM",
+          "hours": 6
+        }
+      ]
+    },
+    {
+      "id": "communicating-writing",
+      "title": "Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "writing-engl1101",
+          "type": "COURSE",
+          "course": {"code": "ENGL 1101"}
+        },
+        {
+          "id": "writing-engl1102",
+          "type": "COURSE",
+          "course": {"code": "ENGL 1102"}
+        }
+      ]
+    },
+    {
+      "id": "technology-math-sciences",
+      "title": "Technology, Mathematics, and Sciences",
+      "section_hours": 14,
+      "requirements": [
+        {
+          "id": "tms-phys2211",
+          "type": "COURSE",
+          "course": {"code": "PHYS 2211"}
+        },
+        {
+          "id": "tms-phys2212",
+          "type": "COURSE",
+          "course": {"code": "PHYS 2212"}
+        },
+        {
+          "id": "tms-math1551",
+          "type": "COURSE",
+          "course": {"code": "MATH 1551"}
+        },
+        {
+          "id": "tms-math1554",
+          "type": "COURSE",
+          "course": {"code": "MATH 1554"}
+        }
+      ]
+    },
+    {
+      "id": "social-sciences",
+      "title": "Social Sciences",
+      "section_hours": 9,
+      "notes": "ECON 2100, ECON 2101, ECON 2105, or ECON 2106 (Economics Requirement listed in Major Requirements) satisfies 3 of these 9 credit hours (footnote 10). Students need 6 additional SS hours beyond the ECON course.",
+      "requirements": [
+        {
+          "id": "ss-any",
+          "type": "CATEGORY",
+          "category": "SS",
+          "hours": 9
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "title": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "fos-chem",
+          "type": "OR",
+          "description": "General Chemistry requirement.",
+          "courses": [
+            {"code": "CHEM 1310"},
+            {"code": "CHEM 1211K"}
+          ]
+        },
+        {
+          "id": "fos-ece2020",
+          "type": "COURSE",
+          "course": {"code": "ECE 2020"}
+        },
+        {
+          "id": "fos-math2551",
+          "type": "COURSE",
+          "course": {"code": "MATH 2551"}
+        },
+        {
+          "id": "fos-math2552",
+          "type": "COURSE",
+          "course": {"code": "MATH 2552"}
+        },
+        {
+          "id": "fos-science-elective",
+          "type": "SELECT_HOURS",
+          "description": "Science Elective — any academic course from the Schools of Biological Sciences, Chemistry, Earth and Atmospheric Sciences, or Physics. Research credits may not apply (footnote 3).",
+          "hours": 3,
+          "category": "SCIENCE_ELECTIVE"
+        }
+      ]
+    },
+    {
+      "id": "major-requirements",
+      "title": "Major Requirements",
+      "section_hours": 53,
+      "notes": "The Economics Requirement (ECON 2100/2101/2105/2106, 3 hrs) also satisfies 3 hours of the Social Sciences section; those 3 hrs are attributed to Social Sciences in section accounting (footnote 10). section_hours above (53) therefore excludes the 3 ECON hours. Minimum grade of C required for all courses marked with footnote 2. Pass-fail allowed only for ECE 1100 and ECE 3005 within this section.",
+      "requirements": [
+        {
+          "id": "major-economics",
+          "type": "OR",
+          "description": "Economics Requirement (3 credit hours) — also satisfies 3 hours of Social Sciences (footnote 10). Hours are counted in the Social Sciences section.",
+          "courses": [
+            {"code": "ECON 2100"},
+            {"code": "ECON 2101"},
+            {"code": "ECON 2105"},
+            {"code": "ECON 2106"}
+          ]
+        },
+        {
+          "id": "major-probstats",
+          "type": "OR",
+          "description": "Probability/Statistics requirement — must be taken for letter grade (footnote 6).",
+          "courses": [
+            {"code": "CEE 3770"},
+            {"code": "ISYE 3770"},
+            {"code": "MATH 3670"},
+            {"code": "ECE 3077"}
+          ]
+        },
+        {
+          "id": "major-ece1100",
+          "type": "COURSE",
+          "course": {"code": "ECE 1100"}
+        },
+        {
+          "id": "major-ece2026",
+          "type": "COURSE",
+          "course": {"code": "ECE 2026"}
+        },
+        {
+          "id": "major-ece2031",
+          "type": "COURSE",
+          "course": {"code": "ECE 2031"}
+        },
+        {
+          "id": "major-ece2035",
+          "type": "OR",
+          "courses": [
+            {"code": "ECE 2035"},
+            {"code": "ECE 2036"}
+          ]
+        },
+        {
+          "id": "major-ece2040",
+          "type": "COURSE",
+          "course": {"code": "ECE 2040"}
+        },
+        {
+          "id": "major-ece3005",
+          "type": "COURSE",
+          "course": {"code": "ECE 3005"}
+        },
+        {
+          "id": "major-ece3025",
+          "type": "COURSE",
+          "course": {"code": "ECE 3025"}
+        },
+        {
+          "id": "major-ece3040",
+          "type": "COURSE",
+          "course": {"code": "ECE 3040"}
+        },
+        {
+          "id": "major-ece3043",
+          "type": "COURSE",
+          "course": {"code": "ECE 3043"}
+        },
+        {
+          "id": "major-ct-ece3400",
+          "type": "COURSE",
+          "description": "Circuit Technology thread — required course.",
+          "course": {"code": "ECE 3400"}
+        },
+        {
+          "id": "major-ct-ece4452",
+          "type": "COURSE",
+          "description": "Circuit Technology thread — required course.",
+          "course": {"code": "ECE 4452"}
+        },
+        {
+          "id": "major-ct-select1",
+          "type": "OR",
+          "description": "Circuit Technology thread — select 1 course (3 credit hours). ECE 4370 also appears in the Telecommunications additional select-1 pool; it may count toward one thread only (footnote 8 rule 3). No cross-thread course reuse (footnote 8).",
+          "courses": [
+            {"code": "ECE 4043"},
+            {"code": "ECE 4415"},
+            {"code": "ECE 4420"},
+            {"code": "ECE 4430"},
+            {"code": "ECE 4435"},
+            {"code": "ECE 4445"},
+            {"code": "ECE 4446"},
+            {"code": "ECE 4502"},
+            {"code": "ECE 4370"},
+            {"code": "ECE 4391"}
+          ]
+        },
+        {
+          "id": "major-ct-elective",
+          "type": "SELECT_HOURS",
+          "description": "Circuit Technology thread — ECE 3000/4000-level elective (3 hrs). Subject to School approval; excludes Junior Design prerequisite course, ECE 3077, and special problems/research except for one 3-hr ECE UROP sequence (footnote 4). No cross-thread course reuse (footnote 8).",
+          "hours": 3,
+          "category": "ECE_ELECTIVE"
+        },
+        {
+          "id": "major-tel-networking",
+          "type": "OR",
+          "description": "Telecommunications thread — select 1 course (3 credit hours) for Computer Communications/Networking. CS 3251 is not cross-listed with ECE; the ECE cross-listing rule does not apply to it. No cross-thread course reuse (footnote 8).",
+          "courses": [
+            {"code": "ECE 3600"},
+            {"code": "CS 3251"}
+          ]
+        },
+        {
+          "id": "major-tel-commsys",
+          "type": "OR",
+          "description": "Telecommunications thread — select 1 course (3 credit hours) for Communication Systems. A course used here may not also be used for the additional select-1 below (intra-thread constraint). No cross-thread course reuse (footnote 8).",
+          "courses": [
+            {"code": "ECE 4601"},
+            {"code": "ECE 4606"}
+          ]
+        },
+        {
+          "id": "major-tel-additional",
+          "type": "OR",
+          "description": "Telecommunications thread — select 1 additional course (3 credit hours). ECE 4601 and ECE 4606 also appear in the comm-systems select-1 above; a course used there may not be reused here (intra-thread constraint). ECE 4370 also appears in the Circuit Technology select-1 pool; it may count toward one thread only (footnote 8 rule 3). No cross-thread course reuse (footnote 8).",
+          "courses": [
+            {"code": "ECE 3084"},
+            {"code": "ECE 4350"},
+            {"code": "ECE 4370"},
+            {"code": "ECE 4500"},
+            {"code": "ECE 4601"},
+            {"code": "ECE 4605"},
+            {"code": "ECE 4606"},
+            {"code": "ECE 4607"}
+          ]
+        },
+        {
+          "id": "major-tel-elective",
+          "type": "SELECT_HOURS",
+          "description": "Telecommunications thread — ECE 3000/4000-level elective (3 hrs). Subject to School approval; excludes Junior Design prerequisite course, ECE 3077, and special problems/research except for one 3-hr ECE UROP sequence (footnote 4). No cross-thread course reuse (footnote 8).",
+          "hours": 3,
+          "category": "ECE_ELECTIVE"
+        },
+        {
+          "id": "major-senior-design",
+          "type": "SELECT_HOURS",
+          "description": "Culminating Senior Design (capstone) — 3 credit hours base. Options: (a) two-semester ECE Culminating Design I + II (adds 3 hrs, reducing free electives accordingly); (b) approved single-semester capstone after completing ECE Design Fundamentals junior prerequisite course (prerequisite counts as free elective). See footnote 7.",
+          "hours": 3,
+          "category": "SENIOR_DESIGN"
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "title": "Free Electives",
+      "section_hours": 11,
+      "notes": "Excluded courses: ECE 3710, ECE 3741, HPS 1XXX, LMC 2661, LMC 2662, LMC 3661, LMC 3662, MATH 1113, and PHYS 2XXX (AP Credit). Maximum 6 credit hours of Special Problems or research may apply (footnote 5). Actual free elective hours may vary based on thread choices and Senior Design option chosen (footnote 9).",
+      "requirements": [
+        {
+          "id": "free-electives-hours",
+          "type": "SELECT_HOURS",
+          "description": "Free elective coursework",
+          "hours": 11,
+          "category": "FREE_ELECTIVE"
+        }
+      ]
+    }
+  ],
+  "global_constraints": {
+    "notes": [
+      "Minimum grade of C required for all courses marked with footnote 2: PHYS 2211, PHYS 2212, MATH 1551, MATH 1554, ECE 2020, MATH 2551, MATH 2552, ECE 2026, ECE 2031, ECE 2035/2036, ECE 2040, ECE 3025, ECE 3040, ECE 3043, and all thread-specific required and elective courses.",
+      "Pass-fail allowed only for Free Electives, ECE 1100, and ECE 3005. All other courses require a letter grade.",
+      "Courses cross-listed with ECE must be taken under the ECE number. CS 3251 (Computer Networking I) is listed as a Telecommunications thread option alongside ECE 3600 and is not cross-listed with ECE; this rule does not apply to CS 3251.",
+      "Ethics Requirement (footnote 1): at least one Ethics-approved course must be completed during the program. It counts toward the 6-hour Arts, Humanities, and Ethics section. See GT catalog for full list of approved Ethics courses.",
+      "Economics Requirement (footnote 10): one of ECON 2100, ECON 2101, ECON 2105, ECON 2106 is required and satisfies 3 credit hours of the Social Sciences section. Section accounting attributes these 3 hrs to Social Sciences; Major Requirements section_hours (53) excludes them.",
+      "Cross-thread course constraint (footnote 8): ECE 4370 (Antenna Engineering) appears in both the Circuit Technology select-1 pool and the Telecommunications additional select-1 pool. Per footnote 8 rule 3 (optional in both threads), it may count toward one thread only. The two ECE 3000/4000-level electives (one per thread) must also be different courses.",
+      "Intra-thread constraint (Telecommunications): ECE 4601 and ECE 4606 each appear in both the comm-systems select-1 and the additional select-1 pool. A course used for the comm-systems select-1 may not also be used for the additional select-1.",
+      "ECE 3000/4000-level elective constraints (footnote 4): all ECE courses at 3000-level or higher, including approved special topics. Excluded: Junior Design Fundamentals prerequisite course, ECE 3077. Special problems and research may not be included except for one 3-hr ECE UROP sequence (ECE 3951+3952 or ECE 4951+4952); for Research Option students not completing a UROP, 3 hrs of ECE 4699 may be included.",
+      "Free Elective total (11 hrs base) varies with Senior Design choice: two-semester Culminating Design adds 3 hrs requirement, reducing free electives to 8; single-semester capstone prerequisite junior course counts as a free elective (footnote 9).",
+      "Probability/Statistics requirement (footnote 6): CEE 3770, ISYE 3770, MATH 3670, or ECE 3077; must be taken for letter grade. Hours may also count toward minor requirements per footnote 10."
+    ]
+  }
+}

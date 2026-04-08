@@ -1,0 +1,343 @@
+{
+  "program_id": "biomedical-engineering-bs",
+  "program_name": "Bachelor of Science in Biomedical Engineering",
+  "program_url": "https://catalog.gatech.edu/programs/biomedical-engineering-bs/",
+  "college": "College of Engineering",
+  "school": "Wallace H. Coulter Department of Biomedical Engineering",
+  "degree_type": "BS",
+  "total_hours": 128,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "COURSE",
+          "course": { "code": "CS 1371" }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552" }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "phys-2211",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2211" }
+        },
+        {
+          "id": "phys-2212",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2212" }
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551" }
+        },
+        {
+          "id": "linear-algebra",
+          "type": "OR",
+          "name": "Linear Algebra",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1553" } },
+            { "type": "COURSE", "course": { "code": "MATH 1554" } },
+            { "type": "COURSE", "course": { "code": "MATH 1564" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "bmed-1000",
+          "type": "COURSE",
+          "course": { "code": "BMED 1000" }
+        },
+        {
+          "id": "bmed-2110",
+          "type": "COURSE",
+          "course": { "code": "BMED 2110" }
+        },
+        {
+          "id": "coe-2001",
+          "type": "COURSE",
+          "course": { "code": "COE 2001" }
+        },
+        {
+          "id": "math-2551",
+          "type": "COURSE",
+          "course": { "code": "MATH 2551" },
+          "footnote_refs": ["5"]
+        },
+        {
+          "id": "math-2552",
+          "type": "COURSE",
+          "course": { "code": "MATH 2552" },
+          "footnote_refs": ["5"]
+        },
+        {
+          "id": "chem-1211k",
+          "type": "COURSE",
+          "course": { "code": "CHEM 1211K" }
+        }
+      ]
+    },
+
+    {
+      "section": "Major Requirements",
+      "section_hours": 29,
+      "requirements": [
+        {
+          "id": "bmed-2250",
+          "type": "COURSE",
+          "course": { "code": "BMED 2250" },
+          "footnote_refs": ["4"]
+        },
+        {
+          "id": "bmed-2310",
+          "type": "COURSE",
+          "course": { "code": "BMED 2310" }
+        },
+        {
+          "id": "bmed-3100",
+          "type": "COURSE",
+          "course": { "code": "BMED 3100" }
+        },
+        {
+          "id": "bmed-3110",
+          "type": "COURSE",
+          "course": { "code": "BMED 3110" }
+        },
+        {
+          "id": "bmed-3310",
+          "type": "COURSE",
+          "course": { "code": "BMED 3310" }
+        },
+        {
+          "id": "bmed-3410",
+          "type": "COURSE",
+          "course": { "code": "BMED 3410" }
+        },
+        {
+          "id": "bmed-3520",
+          "type": "COURSE",
+          "course": { "code": "BMED 3520" }
+        },
+        {
+          "id": "bmed-3600",
+          "type": "COURSE",
+          "course": { "code": "BMED 3600" }
+        },
+        {
+          "id": "bmed-3610",
+          "type": "COURSE",
+          "course": { "code": "BMED 3610" }
+        },
+        {
+          "id": "bmed-4000",
+          "type": "COURSE",
+          "course": { "code": "BMED 4000" }
+        },
+        {
+          "id": "capstone",
+          "type": "OR",
+          "name": "Capstone Design",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "BMED 4602" } },
+            { "type": "COURSE", "course": { "code": "BMED 4723" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Other Engineering and Science Requirements",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "chem-1315",
+          "type": "COURSE",
+          "course": { "code": "CHEM 1315" }
+        },
+        {
+          "id": "statistics",
+          "type": "OR",
+          "name": "Statistics and Applications",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "BMED 2400" } },
+            { "type": "COURSE", "course": { "code": "ISYE 3770" } },
+            { "type": "COURSE", "course": { "code": "CEE 3770" } }
+          ]
+        },
+        {
+          "id": "mse-2001",
+          "type": "COURSE",
+          "course": { "code": "MSE 2001" }
+        },
+        {
+          "id": "ece-3710",
+          "type": "COURSE",
+          "course": { "code": "ECE 3710" }
+        },
+        {
+          "id": "ece-3741",
+          "type": "COURSE",
+          "course": { "code": "ECE 3741" }
+        }
+      ]
+    },
+
+    {
+      "section": "BMED Depth Electives",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "bmed-depth-electives",
+          "type": "SELECT_HOURS",
+          "name": "BMED Depth Electives",
+          "hours_required": 9,
+          "options": [],
+          "constraints": "Any course numbered 3000 or above with significant engineering content, or a maximum of 6 credit hours of undergraduate research. Research cannot count in both Depth and Breadth Elective categories.",
+          "footnote_refs": ["1", "3"]
+        }
+      ]
+    },
+
+    {
+      "section": "BMED Breadth Electives",
+      "section_hours": 15,
+      "requirements": [
+        {
+          "id": "bmed-breadth-electives",
+          "type": "SELECT_HOURS",
+          "name": "BMED Breadth Electives",
+          "hours_required": 15,
+          "options": [],
+          "constraints": "Can be satisfied with a minor, certificate, the Research Option, or other coursework. Please consult with the academic advisor on course selection.",
+          "footnote_refs": ["2", "3"]
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "max_hours_pass_fail": 0,
+    "excluded_courses": []
+  },
+
+  "conditional_rules": [],
+
+  "footnotes": {
+    "1": "BMED Depth Electives: Any course numbered 3000 or above with significant engineering content, or a maximum of 6 credit hours of undergraduate research. Research cannot count in both Depth and Breadth Elective categories.",
+    "2": "BMED Breadth Electives can be satisfied with a minor, certificate, the Research Option, or other coursework. Please consult with the academic advisor on course selection.",
+    "3": "Breadth and Depth Electives combined must include at least 13 credit hours of courses numbered 3000 or above.",
+    "4": "Students must average a 2.0 for all BMED coursework required by name and number.",
+    "5": "Students must earn a 2.0 average in MATH 1551, MATH 1552, MATH 1553, MATH 2551, and MATH 2552."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/biomedical-engineering-bs/"
+  }
+}

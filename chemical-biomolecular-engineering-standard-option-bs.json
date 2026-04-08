@@ -1,0 +1,481 @@
+{
+  "program_id": "chemical-biomolecular-engineering-standard-option-bs",
+  "program_name": "Bachelor of Science in Chemical and Biomolecular Engineering - Standard Option",
+  "program_url": "https://catalog.gatech.edu/programs/chemical-biomolecular-engineering-bs/",
+  "college": "College of Engineering",
+  "school": "School of Chemical and Biomolecular Engineering",
+  "degree_type": "BS",
+  "total_hours": 129,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "COURSE",
+          "course": { "code": "CS 1371" }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552" },
+          "min_grade": "C"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "phys-2211",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2211" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "phys-2212",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2212" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551" },
+          "min_grade": "C"
+        },
+        {
+          "id": "math-1553",
+          "type": "COURSE",
+          "course": { "code": "MATH 1553" },
+          "min_grade": "C"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "bios-1107",
+          "type": "AND",
+          "children": [
+            { "type": "COURSE", "course": { "code": "BIOS 1107" } },
+            { "type": "COURSE", "course": { "code": "BIOS 1107L" } }
+          ]
+        },
+        {
+          "id": "general-chemistry-1",
+          "type": "OR",
+          "name": "Chemical Principles I",
+          "hours": 4,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 1211K" } },
+            { "type": "COURSE", "course": { "code": "CHEM 1310" } }
+          ]
+        },
+        {
+          "id": "chem-2380",
+          "type": "COURSE",
+          "course": { "code": "CHEM 2380" }
+        },
+        {
+          "id": "math-2551",
+          "type": "COURSE",
+          "course": { "code": "MATH 2551" },
+          "min_grade": "C"
+        },
+        {
+          "id": "math-2552",
+          "type": "COURSE",
+          "course": { "code": "MATH 2552" },
+          "min_grade": "C"
+        }
+      ]
+    },
+
+    {
+      "section": "Major Requirements",
+      "section_hours": 35,
+      "requirements": [
+        {
+          "id": "economics-requirement",
+          "type": "OR",
+          "name": "Economics Requirement",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "ECON 2100" } },
+            { "type": "COURSE", "course": { "code": "ECON 2101" } },
+            { "type": "COURSE", "course": { "code": "ECON 2105" } },
+            { "type": "COURSE", "course": { "code": "ECON 2106" } }
+          ],
+          "footnote_refs": ["9"]
+        },
+        {
+          "id": "chbe-2100",
+          "type": "COURSE",
+          "course": { "code": "CHBE 2100" },
+          "min_grade": "C"
+        },
+        {
+          "id": "chbe-2140",
+          "type": "COURSE",
+          "course": { "code": "CHBE 2140" },
+          "min_grade": "C"
+        },
+        {
+          "id": "chbe-3205",
+          "type": "COURSE",
+          "course": { "code": "CHBE 3205" },
+          "min_grade": "C"
+        },
+        {
+          "id": "chbe-3215",
+          "type": "COURSE",
+          "course": { "code": "CHBE 3215" },
+          "min_grade": "C"
+        },
+        {
+          "id": "chbe-3225",
+          "type": "COURSE",
+          "course": { "code": "CHBE 3225" },
+          "min_grade": "C"
+        },
+        {
+          "id": "chbe-3300",
+          "type": "COURSE",
+          "course": { "code": "CHBE 3300" },
+          "min_grade": "C"
+        },
+        {
+          "id": "chbe-4200",
+          "type": "COURSE",
+          "course": { "code": "CHBE 4200" },
+          "min_grade": "C",
+          "footnote_refs": ["8"]
+        },
+        {
+          "id": "chbe-4320",
+          "type": "COURSE",
+          "course": { "code": "CHBE 4320" },
+          "min_grade": "C"
+        },
+        {
+          "id": "chbe-4411",
+          "type": "COURSE",
+          "course": { "code": "CHBE 4411" },
+          "min_grade": "C",
+          "footnote_refs": ["8"]
+        },
+        {
+          "id": "chbe-4412",
+          "type": "COURSE",
+          "course": { "code": "CHBE 4412" },
+          "min_grade": "C",
+          "footnote_refs": ["8"]
+        },
+        {
+          "id": "chbe-4510",
+          "type": "COURSE",
+          "course": { "code": "CHBE 4510" },
+          "min_grade": "C"
+        },
+        {
+          "id": "chbe-4515",
+          "type": "COURSE",
+          "course": { "code": "CHBE 4515" },
+          "min_grade": "C",
+          "footnote_refs": ["8"]
+        },
+        {
+          "id": "chbe-4520",
+          "type": "COURSE",
+          "course": { "code": "CHBE 4520" },
+          "min_grade": "C",
+          "footnote_refs": ["8"]
+        }
+      ]
+    },
+
+    {
+      "section": "CHBE Electives",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "chbe-electives",
+          "type": "SELECT_HOURS",
+          "name": "CHBE Electives",
+          "hours_required": 6,
+          "options": [
+            { "type": "COURSE", "course": { "code": "CHBE 4020" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4030" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4050" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4310" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4535" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4610" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4710" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4720" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4730" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4743" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4745" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4746" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4757" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4759" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4760" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4762" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4765" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4775" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4776" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4782" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4791" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4793" } }
+          ],
+          "constraints": "Any 6000-level CHBE course or higher is also eligible. Special Topics or Special Problems courses require ChBE Academic Committee approval. See https://chbe.gatech.edu/undergraduate-curriculum for the current approved list.",
+          "footnote_refs": ["4"]
+        }
+      ]
+    },
+
+    {
+      "section": "Engineering Electives",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "eng-elective-2000",
+          "type": "SELECT_HOURS",
+          "name": "Engineering Elective (2000-level or higher)",
+          "hours_required": 3,
+          "options": [],
+          "constraints": "Must be selected from the ChBE-approved Engineering Electives list. Consult your advisor. Special Topics or Special Problems courses require ChBE Academic Committee approval. See https://chbe.gatech.edu/undergraduate-curriculum.",
+          "footnote_refs": ["5", "7"]
+        },
+        {
+          "id": "eng-elective-3000",
+          "type": "SELECT_HOURS",
+          "name": "Engineering Elective (3000-level or higher)",
+          "hours_required": 3,
+          "options": [],
+          "constraints": "Must be selected from the ChBE-approved Engineering Electives list and be 3000-level or higher. Consult your advisor. See https://chbe.gatech.edu/undergraduate-curriculum.",
+          "footnote_refs": ["5", "7"]
+        }
+      ]
+    },
+
+    {
+      "section": "Other Engineering and Science Requirements",
+      "section_hours": 16,
+      "requirements": [
+        {
+          "id": "chem-1212k",
+          "type": "COURSE",
+          "course": { "code": "CHEM 1212K" }
+        },
+        {
+          "id": "chem-2311",
+          "type": "COURSE",
+          "course": { "code": "CHEM 2311" }
+        },
+        {
+          "id": "organic-chem-2",
+          "type": "OR",
+          "name": "Organic Chemistry II",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 2312" } },
+            { "type": "COURSE", "course": { "code": "CHEM 2313" } }
+          ]
+        },
+        {
+          "id": "mse-2001",
+          "type": "COURSE",
+          "course": { "code": "MSE 2001" }
+        },
+        {
+          "id": "chem-elective",
+          "type": "SELECT_N",
+          "name": "Chemistry Elective",
+          "count": 1,
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "course": { "code": "CHEM 3111" } },
+            { "type": "COURSE", "course": { "code": "CHEM 3281" } },
+            { "type": "COURSE", "course": { "code": "CHEM 3412" } },
+            { "type": "COURSE", "course": { "code": "CHEM 3511" } },
+            { "type": "COURSE", "course": { "code": "CHEM 3521" } },
+            { "type": "COURSE", "course": { "code": "CHEM 3522" } },
+            { "type": "COURSE", "course": { "code": "CHEM 4311" } },
+            { "type": "COURSE", "course": { "code": "CHEM 4341" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Free Electives",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "free-electives",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives",
+          "hours_required": 6,
+          "pass_fail_allowed": true,
+          "options": [],
+          "constraints": {
+            "notes": "PHYS 2XXX AP credit not allowed. VIP credits: up to 5 hours as free electives; 6+ VIP hours require ChBE Academic Committee approval to apply up to 3 hours as Engineering Electives (balance goes to Free Electives)."
+          },
+          "footnote_refs": ["6", "7"]
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "max_hours_pass_fail": 6,
+    "excluded_courses": []
+  },
+
+  "conditional_rules": [
+    {
+      "if_completed": { "code": "ECON 2100" },
+      "then_fulfills": ["social-sciences"],
+      "description": "ECON 2100 also satisfies 3 hours of Core IMPACTS Social Sciences."
+    },
+    {
+      "if_completed": { "code": "ECON 2101" },
+      "then_fulfills": ["social-sciences"],
+      "description": "ECON 2101 also satisfies 3 hours of Core IMPACTS Social Sciences."
+    },
+    {
+      "if_completed": { "code": "ECON 2105" },
+      "then_fulfills": ["social-sciences"],
+      "description": "ECON 2105 also satisfies 3 hours of Core IMPACTS Social Sciences."
+    },
+    {
+      "if_completed": { "code": "ECON 2106" },
+      "then_fulfills": ["social-sciences"],
+      "description": "ECON 2106 also satisfies 3 hours of Core IMPACTS Social Sciences."
+    },
+    {
+      "if_completed": { "code": "PHYS 2231" },
+      "then_fulfills": [],
+      "additional_hours_to": "free-electives",
+      "description": "PHYS 2231 (5 credit hours, includes lab) may be taken in place of PHYS 2211; the extra hour applies to Free Electives."
+    },
+    {
+      "if_completed": { "code": "PHYS 2232" },
+      "then_fulfills": [],
+      "additional_hours_to": "free-electives",
+      "description": "PHYS 2232 (5 credit hours, includes lab) may be taken in place of PHYS 2212; the extra hour applies to Free Electives."
+    }
+  ],
+
+  "footnotes": {
+    "1": "If PHYS 2231 (with lab, 5 credit hours) is taken instead of PHYS 2211 (4 credit hours), the extra hour goes to Free Electives.",
+    "2": "If PHYS 2232 (with lab, 5 credit hours) is taken instead of PHYS 2212 (4 credit hours), the extra hour goes to Free Electives.",
+    "3": "Minimum grade of C required.",
+    "4": "CHBE Electives must be chosen from the approved list or any 6000-level CHBE course or higher. Special Topics or Special Problems courses require ChBE Academic Committee approval. See https://chbe.gatech.edu/undergraduate-curriculum.",
+    "5": "Engineering Electives must be chosen from the ChBE-approved list. Consult your advisor for options. Special Topics or Special Problems courses require ChBE Academic Committee approval. See https://chbe.gatech.edu/undergraduate-curriculum.",
+    "6": "PHYS 2XXX AP credit may not be applied to Free Electives.",
+    "7": "Five or fewer VIP credits may be applied as Free Electives. For six or more VIP credits, ChBE Academic Committee approval is required to apply up to 3 hours as Engineering Electives; the balance will be applied as Free Electives.",
+    "8": "Students may graduate with one D in a senior-level core CHBE course per the CHBE Student Handbook policy. See https://sites.gatech.edu/chbe-handbook/graduation/ for eligible courses.",
+    "9": "Engineering students must complete one of ECON 2100, ECON 2101, ECON 2105, or ECON 2106. The course also satisfies 3 hours of Core IMPACTS Social Sciences."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/chemical-biomolecular-engineering-bs/"
+  }
+}

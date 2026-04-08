@@ -1,0 +1,391 @@
+{
+  "program_id": "biochemistry-pre-health-bs",
+  "program_name": "Bachelor of Science in Biochemistry - Pre-Health Option",
+  "program_url": "https://catalog.gatech.edu/programs/biochemistry-bs/",
+  "college": "College of Sciences",
+  "school": "School of Chemistry and Biochemistry",
+  "degree_type": "BS",
+  "total_hours": 122,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "OR",
+          "name": "Institutional Priority",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 1301" } },
+            { "type": "COURSE", "course": { "code": "CS 1315" } },
+            { "type": "COURSE", "course": { "code": "CS 1371" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552" }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "lab-science",
+          "type": "SELECT_HOURS",
+          "name": "Lab Science",
+          "hours_required": 8,
+          "notes": ["CHEM 1211K and PHYS 2211 are highly encouraged; they serve as prerequisites for other courses in the program"],
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551" }
+        },
+        {
+          "id": "math-1553",
+          "type": "OR",
+          "name": "Introduction to Linear Algebra",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1553" } },
+            { "type": "COURSE", "course": { "code": "MATH 1554" } },
+            { "type": "COURSE", "course": { "code": "MATH 1564" } }
+          ],
+          "footnote_refs": ["2"]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9,
+          "notes": ["It is suggested that students select pre-health preparation courses (SOC and PSYC)"],
+          "footnote_refs": ["3"]
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "phys-2212",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2212" }
+        },
+        {
+          "id": "chem-1212k",
+          "type": "COURSE",
+          "course": { "code": "CHEM 1212K" }
+        },
+        {
+          "id": "chem-2380",
+          "type": "COURSE",
+          "course": { "code": "CHEM 2380" }
+        },
+        {
+          "id": "bios-1107-sequence",
+          "type": "AND",
+          "name": "Principles of Biology I and Lab",
+          "children": [
+            { "type": "COURSE", "course": { "code": "BIOS 1107" } },
+            { "type": "COURSE", "course": { "code": "BIOS 1107L" } }
+          ]
+        },
+        {
+          "id": "bios-1108-sequence",
+          "type": "AND",
+          "name": "Organismal Biology and Lab",
+          "children": [
+            { "type": "COURSE", "course": { "code": "BIOS 1108" } },
+            { "type": "COURSE", "course": { "code": "BIOS 1108L" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Major Requirements",
+      "section_hours": 34,
+      "requirements": [
+        {
+          "id": "analytical-chem-quant",
+          "type": "OR",
+          "name": "Quantitative Chemical Analysis",
+          "children": [
+            {
+              "type": "AND",
+              "children": [
+                { "type": "COURSE", "course": { "code": "CHEM 2216" } },
+                { "type": "COURSE", "course": { "code": "CHEM 2216L" } }
+              ]
+            },
+            { "type": "COURSE", "course": { "code": "CHEM 2214" } }
+          ]
+        },
+        {
+          "id": "chem-2311",
+          "type": "COURSE",
+          "course": { "code": "CHEM 2311" }
+        },
+        {
+          "id": "orgo-2",
+          "type": "OR",
+          "name": "Organic Chemistry II",
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 2312" } },
+            { "type": "COURSE", "course": { "code": "CHEM 2313" } }
+          ]
+        },
+        {
+          "id": "analytical-chem-3",
+          "type": "OR",
+          "name": "Analytical Chemistry",
+          "children": [
+            {
+              "type": "AND",
+              "children": [
+                { "type": "COURSE", "course": { "code": "CHEM 3216" } },
+                { "type": "COURSE", "course": { "code": "CHEM 3216L" } }
+              ]
+            },
+            { "type": "COURSE", "course": { "code": "CHEM 3211" } }
+          ]
+        },
+        {
+          "id": "chem-3371",
+          "type": "COURSE",
+          "course": { "code": "CHEM 3371" }
+        },
+        {
+          "id": "chem-3411",
+          "type": "COURSE",
+          "course": { "code": "CHEM 3411" }
+        },
+        {
+          "id": "biochem-1",
+          "type": "OR",
+          "name": "Biochemistry I",
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 4511" } },
+            { "type": "COURSE", "course": { "code": "CHEM 3521" } }
+          ]
+        },
+        {
+          "id": "biochem-2",
+          "type": "OR",
+          "name": "Biochemistry II",
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 4512" } },
+            { "type": "COURSE", "course": { "code": "CHEM 3522" } }
+          ]
+        },
+        {
+          "id": "chem-4581",
+          "type": "COURSE",
+          "course": { "code": "CHEM 4581" }
+        },
+        {
+          "id": "chem-4582",
+          "type": "COURSE",
+          "course": { "code": "CHEM 4582" }
+        },
+        {
+          "id": "chem-4601",
+          "type": "COURSE",
+          "course": { "code": "CHEM 4601" }
+        }
+      ]
+    },
+
+    {
+      "section": "Pre-Health Electives",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "pre-health-electives",
+          "type": "SELECT_HOURS",
+          "name": "Pre-Health Electives",
+          "hours_required": 12,
+          "footnote_refs": ["1"],
+          "options": [
+            { "type": "COURSE", "course": { "code": "BIOS 2600" } },
+            { "type": "COURSE", "course": { "code": "BIOS 2601" } },
+            {
+              "type": "AND",
+              "children": [
+                { "type": "COURSE", "course": { "code": "BIOS 2610" } },
+                { "type": "COURSE", "course": { "code": "BIOS 2611" } }
+              ]
+            },
+            { "type": "COURSE", "course": { "code": "BIOS 3380" } },
+            { "type": "COURSE", "course": { "code": "BIOS 3381" } },
+            { "type": "COURSE", "course": { "code": "BIOS 3450" } },
+            { "type": "COURSE", "course": { "code": "BIOS 3451" } },
+            { "type": "COURSE", "course": { "code": "BIOS 3753" } },
+            { "type": "COURSE", "course": { "code": "BIOS 3754" } },
+            { "type": "COURSE", "course": { "code": "BIOS 3755" } },
+            { "type": "COURSE", "course": { "code": "BIOS 3756" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4012" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4015" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4150" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4200" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4238" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4340" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4400" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4401" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4440" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4464" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4471" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4500" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4510" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4520" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4530" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4545" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4560" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4570" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4607" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4744" } },
+            { "type": "COURSE", "course": { "code": "BMED 3100" } },
+            { "type": "COURSE", "course": { "code": "BMED 3600" } },
+            { "type": "COURSE", "course": { "code": "CHEM 4521" } },
+            { "type": "COURSE", "course": { "code": "CHEM 4765" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Free Electives",
+      "section_hours": 13,
+      "requirements": [
+        {
+          "id": "free-electives",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives",
+          "hours_required": 13,
+          "pass_fail_allowed": true,
+          "options": [],
+          "constraints": {
+            "max_hours_pass_fail": 13
+          },
+          "notes": [
+            "VIP courses may be used only as free electives",
+            "Maximum 12 credit hours of CHEM 4699 taken on a letter-grade basis are permitted",
+            "Up to 6 hours of CHEM 2699 taken on a letter-grade basis may be used as free electives",
+            "Courses taken as pass-fail may only be used in free electives"
+          ],
+          "footnote_refs": ["4", "5", "6", "7"]
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "max_hours_pass_fail": 13,
+    "excluded_courses": []
+  },
+
+  "conditional_rules": [],
+
+  "footnotes": {
+    "1": "Students are highly encouraged to complete CHEM 1211K and PHYS 2211 for Core IMPACTS Area T. These courses are pre-requisites for other courses in the program.",
+    "2": "MATH 1554 or MATH 1564 may be used in place of MATH 1553.",
+    "3": "It is suggested that students select pre-health preparation courses (SOC and PSYC).",
+    "4": "It is suggested that students select pre-health preparation courses (BIOS, HTS, LMC, PSYC) for free electives.",
+    "5": "VIP courses may be used only as free electives.",
+    "6": "A maximum of twelve credit hours of CHEM 4699 taken on a letter-grade basis are permitted for the degree program. Up to six hours of CHEM 2699 taken on a letter-grade basis may be used as free electives.",
+    "7": "Courses taken as pass-fail may only be used in free electives."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/biochemistry-bs/"
+  }
+}

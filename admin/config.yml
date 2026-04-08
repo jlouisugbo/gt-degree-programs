@@ -1,0 +1,114 @@
+backend:
+  name: github
+  repo: jlouisugbo/gt-degree-programs
+  branch: main
+  # Decap CMS opens PRs from contributors instead of pushing directly.
+  # Maintainers review and merge; the validate workflow runs on every PR.
+  open_authoring: true
+
+# Netlify Identity handles GitHub OAuth — no custom auth server needed.
+publish_mode: editorial_workflow
+
+media_folder: docs/images
+
+collections:
+  - name: programs
+    label: Degree Programs
+    label_singular: Degree Program
+    folder: '.'
+    extension: json
+    format: json
+    create: true
+    identifier_field: program_id
+    slug: '{{program_id}}'
+    summary: '{{program_name}} ({{degree_type}}, {{total_hours}} hrs)'
+    sortable_fields: [program_name, college, degree_type, total_hours]
+    view_filters:
+      - label: College of Computing
+        field: college
+        pattern: College of Computing
+      - label: College of Engineering
+        field: college
+        pattern: College of Engineering
+      - label: College of Sciences
+        field: college
+        pattern: College of Sciences
+    fields:
+      - { label: Program ID (slug), name: program_id, widget: string,
+          hint: 'Lowercase, hyphens only. e.g. computer-science-intelligence-media-bs' }
+      - { label: Program Name, name: program_name, widget: string,
+          hint: 'Full official name. e.g. Bachelor of Science in Computer Science - Thread: Intelligence and Media' }
+      - label: College
+        name: college
+        widget: select
+        options:
+          - College of Computing
+          - College of Engineering
+          - College of Sciences
+          - Ivan Allen College of Liberal Arts
+          - Scheller College of Business
+          - College of Design
+      - label: Degree Type
+        name: degree_type
+        widget: select
+        options: [BS, BA, MS, PhD]
+        default: BS
+      - { label: Total Hours, name: total_hours, widget: number, default: 120 }
+      - { label: Catalog Year, name: catalog_year, widget: string, default: '2024-2025', required: false }
+      - { label: Program URL, name: program_url, widget: string, required: false,
+          hint: 'Link to the official GT catalog page' }
+
+      - label: Requirements
+        name: requirements
+        widget: list
+        summary: '{{fields.section}} ({{fields.section_hours}} hrs)'
+        fields:
+          - { label: Section Name, name: section, widget: string,
+              hint: 'e.g. Core Requirements, Science Electives, Free Electives' }
+          - { label: Section Hours, name: section_hours, widget: number }
+          - label: Requirements
+            name: requirements
+            widget: list
+            summary: '{{fields.id}}'
+            fields:
+              - { label: ID, name: id, widget: string,
+                  hint: 'Short unique identifier, e.g. cs-core or math-req-1' }
+              - label: Type
+                name: type
+                widget: select
+                options: [AND, OR, COURSE, SELECT_N]
+                hint: 'AND = all must be taken, OR = one must be taken, COURSE = single course, SELECT_N = pick N'
+              - { label: Select N (for SELECT_N type), name: n, widget: number, required: false }
+              - label: Courses (for COURSE or leaf nodes)
+                name: children
+                widget: list
+                required: false
+                hint: 'Add courses for OR/AND/SELECT_N groups'
+                fields:
+                  - { label: Type, name: type, widget: hidden, default: COURSE }
+                  - label: Course
+                    name: course
+                    widget: object
+                    fields:
+                      - { label: Code, name: code, widget: string, hint: 'e.g. CS 1331' }
+                      - { label: Name, name: name, widget: string, required: false }
+                      - { label: Hours, name: hours, widget: number, required: false }
+
+      - label: Footnotes
+        name: footnotes
+        widget: list
+        required: false
+        summary: '{{fields.key}}: {{fields.text}}'
+        fields:
+          - { label: Key, name: key, widget: string, hint: 'e.g. 1 or a' }
+          - { label: Text, name: text, widget: text }
+
+      - label: Metadata
+        name: metadata
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - { label: Last Updated, name: last_updated, widget: string, required: false }
+          - { label: Source URL, name: source_url, widget: string, required: false }
+          - { label: Notes, name: notes, widget: text, required: false }

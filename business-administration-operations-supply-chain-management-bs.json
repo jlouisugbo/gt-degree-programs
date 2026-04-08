@@ -1,0 +1,313 @@
+{
+  "id": "business-administration-operations-supply-chain-management-bs",
+  "name": "Business Administration - Operations and Supply Chain Management",
+  "degree_type": "BS",
+  "total_hours": 122,
+  "college": "Scheller College of Business",
+  "department": "Scheller College of Business",
+  "catalog_year": "2025-2026",
+  "sections": [
+    {
+      "id": "wellness",
+      "title": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness-course",
+          "type": "OR",
+          "courses": [
+            {"code": "APPH 1040"},
+            {"code": "APPH 1050"},
+            {"code": "APPH 1060"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "title": "Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "ip-cs",
+          "type": "OR",
+          "courses": [
+            {"code": "CS 1301"},
+            {"code": "CS 1315"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-quantitative",
+      "title": "Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "mq-math",
+          "type": "OR",
+          "courses": [
+            {"code": "MATH 1552"},
+            {"code": "MATH 1712"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "political-science",
+      "title": "Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "ps-us-history",
+          "type": "OR",
+          "courses": [
+            {"code": "HIST 2111"},
+            {"code": "HIST 2112"},
+            {"code": "INTA 1200"},
+            {"code": "POL 1101"},
+            {"code": "PUBP 3000"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "humanities-ethics",
+      "title": "Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "hum-any",
+          "type": "CATEGORY",
+          "category": "HUM",
+          "hours": 6
+        }
+      ]
+    },
+    {
+      "id": "communicating-writing",
+      "title": "Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "writing-engl1101",
+          "type": "COURSE",
+          "course": {"code": "ENGL 1101"}
+        },
+        {
+          "id": "writing-engl1102",
+          "type": "COURSE",
+          "course": {"code": "ENGL 1102"}
+        }
+      ]
+    },
+    {
+      "id": "technology-math-sciences",
+      "title": "Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "tms-lab-science-1",
+          "type": "SELECT_HOURS",
+          "description": "Lab Science (4 credit hours) — any approved laboratory science course.",
+          "hours": 4,
+          "category": "LAB_SCIENCE"
+        },
+        {
+          "id": "tms-lab-science-2",
+          "type": "SELECT_HOURS",
+          "description": "Lab Science (4 credit hours) — any approved laboratory science course. Must be a different course from the first lab science requirement.",
+          "hours": 4,
+          "category": "LAB_SCIENCE"
+        },
+        {
+          "id": "tms-math",
+          "type": "OR",
+          "description": "4-credit math requirement. Option (a): MATH 1551 (Differential Calculus, 2 hrs) paired with MATH 1553 (Introduction to Linear Algebra, 2 hrs) — both must be taken together for a combined 4 hrs. Option (b): MATH 1711 (Finite Mathematics, 4 hrs) alone.",
+          "courses": [
+            {"code": "MATH 1551"},
+            {"code": "MATH 1553"},
+            {"code": "MATH 1711"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social-sciences",
+      "title": "Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "ss-any",
+          "type": "CATEGORY",
+          "category": "SS",
+          "hours": 9
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "title": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "fos-acct2101",
+          "type": "COURSE",
+          "course": {"code": "ACCT 2101"}
+        },
+        {
+          "id": "fos-acct2102",
+          "type": "COURSE",
+          "course": {"code": "ACCT 2102"}
+        },
+        {
+          "id": "fos-econ2105",
+          "type": "COURSE",
+          "course": {"code": "ECON 2105"}
+        },
+        {
+          "id": "fos-econ2106",
+          "type": "COURSE",
+          "course": {"code": "ECON 2106"}
+        },
+        {
+          "id": "fos-mgt2106",
+          "type": "COURSE",
+          "course": {"code": "MGT 2106"}
+        },
+        {
+          "id": "fos-mgt2210",
+          "type": "COURSE",
+          "course": {"code": "MGT 2210"}
+        }
+      ]
+    },
+    {
+      "id": "major-requirements",
+      "title": "Major Requirements",
+      "section_hours": 31,
+      "requirements": [
+        {
+          "id": "major-lmc3403",
+          "type": "COURSE",
+          "course": {"code": "LMC 3403"}
+        },
+        {
+          "id": "major-mgt2250",
+          "type": "COURSE",
+          "course": {"code": "MGT 2250"}
+        },
+        {
+          "id": "major-mgt2255",
+          "type": "COURSE",
+          "course": {"code": "MGT 2255"}
+        },
+        {
+          "id": "major-mgt3062",
+          "type": "COURSE",
+          "course": {"code": "MGT 3062"}
+        },
+        {
+          "id": "major-mgt3101",
+          "type": "COURSE",
+          "course": {"code": "MGT 3101"}
+        },
+        {
+          "id": "major-mgt3102",
+          "type": "COURSE",
+          "course": {"code": "MGT 3102"}
+        },
+        {
+          "id": "major-mgt3300",
+          "type": "COURSE",
+          "course": {"code": "MGT 3300"}
+        },
+        {
+          "id": "major-mgt3501",
+          "type": "COURSE",
+          "course": {"code": "MGT 3501"}
+        },
+        {
+          "id": "major-mgt3599",
+          "type": "COURSE",
+          "course": {"code": "MGT 3599"}
+        },
+        {
+          "id": "major-mgt3660",
+          "type": "COURSE",
+          "course": {"code": "MGT 3660"}
+        },
+        {
+          "id": "major-mgt3659",
+          "type": "COURSE",
+          "course": {"code": "MGT 3659"}
+        }
+      ]
+    },
+    {
+      "id": "oscm-concentration",
+      "title": "Operations and Supply Chain Management Concentration",
+      "section_hours": 18,
+      "notes": "Group A: select 4 of 7 courses (12 hrs). Group B: select 2 of 7 courses (6 hrs). Minimum grade of C required for all concentration courses (footnote 2). MGT 4803 is eligible only when offered under the title 'Management of Healthcare Operations' (footnote 1). One MGT 4910 Special Problems course (3 hrs) may substitute for one Group B elective with advisor approval; the section must be taught by a College of Business Operations faculty member (footnote 4).",
+      "requirements": [
+        {
+          "id": "concentration-group-a",
+          "type": "SELECT_N",
+          "description": "Group A — select 4 courses (12 credit hours). Minimum grade of C required.",
+          "count": 4,
+          "hours": 12,
+          "courses": [
+            {"code": "MGT 3510"},
+            {"code": "MGT 3744"},
+            {"code": "MGT 4352"},
+            {"code": "MGT 4353"},
+            {"code": "MGT 4360"},
+            {"code": "MGT 4366"},
+            {"code": "MGT 4401"}
+          ]
+        },
+        {
+          "id": "concentration-group-b",
+          "type": "SELECT_N",
+          "description": "Group B — select 2 courses (6 credit hours). Minimum grade of C required. MGT 4803 eligible only under the title 'Management of Healthcare Operations' (footnote 1). One MGT 4910 may substitute for one slot with advisor approval (footnote 4).",
+          "count": 2,
+          "hours": 6,
+          "courses": [
+            {"code": "MGT 3743"},
+            {"code": "MGT 4056"},
+            {"code": "MGT 4057"},
+            {"code": "MGT 4193"},
+            {"code": "MGT 4309"},
+            {"code": "MGT 4670"},
+            {"code": "MGT 4803"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "title": "Free Electives",
+      "section_hours": 10,
+      "notes": "Maximum 3 credit hours of internship. Maximum 9 credit hours of undergraduate research. Maximum 3 credit hours of Special Problems or Independent Study. Pass-fail only allowed for free electives.",
+      "requirements": [
+        {
+          "id": "free-electives-hours",
+          "type": "SELECT_HOURS",
+          "description": "Free elective coursework",
+          "hours": 10,
+          "category": "FREE_ELECTIVE"
+        }
+      ]
+    }
+  ],
+  "global_constraints": {
+    "notes": [
+      "Pass-fail grading is allowed only for Free Electives. All other coursework requires a letter grade.",
+      "Minimum grade of C required for all Operations and Supply Chain Management Concentration courses (footnote 2).",
+      "MGT 4803 eligibility (footnote 1): MGT 4803 (Special Topics in Management) may only count toward the Group B concentration elective when offered under the title 'Management of Healthcare Operations'.",
+      "Group B Special Problems substitution (footnote 4): one MGT 4910 (Special Problems, 3 credit hours) may substitute for one Group B concentration elective, subject to Academic Advisor approval. The MGT 4910 section must be taught by a College of Business Operations faculty member.",
+      "Free Elective limits (footnote 3): maximum 3 credit hours of internship, maximum 9 credit hours of undergraduate research, and maximum 3 credit hours of Special Problems or Independent Study may count toward the degree.",
+      "TMS math option: MATH 1551 (Differential Calculus, 2 hrs) and MATH 1553 (Introduction to Linear Algebra, 2 hrs) must be taken together as a pair to satisfy the 4-credit TMS math requirement. MATH 1711 (Finite Mathematics, 4 hrs) is an equivalent single-course alternative."
+    ]
+  }
+}

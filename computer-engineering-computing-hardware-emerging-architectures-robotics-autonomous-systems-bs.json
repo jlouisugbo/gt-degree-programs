@@ -1,0 +1,381 @@
+{
+  "id": "computer-engineering-computing-hardware-emerging-architectures-robotics-autonomous-systems-bs",
+  "name": "Computer Engineering - Computing Hardware & Emerging Architectures and Robotics & Autonomous Systems",
+  "degree_type": "BS",
+  "total_hours": 129,
+  "college": "College of Engineering",
+  "department": "School of Electrical and Computer Engineering",
+  "catalog_year": "2025-2026",
+  "sections": [
+    {
+      "id": "wellness",
+      "title": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness-course",
+          "type": "OR",
+          "courses": [
+            {"code": "APPH 1040"},
+            {"code": "APPH 1050"},
+            {"code": "APPH 1060"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "title": "Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "ip-cs1301",
+          "type": "COURSE",
+          "course": {"code": "CS 1301"}
+        }
+      ]
+    },
+    {
+      "id": "math-quantitative",
+      "title": "Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "mq-math1552",
+          "type": "COURSE",
+          "course": {"code": "MATH 1552"}
+        }
+      ]
+    },
+    {
+      "id": "political-science",
+      "title": "Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "ps-us-history",
+          "type": "OR",
+          "courses": [
+            {"code": "HIST 2111"},
+            {"code": "HIST 2112"},
+            {"code": "INTA 1200"},
+            {"code": "POL 1101"},
+            {"code": "PUBP 3000"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "humanities-ethics",
+      "title": "Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "notes": "Student must complete one Ethics course during their program (footnote 1). The Ethics requirement is satisfied within these 6 HUM hours; no additional credit hours are allocated for Ethics in Major Requirements. For a complete list of Ethics courses, see the Ethics Catalog page.",
+      "requirements": [
+        {
+          "id": "hum-any",
+          "type": "CATEGORY",
+          "category": "HUM",
+          "hours": 6
+        }
+      ]
+    },
+    {
+      "id": "communicating-writing",
+      "title": "Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "writing-engl1101",
+          "type": "COURSE",
+          "course": {"code": "ENGL 1101"}
+        },
+        {
+          "id": "writing-engl1102",
+          "type": "COURSE",
+          "course": {"code": "ENGL 1102"}
+        }
+      ]
+    },
+    {
+      "id": "technology-math-sciences",
+      "title": "Technology, Mathematics, and Sciences",
+      "section_hours": 14,
+      "requirements": [
+        {
+          "id": "tms-phys2211",
+          "type": "COURSE",
+          "course": {"code": "PHYS 2211"}
+        },
+        {
+          "id": "tms-phys2212",
+          "type": "COURSE",
+          "course": {"code": "PHYS 2212"}
+        },
+        {
+          "id": "tms-math1551",
+          "type": "COURSE",
+          "course": {"code": "MATH 1551"}
+        },
+        {
+          "id": "tms-math1554",
+          "type": "COURSE",
+          "course": {"code": "MATH 1554"}
+        }
+      ]
+    },
+    {
+      "id": "social-sciences",
+      "title": "Social Sciences",
+      "section_hours": 9,
+      "notes": "Engineering Economics (ECON 2100/2101/2105/2106) from Major Requirements cross-counts toward 3 of these 9 hours.",
+      "requirements": [
+        {
+          "id": "ss-any",
+          "type": "CATEGORY",
+          "category": "SS",
+          "hours": 9
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "title": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "fos-cs1331",
+          "type": "COURSE",
+          "course": {"code": "CS 1331"}
+        },
+        {
+          "id": "fos-cs1332",
+          "type": "COURSE",
+          "course": {"code": "CS 1332"}
+        },
+        {
+          "id": "fos-cs2050",
+          "type": "OR",
+          "courses": [
+            {"code": "CS 2050"},
+            {"code": "CS 2051"}
+          ]
+        },
+        {
+          "id": "fos-ece2020",
+          "type": "COURSE",
+          "course": {"code": "ECE 2020"}
+        },
+        {
+          "id": "fos-math2550",
+          "type": "COURSE",
+          "course": {"code": "MATH 2550"}
+        },
+        {
+          "id": "fos-math2552",
+          "type": "COURSE",
+          "course": {"code": "MATH 2552"}
+        }
+      ]
+    },
+    {
+      "id": "major-requirements",
+      "title": "Major Requirements",
+      "section_hours": 22,
+      "notes": "Ethics requirement satisfied within HUM section (0 additional hours in Major). Economics course (ECON 2100/2101/2105/2106) cross-counts with 3 hours of Social Sciences and contributes 0 hours to this section's 22-hour total.",
+      "requirements": [
+        {
+          "id": "major-economics",
+          "type": "OR",
+          "description": "Engineering Economics Requirement — cross-counts as 3 hrs of Social Sciences; contributes 0 hrs to this section",
+          "courses": [
+            {"code": "ECON 2100"},
+            {"code": "ECON 2101"},
+            {"code": "ECON 2105"},
+            {"code": "ECON 2106"}
+          ],
+          "conditional_rules": [
+            {
+              "if_selected": "ECON 2100",
+              "additional_hours_to": "social-sciences"
+            },
+            {
+              "if_selected": "ECON 2101",
+              "additional_hours_to": "social-sciences"
+            },
+            {
+              "if_selected": "ECON 2105",
+              "additional_hours_to": "social-sciences"
+            },
+            {
+              "if_selected": "ECON 2106",
+              "additional_hours_to": "social-sciences"
+            }
+          ]
+        },
+        {
+          "id": "major-probstats",
+          "type": "OR",
+          "description": "Probability/Statistics — must be taken on Letter/Grade basis",
+          "courses": [
+            {"code": "CEE 3770"},
+            {"code": "ISYE 3770"},
+            {"code": "MATH 3670"},
+            {"code": "ECE 3077"}
+          ]
+        },
+        {
+          "id": "major-chem",
+          "type": "OR",
+          "courses": [
+            {"code": "CHEM 1310"},
+            {"code": "CHEM 1211K"}
+          ]
+        },
+        {
+          "id": "major-ece1100",
+          "type": "COURSE",
+          "course": {"code": "ECE 1100"}
+        },
+        {
+          "id": "major-ece2031",
+          "type": "COURSE",
+          "course": {"code": "ECE 2031"}
+        },
+        {
+          "id": "major-ece2035",
+          "type": "COURSE",
+          "course": {"code": "ECE 2035"}
+        },
+        {
+          "id": "major-ece2040",
+          "type": "COURSE",
+          "course": {"code": "ECE 2040"}
+        },
+        {
+          "id": "major-ece3005",
+          "type": "COURSE",
+          "course": {"code": "ECE 3005"}
+        },
+        {
+          "id": "major-ece3058",
+          "type": "COURSE",
+          "course": {"code": "ECE 3058"}
+        }
+      ]
+    },
+    {
+      "id": "computing-hardware-emerging-architectures",
+      "title": "Computing Hardware & Emerging Architectures Thread",
+      "section_hours": 16,
+      "notes": "No single course may be used to satisfy requirements in both threads (footnote 6). If a course is required in both threads, complete it once and replace the second instance with an equivalent number of ECE/CS 3000/4000-level elective hours.",
+      "requirements": [
+        {
+          "id": "chea-ece3150",
+          "type": "COURSE",
+          "course": {"code": "ECE 3150"}
+        },
+        {
+          "id": "chea-ece3030",
+          "type": "COURSE",
+          "course": {"code": "ECE 3030"}
+        },
+        {
+          "id": "chea-select-three",
+          "type": "SELECT_N",
+          "description": "Select three of the following CHEA electives (catalog states 9 credit hours total)",
+          "count": 3,
+          "hours": 9,
+          "courses": [
+            {"code": "CS 4220"},
+            {"code": "ECE 4180"},
+            {"code": "ECE 4181"},
+            {"code": "ECE 4130"},
+            {"code": "ECE 4420"},
+            {"code": "ECE 4452"},
+            {"code": "ECE 4460"},
+            {"code": "ECE 4100"},
+            {"code": "ECE 4150"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "robotics-autonomous-systems",
+      "title": "Robotics & Autonomous Systems Thread",
+      "section_hours": 16,
+      "notes": "No single course may be used to satisfy requirements in both threads (footnote 6). ECE 3000/4000-level elective subject to School approval; excludes Junior Design Fundamentals course (which counts as a free elective), ECE 3077, and special problems courses (except approved ECE undergraduate research sequences ECE 3951+3952 or ECE 4951+4952, or ECE 4699 for Research Option). See footnote 8. A course that is optional in both threads may count toward either thread but not both.",
+      "requirements": [
+        {
+          "id": "ras-ece2026",
+          "type": "COURSE",
+          "course": {"code": "ECE 2026"}
+        },
+        {
+          "id": "ras-ece3550",
+          "type": "COURSE",
+          "course": {"code": "ECE 3550"}
+        },
+        {
+          "id": "ras-ece4550",
+          "type": "COURSE",
+          "course": {"code": "ECE 4550"}
+        },
+        {
+          "id": "ras-tools",
+          "type": "OR",
+          "description": "Select one Robotics & Autonomous Systems Tool",
+          "courses": [
+            {"code": "ECE 3084"},
+            {"code": "ECE 4560"},
+            {"code": "ECE 4580"},
+            {"code": "ECE 4570"}
+          ]
+        },
+        {
+          "id": "ras-elective",
+          "type": "SELECT_HOURS",
+          "description": "ECE 3000/4000-level elective (subject to School approval per footnote 8; may not double-count with CHEA thread selections per footnote 6)",
+          "hours": 3,
+          "category": "ECE_3000_4000"
+        }
+      ]
+    },
+    {
+      "id": "senior-design",
+      "title": "Culminating Senior Design Options (Capstone)",
+      "section_hours": 3,
+      "notes": "Senior Design may be satisfied by: (1) two-semester 4000-level ECE Culminating Design I + ECE Culminating Design II, or (2) approved single-semester capstone (requires ECE Design Fundamentals junior course as prerequisite, which counts as a free elective). VIP projects may satisfy Senior Design provided requirements at vip.gatech.edu are met.",
+      "requirements": [
+        {
+          "id": "senior-design-capstone",
+          "type": "SELECT_HOURS",
+          "description": "Culminating Senior Design (see section notes for fulfillment options)",
+          "hours": 3,
+          "category": "ECE_SENIOR_DESIGN"
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "title": "Free Electives",
+      "section_hours": 7,
+      "notes": "Excluded courses: HPS 1XXX, PHYS 2XXX (AP Credit), ECE 3710, ECE 3741, LMC 2661, LMC 2662, LMC 3661, LMC 3662, MATH 1113. Maximum of 6 credit hours of Special Problems or research may apply toward degree. Total free elective hours may vary depending on thread course selections and Senior Design option chosen (footnote 7). Pass-fail allowed.",
+      "requirements": [
+        {
+          "id": "free-electives-hours",
+          "type": "SELECT_HOURS",
+          "description": "Free elective coursework",
+          "hours": 7,
+          "category": "FREE_ELECTIVE"
+        }
+      ]
+    }
+  ],
+  "global_constraints": {
+    "notes": [
+      "Pass-fail only allowed for Free Electives, ECE 1100, and ECE 3005. All other courses require a letter grade.",
+      "Courses cross-listed with ECE must be taken under the ECE number.",
+      "No single course may satisfy requirements in both selected threads (footnote 6). See individual thread sections for specific cross-thread rules."
+    ]
+  }
+}

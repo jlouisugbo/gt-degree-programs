@@ -1,0 +1,344 @@
+{
+  "id": "nuclear-radiological-engineering-nuclear-engineering-bs",
+  "name": "Nuclear and Radiological Engineering - Nuclear Engineering",
+  "degree_type": "BS",
+  "total_hours": 126,
+  "college": "College of Engineering",
+  "department": "Nuclear and Radiological Engineering",
+  "catalog_year": "2025-2026",
+  "sections": [
+    {
+      "id": "wellness",
+      "title": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness-course",
+          "type": "OR",
+          "courses": [
+            {"code": "APPH 1040"},
+            {"code": "APPH 1050"},
+            {"code": "APPH 1060"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "title": "Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "ip-cs1371",
+          "type": "COURSE",
+          "course": {"code": "CS 1371"}
+        }
+      ]
+    },
+    {
+      "id": "math-quantitative",
+      "title": "Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "mq-math1552",
+          "type": "COURSE",
+          "course": {"code": "MATH 1552"}
+        }
+      ]
+    },
+    {
+      "id": "political-science",
+      "title": "Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "ps-us-history",
+          "type": "OR",
+          "courses": [
+            {"code": "HIST 2111"},
+            {"code": "HIST 2112"},
+            {"code": "INTA 1200"},
+            {"code": "POL 1101"},
+            {"code": "PUBP 3000"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "humanities-ethics",
+      "title": "Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "notes": "Ethics Overlay (footnote 2): may be satisfied by any course from the GT-approved Ethics list, which may come from either the HUM or SS category. Pass-fail is allowed for the Ethics Overlay course only.",
+      "requirements": [
+        {
+          "id": "hum-any",
+          "type": "CATEGORY",
+          "category": "HUM",
+          "hours": 6
+        }
+      ]
+    },
+    {
+      "id": "communicating-writing",
+      "title": "Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "writing-engl1101",
+          "type": "COURSE",
+          "course": {"code": "ENGL 1101"}
+        },
+        {
+          "id": "writing-engl1102",
+          "type": "COURSE",
+          "course": {"code": "ENGL 1102"}
+        }
+      ]
+    },
+    {
+      "id": "technology-math-sciences",
+      "title": "Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "notes": "MATH 1553 (2 hrs) is the standard linear algebra option. MATH 1554 (4 hrs) or MATH 1564 (2 hrs) may also satisfy the linear algebra requirement (footnote 1). All required MATH courses require a minimum grade of C.",
+      "requirements": [
+        {
+          "id": "tms-phys2211",
+          "type": "COURSE",
+          "course": {"code": "PHYS 2211"}
+        },
+        {
+          "id": "tms-phys2212",
+          "type": "COURSE",
+          "course": {"code": "PHYS 2212"}
+        },
+        {
+          "id": "tms-math1551",
+          "type": "COURSE",
+          "course": {"code": "MATH 1551"}
+        },
+        {
+          "id": "tms-linear-algebra",
+          "type": "OR",
+          "description": "Linear algebra: MATH 1553 (Introduction to Linear Algebra, 2 hrs, standard), MATH 1554 (Linear Algebra, 4 hrs), or MATH 1564 (Linear Algebra with Abstract Vector Spaces, 2 hrs). Minimum grade C required (footnote 1).",
+          "courses": [
+            {"code": "MATH 1553"},
+            {"code": "MATH 1554"},
+            {"code": "MATH 1564"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social-sciences",
+      "title": "Social Sciences",
+      "section_hours": 9,
+      "notes": "Economics requirement (footnote 10): one of ECON 2100, ECON 2101, ECON 2105, ECON 2106 must be completed and satisfies 3 hrs of Social Sciences (not a separate credit requirement). Ethics Overlay (footnote 2): may alternatively be satisfied from the SS category.",
+      "requirements": [
+        {
+          "id": "ss-any",
+          "type": "CATEGORY",
+          "category": "SS",
+          "hours": 9
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "title": "Field of Study",
+      "section_hours": 18,
+      "notes": "CHEM 1211K may substitute for CHEM 1310 (footnote 4); CHEM 1211K and CHEM 1212K are recommended for pre-health students. Minimum grade C required in all MATH courses (footnote 1).",
+      "requirements": [
+        {
+          "id": "fos-chem",
+          "type": "OR",
+          "description": "General Chemistry: CHEM 1310 (Principles of General Chemistry for Engineers, 4 hrs) or CHEM 1211K (substitute, 4 hrs per footnote 4).",
+          "courses": [
+            {"code": "CHEM 1310"},
+            {"code": "CHEM 1211K"}
+          ]
+        },
+        {
+          "id": "fos-math2551",
+          "type": "COURSE",
+          "course": {"code": "MATH 2551"}
+        },
+        {
+          "id": "fos-math2552",
+          "type": "COURSE",
+          "course": {"code": "MATH 2552"}
+        },
+        {
+          "id": "fos-mse2001",
+          "type": "COURSE",
+          "course": {"code": "MSE 2001"}
+        },
+        {
+          "id": "fos-nre2120",
+          "type": "COURSE",
+          "course": {"code": "NRE 2120"}
+        }
+      ]
+    },
+    {
+      "id": "major-requirements",
+      "title": "Major Requirements",
+      "section_hours": 36,
+      "notes": "Minimum Major GPA of 2.0 (truncated) required for graduation; includes all required NRE and ME classes plus concentration courses (repeated courses use last grade only). Economics requirement (footnote 10): one of ECON 2100, ECON 2101, ECON 2105, ECON 2106 satisfies 3 hrs of Social Sciences — not counted in Major hours. Ethics requirement (footnote 2): satisfied by any GT-approved Ethics course from HUM or SS — not counted in Major hours. Note on ECON credit (footnote 3): credit is awarded for only one of ECON 2100/2101/2105/2106, with the sole exception that both ECON 2105 and ECON 2106 may be taken for 6 combined hrs. Note on ECE 3710 credit hours: listed as 2 credit hours for the BSNRE degree. ECE 3710 and ECE 3741 are taken separately (2+1=3 combined hrs).",
+      "requirements": [
+        {
+          "id": "major-nre3026",
+          "type": "COURSE",
+          "course": {"code": "NRE 3026"}
+        },
+        {
+          "id": "major-nre3112",
+          "type": "COURSE",
+          "course": {"code": "NRE 3112"}
+        },
+        {
+          "id": "major-nre3208",
+          "type": "COURSE",
+          "course": {"code": "NRE 3208"}
+        },
+        {
+          "id": "major-nre3301",
+          "type": "COURSE",
+          "course": {"code": "NRE 3301"}
+        },
+        {
+          "id": "major-nre3316",
+          "type": "COURSE",
+          "course": {"code": "NRE 3316"}
+        },
+        {
+          "id": "major-nre4350",
+          "type": "COURSE",
+          "course": {"code": "NRE 4350"}
+        },
+        {
+          "id": "major-nre4351",
+          "type": "COURSE",
+          "course": {"code": "NRE 4351"}
+        },
+        {
+          "id": "major-coe2001",
+          "type": "COURSE",
+          "course": {"code": "COE 2001"}
+        },
+        {
+          "id": "major-ece3710",
+          "type": "COURSE",
+          "course": {"code": "ECE 3710"}
+        },
+        {
+          "id": "major-ece3741",
+          "type": "COURSE",
+          "course": {"code": "ECE 3741"}
+        },
+        {
+          "id": "major-isye3025",
+          "type": "COURSE",
+          "course": {"code": "ISYE 3025"}
+        },
+        {
+          "id": "major-me3322",
+          "type": "COURSE",
+          "course": {"code": "ME 3322"}
+        },
+        {
+          "id": "major-me3340",
+          "type": "COURSE",
+          "course": {"code": "ME 3340"}
+        },
+        {
+          "id": "major-prob-stats",
+          "type": "OR",
+          "description": "Probability and Statistics (3 credit hours): MATH 3670 (Probability and Statistics with Applications), ECE 3077 (Prob/Stats for ECE), or ISYE 3770 (Statistics and Applications). Minimum grade C required (footnote 1).",
+          "courses": [
+            {"code": "MATH 3670"},
+            {"code": "ECE 3077"},
+            {"code": "ISYE 3770"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ne-concentration",
+      "title": "Nuclear Energy Concentration",
+      "section_hours": 15,
+      "notes": "Students must satisfy either the Nuclear Engineering (NE) Concentration or the Radiological Science and Engineering (RSE) Concentration (footnote 5). This section covers the NE Concentration: ME 3345, NRE 4210, NRE 4214, one Math/Science Elective, and one Engineering Elective. The RSE Concentration (separate program) requires NRE 4328 plus two of NRE 4750, NRE 4803 (Nuclear Safeguards), and NRE 4407. Students may complete both concentrations using free or engineering electives.",
+      "requirements": [
+        {
+          "id": "conc-me3345",
+          "type": "COURSE",
+          "course": {"code": "ME 3345"}
+        },
+        {
+          "id": "conc-nre4210",
+          "type": "COURSE",
+          "course": {"code": "NRE 4210"}
+        },
+        {
+          "id": "conc-nre4214",
+          "type": "COURSE",
+          "course": {"code": "NRE 4214"}
+        },
+        {
+          "id": "conc-math-science-elective",
+          "type": "SELECT_HOURS",
+          "description": "Math or Science Elective (3 credit hours): any Math or Science course at the 2000 level or higher. Exceptions allowing 1000-level courses: BIOS 1107/BIOS 1107L, BIOS 1108/BIOS 1108L, and CHEM 1212K (footnote 6). May not duplicate other BSNRE degree requirements.",
+          "hours": 3,
+          "category": "MATH_SCIENCE_ELECTIVE"
+        },
+        {
+          "id": "conc-engineering-elective",
+          "type": "SELECT_HOURS",
+          "description": "Engineering Elective (3 credit hours): any College of Engineering course at the 2000 level or higher. Excludes: ME 3141, ME 3700, ME 3720, ME 3743, ME 3744, ME 4741, ME 4742, ME 4753, project-type courses (VIP), and 2699, 2903, 4699, 4903 from any department (footnote 7). May not duplicate any other BSNRE degree requirements.",
+          "hours": 3,
+          "category": "ENGINEERING_ELECTIVE"
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "title": "Free Electives",
+      "section_hours": 12,
+      "notes": "No pass-fail allowed for free electives except the Ethics Overlay course. Maximum 6 credit hours of VIP courses (ECE 2811, 381X, 481X) or maximum 6 credit hours of undergraduate research and special problems courses (2699, 4699, 4903 from any department), not to exceed 9 credit hours total from both groups (footnote 11). May not duplicate any other BSNRE degree requirements.",
+      "requirements": [
+        {
+          "id": "free-1000-level",
+          "type": "SELECT_HOURS",
+          "description": "Free Electives — 1000-level or higher (3 credit hours, footnote 8). May not duplicate any other BSNRE degree requirements.",
+          "hours": 3,
+          "category": "FREE_ELECTIVE"
+        },
+        {
+          "id": "free-2000-level",
+          "type": "SELECT_HOURS",
+          "description": "Free Electives — 2000-level or higher (9 credit hours, footnote 9). Up to 4 hours may be satisfied by BIOS 1107/BIOS 1107L, BIOS 1108/BIOS 1108L, or CHEM 1212K as an exception to the 2000-level requirement. VIP/research limits apply per footnote 11. May not duplicate any other BSNRE degree requirements.",
+          "hours": 9,
+          "category": "FREE_ELECTIVE"
+        }
+      ]
+    }
+  ],
+  "global_constraints": {
+    "notes": [
+      "No pass-fail grading allowed for any course except the Ethics Overlay requirement.",
+      "Minimum grade of C required in all required MATH courses (footnote 1).",
+      "Minimum Major GPA of 2.0 (truncated) required for graduation. Major GPA includes all required NRE and ME courses plus concentration courses. If a course is repeated, only the last grade is included.",
+      "Ethics Overlay (footnote 2): must be satisfied by a course from the GT-approved Ethics list (http://www.catalog.gatech.edu/academics/undergraduate/core-curriculum/ethics/). May come from HUM or SS category. Pass-fail is allowed for this course only.",
+      "Economics requirement (footnote 10): students must complete one of ECON 2100, ECON 2101, ECON 2105, ECON 2106. This course also satisfies 3 hours of Social Sciences; it is not an additional credit requirement beyond the SS section.",
+      "ECON credit rule (footnote 3): credit is awarded for only one of ECON 2100, ECON 2101, ECON 2105, ECON 2106. The sole exception is that students may receive 6 credit hours for taking both ECON 2105 and ECON 2106.",
+      "CHEM 1310 substitution (footnote 4): CHEM 1211K may substitute for CHEM 1310 in Field of Study. CHEM 1211K and CHEM 1212K are recommended for pre-health students.",
+      "Concentration options (footnote 5): Students must complete either the Nuclear Engineering (NE) Concentration (this file) or the Radiological Science and Engineering (RSE) Concentration. RSE Concentration requires NRE 4328 plus two of: NRE 4750, NRE 4803 (Nuclear Safeguards), NRE 4407. Students may complete both concentrations using free or engineering electives.",
+      "Math/Science Elective (footnote 6): must be 2000-level or higher; exceptions permitting 1000-level: BIOS 1107/BIOS 1107L, BIOS 1108/BIOS 1108L, and CHEM 1212K.",
+      "Engineering Elective (footnote 7): must be a College of Engineering course at the 2000 level or higher. Excluded courses: ME 3141, ME 3700, ME 3720, ME 3743, ME 3744, ME 4741, ME 4742, ME 4753, VIP project courses, and any 2699, 2903, 4699, 4903 courses from any department. May not duplicate other degree requirements.",
+      "Free 1000-level electives (footnote 8): 3 credit hours, 1000-level or higher, may not duplicate other BSNRE requirements.",
+      "Free 2000-level electives (footnote 9): 9 credit hours, 2000-level or higher. Exception: up to 4 hours may be from BIOS 1107/BIOS 1107L, BIOS 1108/BIOS 1108L, or CHEM 1212K. May not duplicate other BSNRE requirements.",
+      "VIP and research credit limits (footnote 11): maximum 6 credit hours of VIP courses (ECE 2811, ECE 381X, ECE 481X) or maximum 6 credit hours of undergraduate research and special problems (2699, 4699, 4903 from any department) may count toward the degree; the combined total from both groups may not exceed 9 credit hours.",
+      "ECE 3710 credit hours: Listed as 2 credit hours for the BSNRE program. ECE 3710 (2 hrs) and ECE 3741 (1 hr) are separate course requirements totaling 3 hrs in Non-NRE Requirements."
+    ]
+  }
+}

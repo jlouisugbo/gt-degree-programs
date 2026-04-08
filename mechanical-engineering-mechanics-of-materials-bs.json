@@ -1,0 +1,306 @@
+{
+  "id": "mechanical-engineering-mechanics-of-materials-bs",
+  "name": "Bachelor of Science in Mechanical Engineering",
+  "concentration": "Mechanics of Materials",
+  "total_hours": 129,
+  "max_hours_pass_fail": 0,
+  "notes": "No pass/fail grading allowed for any course in this degree except that the Ethics overlay requirement (footnote 1) may be satisfied by a pass/fail course. Student must earn a 2.0 GPA across all Major Requirements courses plus MSE 2001, ECE 3710, ECE 3741, and ISYE 3025. If a course is repeated, only the latest grade is included in the GPA calculation. Footnote 5 (program-wide): maximum 6 credit hours of VIP courses; maximum 6 credit hours of undergraduate research and special problems courses (2699, 4699, 4903 from any department); combined maximum from both groups is 9 credit hours.",
+  "sections": [
+    {
+      "id": "wellness",
+      "title": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 2,
+          "options": [
+            { "type": "COURSE", "code": "APPH 1040", "title": "Scientific Foundations of Health", "hours": 2 },
+            { "type": "COURSE", "code": "APPH 1050", "title": "The Science of Physical Activity and Health", "hours": 2 },
+            { "type": "COURSE", "code": "APPH 1060", "title": "Flourishing: Strategies for Well-being and Resilience", "hours": 2 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "title": "Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        { "type": "COURSE", "code": "CS 1371", "title": "Computing for Engineers", "hours": 3 }
+      ]
+    },
+    {
+      "id": "math-quantitative",
+      "title": "Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        { "type": "COURSE", "code": "MATH 1552", "title": "Integral Calculus", "hours": 4, "min_grade": "C", "footnote_refs": ["2"] }
+      ]
+    },
+    {
+      "id": "political-science",
+      "title": "Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "code": "HIST 2111", "title": "The United States to 1877", "hours": 3 },
+            { "type": "COURSE", "code": "HIST 2112", "title": "The United States since 1877", "hours": 3 },
+            { "type": "COURSE", "code": "INTA 1200", "title": "American Government in Comparative Perspective", "hours": 3 },
+            { "type": "COURSE", "code": "POL 1101", "title": "Government of the United States", "hours": 3 },
+            { "type": "COURSE", "code": "PUBP 3000", "title": "American Constitutional Issues", "hours": 3 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "humanities",
+      "title": "Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Arts, Humanities, and Ethics",
+          "hours": 6,
+          "notes": "Any approved humanities, arts, or ethics courses."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "type": "COURSE", "code": "ENGL 1101", "title": "English Composition I", "hours": 3 },
+        { "type": "COURSE", "code": "ENGL 1102", "title": "English Composition II", "hours": 3 }
+      ]
+    },
+    {
+      "id": "tech-math-sci",
+      "title": "Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "notes": "Linear Algebra slot is 2 hrs (standard: MATH 1553). If MATH 1554 (4 hrs) or MATH 1564 (4 hrs) is chosen, the extra 2 hours above the 2-hr slot are applied outside this section.",
+      "requirements": [
+        { "type": "COURSE", "code": "PHYS 2211", "title": "Principles of Physics I", "hours": 4, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "PHYS 2212", "title": "Principles of Physics II", "hours": 4 },
+        { "type": "COURSE", "code": "MATH 1551", "title": "Differential Calculus", "hours": 2, "min_grade": "C", "footnote_refs": ["2"] },
+        {
+          "type": "OR",
+          "hours": 2,
+          "min_grade": "C",
+          "footnote_refs": ["2"],
+          "notes": "Standard 2-hr slot. MATH 1554 (4 hrs) and MATH 1564 (4 hrs) are larger alternatives — if chosen, the extra 2 hours above this slot are applied outside TMS.",
+          "options": [
+            { "type": "COURSE", "code": "MATH 1553", "title": "Introduction to Linear Algebra", "hours": 2 },
+            { "type": "COURSE", "code": "MATH 1554", "title": "Linear Algebra", "hours": 4 },
+            { "type": "COURSE", "code": "MATH 1564", "title": "Linear Algebra with Abstract Vector Spaces", "hours": 4 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social-sciences",
+      "title": "Social Sciences",
+      "section_hours": 9,
+      "notes": "At least 3 of the 9 hours must come from one of the approved economics courses listed below (footnote 7). Those economics courses also satisfy Core IMPACTS Social Sciences credit — discuss with your academic advisor to plan efficiently.",
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 3,
+          "footnote_refs": ["7"],
+          "notes": "Required: complete one of these economics courses. It counts toward the 9-hr Social Sciences total.",
+          "options": [
+            { "type": "COURSE", "code": "ECON 2100", "title": "[title TBD]", "hours": 3 },
+            { "type": "COURSE", "code": "ECON 2101", "title": "[title TBD]", "hours": 3 },
+            { "type": "COURSE", "code": "ECON 2105", "title": "Principles of Macroeconomics", "hours": 3 },
+            { "type": "COURSE", "code": "ECON 2106", "title": "Principles of Microeconomics", "hours": 3 }
+          ]
+        },
+        {
+          "type": "CATEGORY",
+          "title": "Remaining Social Sciences",
+          "hours": 6,
+          "notes": "Any 6 additional hours from the approved Social Sciences course list."
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "title": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 4,
+          "footnote_refs": ["6"],
+          "notes": "CHEM 1211K can substitute for CHEM 1310. CHEM 1211K and CHEM 1212K are recommended for pre-health students.",
+          "options": [
+            { "type": "COURSE", "code": "CHEM 1310", "title": "Principles of General Chemistry for Engineers", "hours": 4 },
+            { "type": "COURSE", "code": "CHEM 1211K", "title": "Chemical Principles I", "hours": 4 }
+          ]
+        },
+        { "type": "COURSE", "code": "ME 1670", "title": "Introduction to Engineering Graphics and Design", "hours": 3 },
+        { "type": "COURSE", "code": "MATH 2551", "title": "Multivariable Calculus", "hours": 4, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "MATH 2552", "title": "Differential Equations", "hours": 4, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "MSE 2001", "title": "Principles and Applications of Engineering Materials", "hours": 3 }
+      ]
+    },
+    {
+      "id": "major-requirements",
+      "title": "Major Requirements",
+      "section_hours": 38,
+      "notes": "Economics overlay (footnote 7): see Social Sciences section — one ECON 210x course is required and counts toward SS. Ethics overlay (footnote 1): at least one course in this section must carry an approved Ethics designation — no additional credit hours are added. GPA requirement: student must earn a 2.0 GPA across all Major Requirements courses plus MSE 2001, ECE 3710, ECE 3741, and ISYE 3025.",
+      "requirements": [
+        {
+          "type": "CONSTRAINT",
+          "title": "Economics Requirement",
+          "hours": 0,
+          "footnote_refs": ["7"],
+          "notes": "Students must complete one of ECON 2100, ECON 2101, ECON 2105, or ECON 2106. This is modeled in the Social Sciences section as a required 3-hr OR; the same hours count toward SS credit. No additional credit hours are added to Major Requirements."
+        },
+        {
+          "type": "CONSTRAINT",
+          "title": "Ethics Overlay Requirement",
+          "hours": 0,
+          "footnote_refs": ["1"],
+          "notes": "At least one course completed during the program must carry an approved Ethics overlay designation. This is satisfied by an existing Ethics-designated course and adds no additional credit hours."
+        },
+        { "type": "COURSE", "code": "COE 2001", "title": "Statics", "hours": 2, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "ME 2016", "title": "Computer Applications", "hours": 3 },
+        { "type": "COURSE", "code": "ME 2110", "title": "Creative Decisions and Design", "hours": 3 },
+        { "type": "COURSE", "code": "ME 2202", "title": "Dynamics of Rigid Bodies", "hours": 3 },
+        { "type": "COURSE", "code": "ME 3017", "title": "System Dynamics", "hours": 3 },
+        { "type": "COURSE", "code": "ME 3057", "title": "Experimental Methodology and Technical Writing", "hours": 3 },
+        { "type": "COURSE", "code": "ME 3058", "title": "ME Systems Laboratory", "hours": 3 },
+        { "type": "COURSE", "code": "ME 3322", "title": "Thermodynamics", "hours": 3 },
+        { "type": "COURSE", "code": "ME 3340", "title": "Fluid Mechanics", "hours": 3 },
+        { "type": "COURSE", "code": "ME 3345", "title": "Conduction and Radiation Heat Transfer", "hours": 3 },
+        { "type": "COURSE", "code": "COE 3001", "title": "Mechanics of Deformable Bodies", "hours": 3 },
+        { "type": "COURSE", "code": "ME 3210", "title": "Design, Materials, and Manufacture", "hours": 3 },
+        {
+          "type": "OR",
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "code": "ME 4182", "title": "Mechanical Design Engineering", "hours": 3 },
+            { "type": "COURSE", "code": "ME 4723", "title": "Interdisciplinary Capstone Design", "hours": 3 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other-engineering-requirements",
+      "title": "Other Engineering Requirements",
+      "section_hours": 7,
+      "notes": "ECE 3710 and ECE 3741 are a paired circuits course (2 hrs) and lab (1 hr). GPA requirement: ECE 3710, ECE 3741, and ISYE 3025 are included in the 2.0 Major GPA calculation along with all Major Requirements courses.",
+      "requirements": [
+        { "type": "COURSE", "code": "ECE 3710", "title": "Circuits and Electronics", "hours": 2 },
+        { "type": "COURSE", "code": "ECE 3741", "title": "Instrumentation and Electronics Lab", "hours": 1 },
+        { "type": "COURSE", "code": "ISYE 3025", "title": "Essentials of Engineering Economy", "hours": 1 },
+        {
+          "type": "OR",
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "code": "MATH 3670", "title": "Probability and Statistics with Applications", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 3077", "title": "Probability and Statistics for ECE", "hours": 3 },
+            { "type": "COURSE", "code": "ISYE 3770", "title": "Statistics and Applications", "hours": 3 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "concentration",
+      "title": "Mechanics of Materials Concentration",
+      "section_hours": 15,
+      "notes": "Footnote 3 constraint: at least 3 credit hours across the SELECT electives below OR Free Electives must be a 3000-level or higher ME course. This is NOT automatically satisfied — the elective pool includes CEE and MSE courses, so a student could select all non-ME courses. ME 4042, ME 4790, ME 4791, ME 4758, ME 4777, ME 4795 qualify; ME 4699 does NOT qualify for footnote 3 despite being in the elective list (it is explicitly excluded by footnote 3). CEE and MSE courses do not qualify. If no qualifying ME course is selected here, Free Electives must include one.",
+      "requirements": [
+        { "type": "COURSE", "code": "ME 3180", "title": "Machine Design", "hours": 3 },
+        { "type": "COURSE", "code": "ME 4214", "title": "Mechanical Behavior of Materials", "hours": 3 },
+        {
+          "type": "SELECT_N",
+          "title": "Mechanics of Materials Electives (select 3 courses, 9 hrs)",
+          "count": 3,
+          "hours": 9,
+          "footnote_refs": ["3"],
+          "notes": "Select 3 courses (9 credit hours) from the following list. ME 4699 is eligible as an elective but does NOT satisfy the footnote 3 requirement for a 3000+ ME course. BMED 4751 and MSE 4751 are the same cross-listed course — only one may be used.",
+          "options": [
+            { "type": "COURSE", "code": "CEE 3020", "title": "Civil Engineering Materials", "hours": 3 },
+            { "type": "COURSE", "code": "CEE 3055", "title": "Structural Analysis", "hours": 3 },
+            { "type": "COURSE", "code": "CEE 4550", "title": "Structural Analysis II", "hours": 3 },
+            { "type": "COURSE", "code": "ME 4042", "title": "Interactive Computer-Aided Design and Computer-Aided Engineering", "hours": 3 },
+            {
+              "type": "COURSE",
+              "code": "ME 4699",
+              "title": "Undergraduate Research (Mechanics of Materials)",
+              "hours": 3,
+              "notes": "Eligible as a concentration elective but does NOT count as the qualifying 3000+ ME course for footnote 3."
+            },
+            { "type": "COURSE", "code": "ME 4790", "title": "Materials Selection and Design", "hours": 3 },
+            { "type": "COURSE", "code": "ME 4791", "title": "Mechanical Behavior of Composites", "hours": 3 },
+            { "type": "COURSE", "code": "ME 4758", "title": "Biosolid Mechanics", "hours": 3 },
+            { "type": "COURSE", "code": "ME 4777", "title": "Introduction to Polymer Science and Engineering", "hours": 3 },
+            { "type": "COURSE", "code": "ME 4795", "title": "Fundamental Elements of Nuclear Reactor Materials", "hours": 3 },
+            { "type": "COURSE", "code": "MSE 4010", "title": "Environmental Degradation", "hours": 3 },
+            { "type": "COURSE", "code": "MSE 4325", "title": "Thin Film Materials Science", "hours": 3 },
+            {
+              "type": "OR",
+              "hours": 3,
+              "notes": "Cross-listed course — BMED 4751 and MSE 4751 are the same course. Select only one.",
+              "options": [
+                { "type": "COURSE", "code": "BMED 4751", "title": "Introduction to Biomaterials", "hours": 3 },
+                { "type": "COURSE", "code": "MSE 4751", "title": "Introduction to Biomaterials", "hours": 3 }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "title": "Free Electives",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Free Electives",
+          "hours": 6,
+          "pass_fail_allowed": false,
+          "footnote_refs": ["3", "4"],
+          "notes": "No pass/fail grading allowed. Footnote 3: if the Concentration Electives do not include any qualifying 3000+ ME course (ME 4042, ME 4790, ME 4791, ME 4758, ME 4777, ME 4795 qualify; ME 4699, CEE, and MSE courses do not), then at least 3 of these 6 hours must be a 3000-level or higher ME course. ME 3141, ME 3700, ME 3720, ME 3743, ME 3744, ME 4699, ME 4741, ME 4742, ME 4753, ME 4903 are NOT allowed as the qualifying ME course. Footnote 4: CEE 2040, PHYS 2802, PHYS 2XXX (AP Physics credit), and MGT 2250 are excluded."
+        }
+      ]
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "1",
+      "text": "Students must complete one course with an approved Ethics overlay designation during their program. This is an overlay on an existing course — no additional credit hours are required."
+    },
+    {
+      "id": "2",
+      "text": "Minimum grade of C required."
+    },
+    {
+      "id": "3",
+      "text": "At least 3 credit hours in either the Mechanics of Materials Concentration Electives or Free Electives must be a 3000-level or higher ME course. The following courses are NOT allowed toward this requirement: ME 3141, ME 3700, ME 3720, ME 3743, ME 3744, ME 4699, ME 4741, ME 4742, ME 4753, ME 4903."
+    },
+    {
+      "id": "4",
+      "text": "The following courses are excluded from Free Electives: CEE 2040, PHYS 2802, PHYS 2XXX (AP Physics credit courses), MGT 2250."
+    },
+    {
+      "id": "5",
+      "text": "Students may count a maximum of 6 credit hours of VIP (Vertically Integrated Projects) courses toward degree requirements. Students may also count a maximum of 6 credit hours of undergraduate research and special problems courses (course numbers 2699, 4699, or 4903 from any department). The combined total from both VIP and research/special problems groups may not exceed 9 credit hours."
+    },
+    {
+      "id": "6",
+      "text": "CHEM 1211K (Chemical Principles I) can substitute for CHEM 1310. CHEM 1211K and CHEM 1212K are recommended for pre-health students."
+    },
+    {
+      "id": "7",
+      "text": "Students must complete one course from the following list that includes appropriate economic content relevant to the program: ECON 2100, ECON 2101, ECON 2105, or ECON 2106. These courses may also be applied toward Core IMPACTS Social Sciences credit hours. Discuss with your academic advisor to ensure the most efficient path to complete both areas."
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "id": "physics-physics-of-living-systems-bs",
+  "name": "Bachelor of Science in Physics",
+  "concentration": "Physics of Living Systems",
+  "total_hours": 122,
+  "max_hours_pass_fail": 15,
+  "notes": "Pass/fail grading allowed for Free Electives only. Student must maintain a 2.0 GPA in all PHYS courses at the 3000-level or higher.",
+  "sections": [
+    {
+      "id": "wellness",
+      "title": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 2,
+          "options": [
+            { "type": "COURSE", "code": "APPH 1040", "title": "Scientific Foundations of Health", "hours": 2 },
+            { "type": "COURSE", "code": "APPH 1050", "title": "The Science of Physical Activity and Health", "hours": 2 },
+            { "type": "COURSE", "code": "APPH 1060", "title": "Flourishing: Strategies for Well-being and Resilience", "hours": 2 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "title": "Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "code": "CS 1301", "title": "Introduction to Computing", "hours": 3 },
+            { "type": "COURSE", "code": "CS 1371", "title": "Computing for Engineers", "hours": 3 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-quantitative",
+      "title": "Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        { "type": "COURSE", "code": "MATH 1552", "title": "Integral Calculus", "hours": 4 }
+      ]
+    },
+    {
+      "id": "political-science",
+      "title": "Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "code": "HIST 2111", "title": "The United States to 1877", "hours": 3 },
+            { "type": "COURSE", "code": "HIST 2112", "title": "The United States since 1877", "hours": 3 },
+            { "type": "COURSE", "code": "INTA 1200", "title": "American Government in Comparative Perspective", "hours": 3 },
+            { "type": "COURSE", "code": "POL 1101", "title": "Government of the United States", "hours": 3 },
+            { "type": "COURSE", "code": "PUBP 3000", "title": "American Constitutional Issues", "hours": 3 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "humanities",
+      "title": "Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Arts, Humanities, and Ethics",
+          "hours": 6,
+          "notes": "Any approved humanities, arts, or ethics courses."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "type": "COURSE", "code": "ENGL 1101", "title": "English Composition I", "hours": 3 },
+        { "type": "COURSE", "code": "ENGL 1102", "title": "English Composition II", "hours": 3 }
+      ]
+    },
+    {
+      "id": "tech-math-sci",
+      "title": "Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "notes": "If PHYS 2231 (5 hrs) is taken instead of PHYS 2211 (4 hrs), the extra credit hour goes toward Physics or Technical Electives (footnote 1). If PHYS 2232 (5 hrs) is taken instead of PHYS 2212 (4 hrs), the extra credit hour goes toward Physics or Technical Electives (footnote 6). Linear Algebra slot is 2 hrs (standard: MATH 1553); if MATH 1554 (4 hrs) or MATH 1564 (4 hrs) is chosen, the extra 2 hours are applied outside this section.",
+      "requirements": [
+        {
+          "type": "COURSE",
+          "code": "PHYS 2211",
+          "title": "Principles of Physics I",
+          "hours": 4,
+          "footnote_refs": ["1"],
+          "notes": "If PHYS 2231 is taken instead, the extra credit hour goes toward Physics or Technical Electives (footnote 1)."
+        },
+        {
+          "type": "COURSE",
+          "code": "PHYS 2212",
+          "title": "Principles of Physics II",
+          "hours": 4,
+          "footnote_refs": ["6"],
+          "notes": "If PHYS 2232 is taken instead, the extra credit hour goes toward Physics or Technical Electives (footnote 6)."
+        },
+        { "type": "COURSE", "code": "MATH 1551", "title": "Differential Calculus", "hours": 2 },
+        {
+          "type": "OR",
+          "hours": 2,
+          "notes": "Standard 2-hr slot. MATH 1554 (4 hrs) and MATH 1564 (4 hrs) are larger alternatives — if chosen, the extra 2 hours are applied outside TMS.",
+          "options": [
+            { "type": "COURSE", "code": "MATH 1553", "title": "Introduction to Linear Algebra", "hours": 2 },
+            { "type": "COURSE", "code": "MATH 1554", "title": "Linear Algebra", "hours": 4 },
+            { "type": "COURSE", "code": "MATH 1564", "title": "Linear Algebra with Abstract Vector Spaces", "hours": 4 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social-sciences",
+      "title": "Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Social Sciences",
+          "hours": 9,
+          "notes": "Any 9 hours from the approved Social Sciences course list."
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "title": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        { "type": "COURSE", "code": "MATH 2551", "title": "Multivariable Calculus", "hours": 4 },
+        { "type": "COURSE", "code": "MATH 2552", "title": "Differential Equations", "hours": 4 },
+        {
+          "type": "OR",
+          "hours": 4,
+          "notes": "CHEM 1211K can substitute for CHEM 1310.",
+          "options": [
+            { "type": "COURSE", "code": "CHEM 1310", "title": "Principles of General Chemistry for Engineers", "hours": 4 },
+            { "type": "COURSE", "code": "CHEM 1211K", "title": "Chemical Principles I", "hours": 4 }
+          ]
+        },
+        { "type": "COURSE", "code": "PHYS 2213", "title": "Introduction to Modern Physics", "hours": 3 },
+        {
+          "type": "CATEGORY",
+          "title": "Additional PHYS 2XXX or MATH 2106",
+          "hours": 3,
+          "notes": "Any 3-credit 2000-level PHYS course not already required elsewhere in this degree (i.e., not PHYS 2211, PHYS 2212, or PHYS 2213), OR MATH 2106 (Foundations of Mathematical Proof, 3 hrs)."
+        }
+      ]
+    },
+    {
+      "id": "upper-level-physics",
+      "title": "Upper-Level Physics",
+      "section_hours": 26,
+      "notes": "All PHYS courses at the 3000-level or higher are subject to the program-wide 2.0 GPA requirement.",
+      "requirements": [
+        { "type": "COURSE", "code": "PHYS 3122", "title": "Electrostatics and Magnetostatics", "hours": 3 },
+        { "type": "COURSE", "code": "PHYS 3123", "title": "Electrodynamics", "hours": 3 },
+        { "type": "COURSE", "code": "PHYS 3141", "title": "Thermodynamics", "hours": 3 },
+        { "type": "COURSE", "code": "PHYS 3143", "title": "Quantum Mechanics I", "hours": 3 },
+        { "type": "COURSE", "code": "PHYS 3201", "title": "Classical Mechanics I", "hours": 3 },
+        { "type": "COURSE", "code": "PHYS 4142", "title": "Statistical Mechanics", "hours": 3 },
+        { "type": "COURSE", "code": "PHYS 4143", "title": "Quantum Mechanics II", "hours": 3 },
+        { "type": "COURSE", "code": "PHYS 4321", "title": "Advanced Laboratory I", "hours": 3 },
+        { "type": "COURSE", "code": "PHYS 4604", "title": "Professional Development", "hours": 1 },
+        { "type": "COURSE", "code": "PHYS 4605", "title": "Scientific Communication", "hours": 1 }
+      ]
+    },
+    {
+      "id": "concentration",
+      "title": "Physics of Living Systems Concentration",
+      "section_hours": 12,
+      "notes": "Select 12 credit hours from the following list. Most courses are 3 hrs (4 courses). PHYS 4699 may be taken for variable credit hours — adjust course count accordingly. Multiple PHYS 4801–4804 sections may be taken for different approved topics. Note: PHYS 3207 and PHYS 4250 also appear in the Physics or Technical Electives footnote 3 minimum requirement — a course used here may not be simultaneously counted toward that section.",
+      "requirements": [
+        {
+          "type": "SELECT_N",
+          "title": "Physics of Living Systems Electives (12 hrs)",
+          "count": 4,
+          "hours": 12,
+          "notes": "Select 12 credit hours (typically 4 courses at 3 hrs each). PHYS 4699 credit hours are variable. See section notes for double-counting restrictions with Physics or Technical Electives.",
+          "options": [
+            { "type": "COURSE", "code": "PHYS 3120", "title": "Computational Physics", "hours": 3 },
+            { "type": "COURSE", "code": "PHYS 3207", "title": "Living Systems Laboratory", "hours": 3 },
+            { "type": "COURSE", "code": "PHYS 4250", "title": "Neurophysics", "hours": 3 },
+            { "type": "COURSE", "code": "PHYS 4251", "title": "Biophysics", "hours": 3 },
+            { "type": "COURSE", "code": "PHYS 4301", "title": "Cell and Tissue Biophysics", "hours": 3 },
+            { "type": "COURSE", "code": "PHYS 4699", "title": "Undergraduate Research", "hours": 3, "notes": "Variable credit; maximum 4 hrs toward Physics or Technical Electives (footnote 5) — verify if a separate max applies to concentration use." },
+            { "type": "COURSE", "code": "PHYS 4745", "title": "Physics of Cognition", "hours": 3 },
+            {
+              "type": "OR",
+              "hours": 3,
+              "notes": "Special Topics — any of these codes for an approved Special Topics course. Multiple may be taken for different topics using different codes. Maximum 6 credit hours of Special Topics toward Physics or Technical Electives (footnote 4) — verify if a separate max applies to concentration use.",
+              "options": [
+                { "type": "COURSE", "code": "PHYS 4801", "title": "Special Topics", "hours": 3 },
+                { "type": "COURSE", "code": "PHYS 4802", "title": "Special Topics", "hours": 3 },
+                { "type": "COURSE", "code": "PHYS 4803", "title": "Special Topics", "hours": 3 },
+                { "type": "COURSE", "code": "PHYS 4804", "title": "Special Topics", "hours": 3 }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-technical-electives",
+      "title": "Physics or Technical Electives",
+      "section_hours": 6,
+      "notes": "At least one course must be from the lab/biophysics list in footnote 3 (PHYS 3207, PHYS 3208, PHYS 3209, PHYS 4322, or PHYS 4250). PHYS 3207 and PHYS 4250 are also in the concentration — a course already used for the concentration cannot be double-counted here. The broader approved course list is in footnote 2. Special Topics (PHYS 4801–4804) require permission and count for a maximum of 6 credit hours (footnote 4). PHYS 4699 counts for a maximum of 4 credit hours (footnote 5). If PHYS 2231 or PHYS 2232 was taken instead of PHYS 2211/2212, the extra credit hour(s) apply here (footnotes 1, 6).",
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 3,
+          "footnote_refs": ["3"],
+          "notes": "Required: at least one course from this list must be included in the 6 Physics or Technical Elective hours. PHYS 3207 and PHYS 4250 are also in the concentration — if those are used for the concentration, this requirement must be met with PHYS 3208, PHYS 3209, or PHYS 4322.",
+          "options": [
+            { "type": "COURSE", "code": "PHYS 3207", "title": "Living Systems Laboratory", "hours": 3 },
+            { "type": "COURSE", "code": "PHYS 3208", "title": "[title TBD]", "hours": 3 },
+            { "type": "COURSE", "code": "PHYS 3209", "title": "[title TBD]", "hours": 3 },
+            { "type": "COURSE", "code": "PHYS 4322", "title": "[title TBD]", "hours": 3 },
+            { "type": "COURSE", "code": "PHYS 4250", "title": "Neurophysics", "hours": 3 }
+          ]
+        },
+        {
+          "type": "CATEGORY",
+          "title": "Additional Physics or Technical Elective",
+          "hours": 3,
+          "footnote_refs": ["2", "4", "5"],
+          "notes": "Any course from the approved list (footnote 2): any PHYS course, or CHEM 3411, CHEM 3412, CHEM 3511, EAS 2750, EAS 4300, EAS 4430, MATH 2106, MATH 3215, MATH 3235, MATH 4320, MATH 4347, MATH 4348, MATH 4581, NRE 3301, NRE 4610. PHYS 4801–4804 require permission, max 6 hrs total (footnote 4). PHYS 4699 max 4 hrs total (footnote 5)."
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "title": "Free Electives",
+      "section_hours": 15,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Free Electives",
+          "hours": 15,
+          "pass_fail_allowed": true,
+          "notes": "Pass/fail grading allowed for Free Electives only."
+        }
+      ]
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "1",
+      "text": "If PHYS 2231 (Principles of Physics I with Lab, 5 hrs) is taken instead of PHYS 2211 (4 hrs), the extra credit hour goes toward Physics or Technical Electives."
+    },
+    {
+      "id": "2",
+      "text": "Approved Physics or Technical Electives courses: any PHYS course, or CHEM 3411, CHEM 3412, CHEM 3511, EAS 2750, EAS 4300, EAS 4430, MATH 2106, MATH 3215, MATH 3235, MATH 4320, MATH 4347, MATH 4348, MATH 4581, NRE 3301, NRE 4610."
+    },
+    {
+      "id": "3",
+      "text": "At least one course in Physics or Technical Electives must be from the following list: PHYS 3207, PHYS 3208, PHYS 3209, PHYS 4322, PHYS 4250."
+    },
+    {
+      "id": "4",
+      "text": "PHYS 4801, PHYS 4802, PHYS 4803, PHYS 4804 (Special Topics) may be used for Physics or Technical Electives with permission. Maximum of 6 credit hours of Special Topics may be applied."
+    },
+    {
+      "id": "5",
+      "text": "Maximum of 4 credit hours of PHYS 4699 (Undergraduate Research) may be applied toward Physics or Technical Electives."
+    },
+    {
+      "id": "6",
+      "text": "If PHYS 2232 (Principles of Physics II with Lab, 5 hrs) is taken instead of PHYS 2212 (4 hrs), the extra credit hour goes toward Physics or Technical Electives."
+    }
+  ]
+}

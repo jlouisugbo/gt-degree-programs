@@ -1,0 +1,496 @@
+{
+  "program_id": "electrical-engineering-sensing-exploration-telecommunications-bs",
+  "program_name": "Bachelor of Science in Electrical Engineering - Sensing & Exploration and Telecommunications",
+  "program_url": "https://catalog.gatech.edu/programs/electrical-engineering-sensing-exploration-telecommunications-bs/",
+  "college": "College of Engineering",
+  "school": "School of Electrical and Computer Engineering",
+  "degree_type": "BS",
+  "total_hours": 129,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "COURSE",
+          "course": { "code": "CS 1301" },
+          "footnote_refs": ["2"]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552" },
+          "footnote_refs": ["2"]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "notes": ["The required Ethics course (footnote 1) satisfies hours within this section."],
+          "footnote_refs": ["1"],
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 14,
+      "requirements": [
+        {
+          "id": "phys-2211",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2211" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "phys-2212",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2212" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "math-1554",
+          "type": "COURSE",
+          "course": { "code": "MATH 1554" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9,
+          "notes": ["The required Economics course (footnote 10) satisfies 3 of the 9 Social Sciences credit hours."],
+          "footnote_refs": ["10"]
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "chem",
+          "type": "OR",
+          "name": "Chemistry",
+          "hours": 4,
+          "min_grade": "C",
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 1310" } },
+            { "type": "COURSE", "course": { "code": "CHEM 1211K" } }
+          ],
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "ece-2020",
+          "type": "COURSE",
+          "course": { "code": "ECE 2020" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "math-2551",
+          "type": "COURSE",
+          "course": { "code": "MATH 2551" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "math-2552",
+          "type": "COURSE",
+          "course": { "code": "MATH 2552" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "science-elective",
+          "type": "SELECT_HOURS",
+          "name": "Science Elective",
+          "hours_required": 3,
+          "notes": ["Select any academic course from the Schools of Biological Sciences, Chemistry, Earth and Atmospheric Sciences, or Physics. Research credits may not apply."],
+          "footnote_refs": ["3"]
+        }
+      ]
+    },
+
+    {
+      "section": "Major Requirements",
+      "section_hours": 26,
+      "requirements": [
+        {
+          "id": "economics",
+          "type": "OR",
+          "name": "Economics Requirement",
+          "hours": 3,
+          "notes": ["Satisfies 3 hours of Core IMPACTS Social Sciences."],
+          "children": [
+            { "type": "COURSE", "course": { "code": "ECON 2100" } },
+            { "type": "COURSE", "course": { "code": "ECON 2101" } },
+            { "type": "COURSE", "course": { "code": "ECON 2105" } },
+            { "type": "COURSE", "course": { "code": "ECON 2106" } }
+          ],
+          "footnote_refs": ["10"]
+        },
+        {
+          "id": "ethics",
+          "type": "SELECT_HOURS",
+          "name": "Ethics Requirement",
+          "hours_required": 3,
+          "notes": ["One Ethics course required; satisfies hours within Arts, Humanities, and Ethics (HUM) section. See GT catalog for approved Ethics course list."],
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "prob-stats",
+          "type": "OR",
+          "name": "Probability and Statistics",
+          "hours": 3,
+          "notes": ["Must be taken for Letter Grade basis."],
+          "children": [
+            { "type": "COURSE", "course": { "code": "CEE 3770" } },
+            { "type": "COURSE", "course": { "code": "ISYE 3770" } },
+            { "type": "COURSE", "course": { "code": "MATH 3670" } },
+            { "type": "COURSE", "course": { "code": "ECE 3077" } }
+          ],
+          "footnote_refs": ["6"]
+        },
+        {
+          "id": "ece-1100",
+          "type": "COURSE",
+          "course": { "code": "ECE 1100" },
+          "pass_fail_allowed": true
+        },
+        {
+          "id": "ece-2026",
+          "type": "COURSE",
+          "course": { "code": "ECE 2026" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "ece-2031",
+          "type": "COURSE",
+          "course": { "code": "ECE 2031" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "ece-2035",
+          "type": "OR",
+          "name": "Programming for Hardware/Software Systems",
+          "hours": 4,
+          "min_grade": "C",
+          "children": [
+            { "type": "COURSE", "course": { "code": "ECE 2035" } },
+            { "type": "COURSE", "course": { "code": "ECE 2036" } }
+          ],
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "ece-2040",
+          "type": "COURSE",
+          "course": { "code": "ECE 2040" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "ece-3005",
+          "type": "COURSE",
+          "course": { "code": "ECE 3005" },
+          "pass_fail_allowed": true
+        },
+        {
+          "id": "ece-3025",
+          "type": "COURSE",
+          "course": { "code": "ECE 3025" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "ece-3040",
+          "type": "COURSE",
+          "course": { "code": "ECE 3040" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "ece-3043",
+          "type": "COURSE",
+          "course": { "code": "ECE 3043" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        }
+      ]
+    },
+
+    {
+      "section": "Telecommunications Thread",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "telecom-networking",
+          "type": "SELECT_N",
+          "name": "Networking — select one",
+          "count": 1,
+          "hours": 3,
+          "min_grade": "C",
+          "options": [
+            { "type": "COURSE", "course": { "code": "ECE 3600" } },
+            { "type": "COURSE", "course": { "code": "CS 3251" } }
+          ],
+          "footnote_refs": ["2", "8"]
+        },
+        {
+          "id": "telecom-comm-systems",
+          "type": "SELECT_N",
+          "name": "Communication Systems — select one",
+          "count": 1,
+          "hours": 3,
+          "min_grade": "C",
+          "options": [
+            { "type": "COURSE", "course": { "code": "ECE 4601" } },
+            { "type": "COURSE", "course": { "code": "ECE 4606" } }
+          ],
+          "footnote_refs": ["2", "8"]
+        },
+        {
+          "id": "telecom-applications",
+          "type": "SELECT_N",
+          "name": "Telecommunications Applications — select one",
+          "count": 1,
+          "hours": 3,
+          "min_grade": "C",
+          "options": [
+            { "type": "COURSE", "course": { "code": "ECE 3084" } },
+            { "type": "COURSE", "course": { "code": "ECE 4350" } },
+            { "type": "COURSE", "course": { "code": "ECE 4370" } },
+            { "type": "COURSE", "course": { "code": "ECE 4500" } },
+            { "type": "COURSE", "course": { "code": "ECE 4502" } },
+            { "type": "COURSE", "course": { "code": "ECE 4601" } },
+            { "type": "COURSE", "course": { "code": "ECE 4605" } },
+            { "type": "COURSE", "course": { "code": "ECE 4606" } },
+            { "type": "COURSE", "course": { "code": "ECE 4607" } }
+          ],
+          "footnote_refs": ["2", "8"]
+        },
+        {
+          "id": "telecom-elective",
+          "type": "SELECT_HOURS",
+          "name": "Telecommunications Electives — ECE 3000/4000-level Elective",
+          "hours_required": 3,
+          "notes": ["ECE 3000/4000-level elective subject to School approval. See footnote 4 for constraints."],
+          "footnote_refs": ["4"]
+        }
+      ]
+    },
+
+    {
+      "section": "Sensing & Exploration Thread",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "ece-4390",
+          "type": "COURSE",
+          "course": { "code": "ECE 4390" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "sensing-pick-two",
+          "type": "SELECT_N",
+          "name": "Sensing & Exploration — select two",
+          "count": 2,
+          "hours": 6,
+          "min_grade": "C",
+          "options": [
+            { "type": "COURSE", "course": { "code": "ECE 3084" } },
+            { "type": "COURSE", "course": { "code": "ECE 4260" } },
+            { "type": "COURSE", "course": { "code": "ECE 4350" } },
+            { "type": "COURSE", "course": { "code": "ECE 4360" } },
+            { "type": "COURSE", "course": { "code": "ECE 4370" } },
+            { "type": "COURSE", "course": { "code": "ECE 4371" } },
+            { "type": "COURSE", "course": { "code": "ECE 4445" } },
+            { "type": "COURSE", "course": { "code": "ECE 4446" } },
+            { "type": "COURSE", "course": { "code": "ECE 4580" } },
+            { "type": "COURSE", "course": { "code": "ECE 4781" } }
+          ],
+          "footnote_refs": ["2", "8"]
+        },
+        {
+          "id": "sensing-elective",
+          "type": "SELECT_HOURS",
+          "name": "Sensing & Exploration Electives — ECE 3000/4000-level Elective",
+          "hours_required": 3,
+          "notes": ["ECE 3000/4000-level elective subject to School approval. See footnote 4 for constraints."],
+          "footnote_refs": ["4"]
+        }
+      ]
+    },
+
+    {
+      "section": "Culminating Senior Design Options (Capstone)",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "senior-design",
+          "type": "SELECT_HOURS",
+          "name": "Culminating Senior Design",
+          "hours_required": 3,
+          "min_grade": "C",
+          "notes": [
+            "Option 1: ECE two-semester 4000-level ECE Culminating Design I + ECE Culminating Design II.",
+            "Option 2: Approved single-semester capstone (requires completion of prerequisite ECE Design Fundamentals junior course, which counts as a free elective).",
+            "VIP projects may satisfy Senior Design provided requirements on the VIP page are met."
+          ],
+          "footnote_refs": ["2", "7"]
+        }
+      ]
+    },
+
+    {
+      "section": "Free Electives",
+      "section_hours": 11,
+      "requirements": [
+        {
+          "id": "free-electives",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives",
+          "hours_required": 11,
+          "pass_fail_allowed": true,
+          "constraints": {
+            "excluded_courses": ["ECE 3710", "ECE 3741", "MATH 1113"],
+            "notes": [
+              "Pass-fail grading permitted for Free Electives only (along with ECE 1100 and ECE 3005).",
+              "Excluded: ECE 3710, ECE 3741, HPS 1XXX, LMC 2661, LMC 2662, LMC 3661, LMC 3662, MATH 1113, and PHYS 2XXX (AP Credit).",
+              "Maximum of six credit hours of Special Problems or research may be applied toward the degree.",
+              "Total free elective hours may vary depending on thread choices and Senior Design option selected (footnote 9)."
+            ]
+          },
+          "footnote_refs": ["5", "9"]
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "pass_fail_courses": ["ECE 1100", "ECE 3005"],
+    "pass_fail_sections": ["Free Electives"],
+    "notes": [
+      "Minimum grade of C required for all courses marked with footnote 2.",
+      "Pass-fail grading is only permitted for Free Electives (all hours), ECE 1100, and ECE 3005. All other courses require a letter grade.",
+      "Cross-listed ECE courses must be taken under the ECE number.",
+      "Economics course (ECON 2100/2101/2105/2106) satisfies 3 of the 9 required Social Sciences hours (footnote 10).",
+      "Ethics course satisfies hours within the Arts, Humanities, and Ethics section (footnote 1).",
+      "No single course may be used to satisfy requirements in both the Telecommunications and Sensing & Exploration threads (footnote 8).",
+      "If a course is required in both threads, it must be completed once and the second occurrence replaced by equivalent ECE 3000/4000 elective hours (excluding Senior Design or Prob/Stats courses).",
+      "If a course is required in one thread and optional in the other, it must be completed as required and may not satisfy any element of the second thread.",
+      "If a course is optional in both threads, it may count once toward one thread only."
+    ]
+  },
+
+  "conditional_rules": [],
+
+  "footnotes": {
+    "1": "Students must complete one Ethics course during their program. The Ethics course satisfies credit hours within the Arts, Humanities, and Ethics (HUM) section.",
+    "2": "Minimum grade of C required.",
+    "3": "Select any academic course from the Schools of Biological Sciences, Chemistry, Earth and Atmospheric Sciences, or Physics. Research credits may not apply to this requirement.",
+    "4": "ECE electives must be 3000-level or higher (including approved special topics). Excluded: Junior Design Fundamentals prerequisite course and ECE 3077. Special problems and undergraduate research may not be included except for three credit hours of one ECE Undergraduate Research sequence (ECE 3951+3952 or ECE 4951+4952), or three credit hours of ECE 4699 for Research Option students.",
+    "5": "Excluded free elective courses: ECE 3710, ECE 3741, HPS 1XXX, LMC 2661, LMC 2662, LMC 3661, LMC 3662, MATH 1113, and PHYS 2XXX (AP Credit). Maximum of six credit hours of Special Problems or research may be applied toward the degree.",
+    "6": "Probability/Statistics satisfied by CEE 3770, ISYE 3770, MATH 3670, or ECE 3077. Must be taken for Letter Grade basis.",
+    "7": "Senior Design options: (1) ECE two-semester 4000-level Culminating Design I + II; (2) Approved single-semester capstone requiring prerequisite ECE Design Fundamentals junior course (counts as free elective). VIP projects may satisfy Senior Design if requirements are met.",
+    "8": "No single course may satisfy requirements in both selected threads. If required in both threads, complete once and replace second occurrence with equivalent ECE 3000/4000 elective hours. If required in one thread and optional in the other, it satisfies only the required thread. If optional in both, count once toward one thread only.",
+    "9": "Total free elective hours depend on thread choices and Senior Design option selected.",
+    "10": "Engineering students must complete one of: ECON 2100, ECON 2101, ECON 2105, ECON 2106. This course also satisfies 3 hours of Core IMPACTS Social Sciences."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/electrical-engineering-sensing-exploration-telecommunications-bs/",
+    "catalog_notes": "Both threads total 12 credit hours each (24 combined). Free Electives total 11."
+  }
+}

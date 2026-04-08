@@ -1,0 +1,300 @@
+{
+  "program_id": "physics-general-bs",
+  "program_name": "Bachelor of Science in Physics - General",
+  "program_url": "https://catalog.gatech.edu/programs/physics-general-bs/",
+  "college": "College of Sciences",
+  "school": "School of Physics",
+  "degree_type": "BS",
+  "total_hours": 122,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "OR",
+          "name": "Introduction to Computing",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 1301" } },
+            { "type": "COURSE", "course": { "code": "CS 1371" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552" }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "phys-2211",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2211" },
+          "notes": ["If PHYS 2231 is taken instead, the extra credit hour goes toward Physics or Technical Electives."]
+        },
+        {
+          "id": "phys-2212",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2212" },
+          "notes": ["If PHYS 2232 is taken instead, the extra credit hour goes toward Physics or Technical Electives."]
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551" }
+        },
+        {
+          "id": "math-1553",
+          "type": "OR",
+          "name": "Linear Algebra",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1553" } },
+            { "type": "COURSE", "course": { "code": "MATH 1554" } },
+            { "type": "COURSE", "course": { "code": "MATH 1564" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "math-2551",
+          "type": "COURSE",
+          "course": { "code": "MATH 2551" }
+        },
+        {
+          "id": "math-2552",
+          "type": "COURSE",
+          "course": { "code": "MATH 2552" }
+        },
+        {
+          "id": "chem-1310",
+          "type": "OR",
+          "name": "General Chemistry",
+          "hours": 4,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 1310" } },
+            { "type": "COURSE", "course": { "code": "CHEM 1211K" } }
+          ]
+        },
+        {
+          "id": "phys-2213",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2213" }
+        },
+        {
+          "id": "phys-2xxx-or-math-2106",
+          "type": "SELECT_HOURS",
+          "name": "Additional Physics 2XXX or Mathematical Proof",
+          "hours_required": 3,
+          "notes": [
+            "Must be any PHYS 2XXX course not already required (i.e., not PHYS 2211, 2212, or 2213), OR MATH 2106 (Foundations of Mathematical Proof).",
+            "If MATH 2106 is used here, it cannot also be counted toward Physics or Technical Electives."
+          ],
+          "options": [
+            { "type": "COURSE", "course": { "code": "MATH 2106" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Upper-Level Physics",
+      "section_hours": 26,
+      "notes": "Student must have a 2.0 GPA in all PHYS courses 3000-level or higher.",
+      "requirements": [
+        { "id": "phys-3122", "type": "COURSE", "course": { "code": "PHYS 3122" } },
+        { "id": "phys-3123", "type": "COURSE", "course": { "code": "PHYS 3123" } },
+        { "id": "phys-3141", "type": "COURSE", "course": { "code": "PHYS 3141" } },
+        { "id": "phys-3143", "type": "COURSE", "course": { "code": "PHYS 3143" } },
+        { "id": "phys-3201", "type": "COURSE", "course": { "code": "PHYS 3201" } },
+        { "id": "phys-4142", "type": "COURSE", "course": { "code": "PHYS 4142" } },
+        { "id": "phys-4143", "type": "COURSE", "course": { "code": "PHYS 4143" } },
+        { "id": "phys-4321", "type": "COURSE", "course": { "code": "PHYS 4321" } },
+        { "id": "phys-4604", "type": "COURSE", "course": { "code": "PHYS 4604" } },
+        { "id": "phys-4605", "type": "COURSE", "course": { "code": "PHYS 4605" } }
+      ]
+    },
+
+    {
+      "section": "Physics or Technical Electives",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "phys-tech-electives",
+          "type": "SELECT_HOURS",
+          "name": "Physics or Technical Electives",
+          "hours_required": 18,
+          "notes": [
+            "Eligible courses: any PHYS course, OR one of the following: CHEM 3411, CHEM 3412, CHEM 3511, EAS 2750, EAS 4300, EAS 4430, MATH 2106, MATH 3215, MATH 3235, MATH 4320, MATH 4347, MATH 4348, MATH 4581, NRE 3301, NRE 4610.",
+            "At least one course must be from: PHYS 3208 (Computational Physics I), PHYS 3209 (Computational Physics II), or PHYS 4322 (Advanced Laboratory II).",
+            "Maximum 6 credit hours may be below 3000-level.",
+            "Maximum 9 credit hours of PHYS 2699 (Undergraduate Research) or PHYS 4699 (Undergraduate Research).",
+            "If PHYS 2231 or PHYS 2232 was taken instead of PHYS 2211 or PHYS 2212, the extra credit hour applies here.",
+            "MATH 2106 counts here only if it was not used to satisfy the Field of Study 'Additional Physics 2XXX or MATH 2106' requirement."
+          ],
+          "options": [
+            { "type": "COURSE", "course": { "code": "CHEM 3411" } },
+            { "type": "COURSE", "course": { "code": "CHEM 3412" } },
+            { "type": "COURSE", "course": { "code": "CHEM 3511" } },
+            { "type": "COURSE", "course": { "code": "EAS 2750" } },
+            { "type": "COURSE", "course": { "code": "EAS 4300" } },
+            { "type": "COURSE", "course": { "code": "EAS 4430" } },
+            { "type": "COURSE", "course": { "code": "MATH 2106" } },
+            { "type": "COURSE", "course": { "code": "MATH 3215" } },
+            { "type": "COURSE", "course": { "code": "MATH 3235" } },
+            { "type": "COURSE", "course": { "code": "MATH 4320" } },
+            { "type": "COURSE", "course": { "code": "MATH 4347" } },
+            { "type": "COURSE", "course": { "code": "MATH 4348" } },
+            { "type": "COURSE", "course": { "code": "MATH 4581" } },
+            { "type": "COURSE", "course": { "code": "NRE 3301" } },
+            { "type": "COURSE", "course": { "code": "NRE 4610" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Free Electives",
+      "section_hours": 15,
+      "requirements": [
+        {
+          "id": "free-electives",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives",
+          "hours_required": 15,
+          "pass_fail_allowed": true,
+          "notes": [
+            "Pass-fail grading is permitted for Free Electives only."
+          ]
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "pass_fail_sections": ["Free Electives"],
+    "notes": [
+      "Pass-fail grading is only permitted for Free Electives.",
+      "Student must maintain a 2.0 GPA in all PHYS courses 3000-level or higher.",
+      "Physics or Technical Electives: at least one course must be from PHYS 3208, PHYS 3209, or PHYS 4322; max 6h below 3000-level; max 9h of PHYS 2699/4699.",
+      "If PHYS 2231 is taken (lab version of PHYS 2211), the extra credit hour goes toward Physics or Technical Electives.",
+      "If PHYS 2232 is taken (lab version of PHYS 2212), the extra credit hour goes toward Physics or Technical Electives.",
+      "MATH 2106 may satisfy either the Field of Study 'Additional Physics 2XXX or MATH 2106' slot or the Physics or Technical Electives pool, but not both simultaneously."
+    ]
+  },
+
+  "conditional_rules": [],
+
+  "footnotes": {
+    "1": "If PHYS 2231 is taken instead of PHYS 2211, the extra credit hour goes toward Physics or Technical Electives.",
+    "2": "Physics or Technical Electives eligible courses: any PHYS course, or CHEM 3411, CHEM 3412, CHEM 3511, EAS 2750, EAS 4300, EAS 4430, MATH 2106, MATH 3215, MATH 3235, MATH 4320, MATH 4347, MATH 4348, MATH 4581, NRE 3301, NRE 4610.",
+    "3": "At least one course in Physics or Technical Electives must be from: PHYS 3208, PHYS 3209, PHYS 4322.",
+    "4": "Maximum 6 credit hours in Physics or Technical Electives may be below 3000-level.",
+    "5": "Maximum 9 credit hours of PHYS 2699 or PHYS 4699 may be applied to Physics or Technical Electives.",
+    "6": "If PHYS 2232 is taken instead of PHYS 2212, the extra credit hour goes toward Physics or Technical Electives."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/physics-general-bs/",
+    "catalog_notes": "First Physics program file. College of Sciences, School of Physics. Total = 122h. IP is OR(CS 1301, CS 1371) — first dual CS option. TMS uses standard PHYS 2211+2212 but with lab-version footnotes (PHYS 2231/2232 extra hour → Phys/Tech electives). FoS includes 'any PHYS 2XXX not specified or MATH 2106' slot (SELECT_HOURS 3h). Upper-Level Physics = 26h: 8 required 3h courses + PHYS 4604 (1h) + PHYS 4605 (1h). Phys/Tech Electives = 18h SELECT_HOURS with 15 named non-PHYS options; sub-constraints: ≥1 from PHYS 3208/3209/4322, max 6h below 3000-level, max 9h PHYS 2699/4699. GPA constraint: 2.0 in all PHYS 3000+ courses. No min_grade on individual courses. MATH 2106 double-counting exclusion noted."
+  }
+}

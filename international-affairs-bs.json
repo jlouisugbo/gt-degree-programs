@@ -1,0 +1,298 @@
+{
+  "id": "international-affairs-bs",
+  "name": "International Affairs",
+  "degree_type": "BS",
+  "total_hours": 122,
+  "college": "Ivan Allen College of Liberal Arts",
+  "department": "Sam Nunn School of International Affairs",
+  "catalog_year": "2025-2026",
+  "sections": [
+    {
+      "id": "wellness",
+      "title": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness-course",
+          "type": "OR",
+          "courses": [
+            {"code": "APPH 1040"},
+            {"code": "APPH 1050"},
+            {"code": "APPH 1060"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "title": "Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "ip-cs",
+          "type": "OR",
+          "courses": [
+            {"code": "CS 1315"},
+            {"code": "CS 1301"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-quantitative",
+      "title": "Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "mq-math",
+          "type": "OR",
+          "courses": [
+            {"code": "MATH 1712"},
+            {"code": "MATH 1552"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "political-science",
+      "title": "Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "ps-us-history",
+          "type": "OR",
+          "courses": [
+            {"code": "HIST 2111"},
+            {"code": "HIST 2112"},
+            {"code": "INTA 1200"},
+            {"code": "POL 1101"},
+            {"code": "PUBP 3000"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "humanities-ethics",
+      "title": "Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "hum-any",
+          "type": "CATEGORY",
+          "category": "HUM",
+          "hours": 6
+        }
+      ]
+    },
+    {
+      "id": "communicating-writing",
+      "title": "Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "writing-engl1101",
+          "type": "COURSE",
+          "course": {"code": "ENGL 1101"}
+        },
+        {
+          "id": "writing-engl1102",
+          "type": "COURSE",
+          "course": {"code": "ENGL 1102"}
+        }
+      ]
+    },
+    {
+      "id": "technology-math-sciences",
+      "title": "Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "notes": "TMS math option: MATH 1711 (Finite Mathematics, 4 hrs) alone, or MATH 1551 (Differential Calculus, 2 hrs) paired with MATH 1553 (Introduction to Linear Algebra, 2 hrs) taken together for a combined 4 hrs.",
+      "requirements": [
+        {
+          "id": "tms-lab-science-1",
+          "type": "SELECT_HOURS",
+          "description": "Lab Science (4 credit hours) — any approved laboratory science course.",
+          "hours": 4,
+          "category": "LAB_SCIENCE"
+        },
+        {
+          "id": "tms-lab-science-2",
+          "type": "SELECT_HOURS",
+          "description": "Lab Science (4 credit hours) — any approved laboratory science course. Must be a different course from the first lab science requirement.",
+          "hours": 4,
+          "category": "LAB_SCIENCE"
+        },
+        {
+          "id": "tms-math",
+          "type": "OR",
+          "description": "4-credit math requirement. Option (a): MATH 1711 (Finite Mathematics, 4 hrs) alone. Option (b): MATH 1551 (Differential Calculus, 2 hrs) paired with MATH 1553 (Introduction to Linear Algebra, 2 hrs) — both must be taken together for a combined 4 hrs.",
+          "courses": [
+            {"code": "MATH 1711"},
+            {"code": "MATH 1551"},
+            {"code": "MATH 1553"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social-sciences",
+      "title": "Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "ss-any",
+          "type": "CATEGORY",
+          "category": "SS",
+          "hours": 9
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "title": "Field of Study",
+      "section_hours": 18,
+      "notes": "Minimum grade of C required for all INTA courses in FOS (footnote 2). INTA electives may be from any INTA course at the 1000–4000 level.",
+      "requirements": [
+        {
+          "id": "fos-inta2010",
+          "type": "COURSE",
+          "course": {"code": "INTA 2010"}
+        },
+        {
+          "id": "fos-inta2040",
+          "type": "COURSE",
+          "course": {"code": "INTA 2040"}
+        },
+        {
+          "id": "fos-inta-electives",
+          "type": "SELECT_HOURS",
+          "description": "INTA Electives — 9 credit hours of INTA courses at the 1000, 2000, 3000, or 4000 level. Minimum grade of C required (footnote 2).",
+          "hours": 9,
+          "category": "INTA_ELECTIVE"
+        },
+        {
+          "id": "fos-technical-elective",
+          "type": "SELECT_N",
+          "description": "Technical Elective — select one course (3 credit hours) from the approved list (footnote 4).",
+          "count": 1,
+          "hours": 3,
+          "courses": [
+            {"code": "BMED 2400"},
+            {"code": "CP 4510"},
+            {"code": "CS 1301"},
+            {"code": "CS 1315"},
+            {"code": "CS 1316"},
+            {"code": "CS 1331"},
+            {"code": "CS 2316"},
+            {"code": "EAS 3110"},
+            {"code": "EAS 4480"},
+            {"code": "ECE 2020"},
+            {"code": "ID 3103"},
+            {"code": "LMC 3402"},
+            {"code": "LMC 3410"},
+            {"code": "ME 2016"},
+            {"code": "MGT 2210"},
+            {"code": "MGT 4051"},
+            {"code": "MGT 4052"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "major-requirements",
+      "title": "Major Requirements",
+      "section_hours": 46,
+      "notes": "Minimum grade of C required for all INTA courses in Major (footnote 2). Additional INTA Electives (12 hrs) must be at the 3000 or 4000 level. Coherent theme rule (footnote 3): 15 credits must be in either the same course prefix or part of a coherent theme; consult advisor. Modern Language requirement (footnote 1): 12 credit hours of the same language; language of instruction must match language of learning. Upper-division requirement (footnote 5): 39 total hours of 3000/4000-level coursework required across the degree; 15 of those hours must come from non-major cluster, free electives, language, or technical elective requirements.",
+      "requirements": [
+        {
+          "id": "major-inta1110",
+          "type": "COURSE",
+          "course": {"code": "INTA 1110"}
+        },
+        {
+          "id": "major-inta2001",
+          "type": "COURSE",
+          "course": {"code": "INTA 2001"}
+        },
+        {
+          "id": "major-inta3110",
+          "type": "COURSE",
+          "course": {"code": "INTA 3110"}
+        },
+        {
+          "id": "major-inta3203",
+          "type": "COURSE",
+          "course": {"code": "INTA 3203"}
+        },
+        {
+          "id": "major-inta3301",
+          "type": "COURSE",
+          "course": {"code": "INTA 3301"}
+        },
+        {
+          "id": "major-inta4500",
+          "type": "COURSE",
+          "course": {"code": "INTA 4500"}
+        },
+        {
+          "id": "major-inta-electives-upper",
+          "type": "SELECT_HOURS",
+          "description": "Additional INTA Electives — 12 credit hours of INTA courses at the 3000 or 4000 level (footnote 2, footnote 3). Minimum grade of C required. 15 credits across all INTA electives must form a coherent theme or same prefix (footnote 3); consult advisor.",
+          "hours": 12,
+          "category": "INTA_ELECTIVE_UPPER"
+        },
+        {
+          "id": "major-modern-language",
+          "type": "SELECT_HOURS",
+          "description": "Modern Language — 12 credit hours of the same language (footnote 1). Language of instruction must be the same as the language of learning. English-taught culture courses do not apply to this requirement but may count as humanities credit.",
+          "hours": 12,
+          "category": "MODERN_LANGUAGE"
+        },
+        {
+          "id": "major-economics",
+          "type": "OR",
+          "description": "Economics Requirement — select one of the following (3 credit hours).",
+          "courses": [
+            {"code": "ECON 2100"},
+            {"code": "ECON 2101"},
+            {"code": "ECON 2105"},
+            {"code": "ECON 2106"}
+          ]
+        },
+        {
+          "id": "major-history",
+          "type": "SELECT_HOURS",
+          "description": "History Requirement — one non-U.S. History course (3 credit hours, footnote 6). Must be a history course outside of U.S. history.",
+          "hours": 3,
+          "category": "HISTORY_NON_US"
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "title": "Free Electives",
+      "section_hours": 13,
+      "requirements": [
+        {
+          "id": "free-electives-hours",
+          "type": "SELECT_HOURS",
+          "description": "Free elective coursework (13 credit hours). May contribute toward the 15-hour upper-division (3000/4000-level) requirement outside the major (footnote 5).",
+          "hours": 13,
+          "category": "FREE_ELECTIVE"
+        }
+      ]
+    }
+  ],
+  "global_constraints": {
+    "notes": [
+      "Minimum grade of C required for all INTA courses in Field of Study and Major Requirements (footnote 2): INTA 2010, INTA 2040, FOS INTA electives, INTA 1110, INTA 2001, INTA 3110, INTA 3203, INTA 3301, INTA 4500, and Additional INTA Electives.",
+      "Modern Language requirement (footnote 1): must complete 12 credit hours of the same language. Language of instruction must be the same as the language of learning. English-taught culture courses do not apply to language requirements but may count as humanities credit.",
+      "Coherent theme rule (footnote 3): across all INTA electives (FOS + Major), 15 credits must come from either the same course prefix or courses forming a coherent theme. Consult academic advisor for approved theme combinations.",
+      "Technical Elective (footnote 4): one 3-credit course selected from the approved list in Field of Study.",
+      "Upper-division requirement (footnote 5): students must complete 39 total credit hours of upper-division (3000/4000-level) coursework. Of those, 15 hours must come from non-major cluster, free electives, language, or technical elective requirements. See https://catalog.gatech.edu/rules/13/.",
+      "History Requirement (footnote 6): must be a non-U.S. History course (3 credit hours). U.S. History courses do not satisfy this requirement.",
+      "TMS math option: MATH 1711 (Finite Mathematics, 4 hrs) alone, or MATH 1551 (Differential Calculus, 2 hrs) and MATH 1553 (Introduction to Linear Algebra, 2 hrs) taken together as a pair for 4 combined hrs.",
+      "MQ math options: MATH 1712 (Survey of Calculus, 4 hrs) or MATH 1552 (Integral Calculus, 4 hrs) — these are separate from and do not substitute for the TMS math requirement.",
+      "IP options: CS 1315 (Introduction to Media Computation) or CS 1301 (Introduction to Computing). Note: if CS 1301 or CS 1315 is used to satisfy the IP requirement, it may not also be counted as the Technical Elective in Field of Study."
+    ]
+  }
+}

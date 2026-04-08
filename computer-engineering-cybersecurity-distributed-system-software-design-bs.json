@@ -1,0 +1,433 @@
+{
+  "program_id": "computer-engineering-cybersecurity-distributed-system-software-design-bs",
+  "program_name": "Bachelor of Science in Computer Engineering - Cybersecurity/Distributed System & Software Design",
+  "program_url": "https://catalog.gatech.edu/programs/computer-engineering-bs/",
+  "college": "College of Engineering",
+  "school": "School of Electrical and Computer Engineering",
+  "degree_type": "BS",
+  "total_hours": 129,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "COURSE",
+          "course": { "code": "CS 1301" },
+          "min_grade": "C"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552" },
+          "min_grade": "C"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "notes": ["At least one of the six HUM credit hours must be from an approved Ethics course. See the GT Ethics Catalog page for the complete approved list."],
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/",
+          "footnote_refs": ["1"]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 14,
+      "requirements": [
+        {
+          "id": "phys-2211",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2211" },
+          "min_grade": "C"
+        },
+        {
+          "id": "phys-2212",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2212" },
+          "min_grade": "C"
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551" },
+          "min_grade": "C"
+        },
+        {
+          "id": "math-1554",
+          "type": "COURSE",
+          "course": { "code": "MATH 1554" },
+          "min_grade": "C"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9,
+          "notes": ["The required Economics course from Major Requirements also satisfies 3 hours of Social Sciences."],
+          "footnote_refs": ["9"]
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "cs-1331",
+          "type": "COURSE",
+          "course": { "code": "CS 1331" },
+          "min_grade": "C"
+        },
+        {
+          "id": "cs-1332",
+          "type": "COURSE",
+          "course": { "code": "CS 1332" },
+          "min_grade": "C"
+        },
+        {
+          "id": "cs-2050",
+          "type": "OR",
+          "name": "Discrete Mathematics",
+          "hours": 3,
+          "min_grade": "C",
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 2050" } },
+            { "type": "COURSE", "course": { "code": "CS 2051" } }
+          ]
+        },
+        {
+          "id": "ece-2020",
+          "type": "COURSE",
+          "course": { "code": "ECE 2020" },
+          "min_grade": "C"
+        },
+        {
+          "id": "math-2550",
+          "type": "COURSE",
+          "course": { "code": "MATH 2550" },
+          "min_grade": "C"
+        },
+        {
+          "id": "math-2552",
+          "type": "COURSE",
+          "course": { "code": "MATH 2552" },
+          "min_grade": "C"
+        }
+      ]
+    },
+
+    {
+      "section": "Major Requirements",
+      "section_hours": 25,
+      "requirements": [
+        {
+          "id": "economics-requirement",
+          "type": "OR",
+          "name": "Economics Requirement",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "ECON 2100" } },
+            { "type": "COURSE", "course": { "code": "ECON 2101" } },
+            { "type": "COURSE", "course": { "code": "ECON 2105" } },
+            { "type": "COURSE", "course": { "code": "ECON 2106" } }
+          ],
+          "footnote_refs": ["9"]
+        },
+        {
+          "id": "probability-statistics",
+          "type": "SELECT_N",
+          "name": "Probability and Statistics",
+          "count": 1,
+          "hours": 3,
+          "notes": ["Must be taken on letter grade basis (not pass-fail)."],
+          "options": [
+            { "type": "COURSE", "course": { "code": "CEE 3770" } },
+            { "type": "COURSE", "course": { "code": "ISYE 3770" } },
+            { "type": "COURSE", "course": { "code": "MATH 3670" } },
+            { "type": "COURSE", "course": { "code": "ECE 3077" } }
+          ],
+          "footnote_refs": ["4"]
+        },
+        {
+          "id": "chem-requirement",
+          "type": "OR",
+          "name": "Chemistry",
+          "hours": 4,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 1310" } },
+            { "type": "COURSE", "course": { "code": "CHEM 1211K" } }
+          ]
+        },
+        {
+          "id": "ece-1100",
+          "type": "COURSE",
+          "course": { "code": "ECE 1100" },
+          "notes": ["Pass-fail grading allowed for this course."]
+        },
+        {
+          "id": "ece-2031",
+          "type": "COURSE",
+          "course": { "code": "ECE 2031" },
+          "min_grade": "C"
+        },
+        {
+          "id": "ece-2035",
+          "type": "COURSE",
+          "course": { "code": "ECE 2035" },
+          "min_grade": "C"
+        },
+        {
+          "id": "ece-2040",
+          "type": "COURSE",
+          "course": { "code": "ECE 2040" },
+          "min_grade": "C"
+        },
+        {
+          "id": "ece-3005",
+          "type": "COURSE",
+          "course": { "code": "ECE 3005" },
+          "notes": ["Pass-fail grading allowed for this course."]
+        },
+        {
+          "id": "ece-3058",
+          "type": "COURSE",
+          "course": { "code": "ECE 3058" },
+          "min_grade": "C"
+        }
+      ]
+    },
+
+    {
+      "section": "Cybersecurity Thread",
+      "section_hours": 14,
+      "requirements": [
+        {
+          "id": "ece-4115",
+          "type": "COURSE",
+          "course": { "code": "ECE 4115" },
+          "min_grade": "C"
+        },
+        {
+          "id": "cybersecurity-networking",
+          "type": "OR",
+          "name": "Networking (Cybersecurity)",
+          "hours": 3,
+          "min_grade": "C",
+          "notes": ["CS 3251 is required in the Distributed System & Software Design thread. Per footnote 6, it may not also satisfy this requirement — students in this dual-thread program must take ECE 3600 here."],
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 3251" } },
+            { "type": "COURSE", "course": { "code": "ECE 3600" } }
+          ],
+          "footnote_refs": ["2", "6"]
+        },
+        {
+          "id": "cybersecurity-topics",
+          "type": "SELECT_N",
+          "name": "Cybersecurity Topics",
+          "count": 2,
+          "hours": 7,
+          "min_grade": "C",
+          "notes": ["Must total 7 credit hours. ECE 4112 is 4 credit hours; the remaining options are 3 credit hours each. A typical selection is ECE 4112 (4 hrs) plus one other 3-hr course."],
+          "options": [
+            { "type": "COURSE", "course": { "code": "ECE 3170" } },
+            { "type": "COURSE", "course": { "code": "ECE 4112" } },
+            { "type": "COURSE", "course": { "code": "ECE 4117" } },
+            { "type": "COURSE", "course": { "code": "ECE 4147" } },
+            { "type": "COURSE", "course": { "code": "ECE 4156" } }
+          ],
+          "footnote_refs": ["2", "6"]
+        }
+      ]
+    },
+
+    {
+      "section": "Distributed System & Software Design Thread",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "cs-3251",
+          "type": "COURSE",
+          "course": { "code": "CS 3251" },
+          "min_grade": "C"
+        },
+        {
+          "id": "advanced-software",
+          "type": "SELECT_N",
+          "name": "Advanced Software",
+          "count": 3,
+          "hours": 9,
+          "min_grade": "C",
+          "notes": ["No single course may be used to satisfy requirements in both the Cybersecurity and Distributed System & Software Design threads."],
+          "options": [
+            { "type": "COURSE", "course": { "code": "CS 4220" } },
+            { "type": "COURSE", "course": { "code": "ECE 4122" } },
+            { "type": "COURSE", "course": { "code": "ECE 4795" } },
+            { "type": "COURSE", "course": { "code": "ECE 4150" } },
+            { "type": "COURSE", "course": { "code": "ECE 4180" } },
+            { "type": "COURSE", "course": { "code": "CS 4605" } },
+            { "type": "COURSE", "course": { "code": "CS 3651" } }
+          ],
+          "footnote_refs": ["2", "6"]
+        }
+      ]
+    },
+
+    {
+      "section": "Culminating Senior Design Options",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "culminating-senior-design",
+          "type": "SELECT_HOURS",
+          "name": "Culminating Senior Design",
+          "hours_required": 3,
+          "options": [],
+          "constraints": "Option 1: ECE two-semester 4000-level Culminating Design I + Culminating Design II. Option 2: Approved single-semester capstone (prerequisite ECE Design Fundamentals junior course counts as free elective). VIP credit may apply — see vip.gatech.edu/how-vip-credits-count. Total free elective hours depend on senior design choice per footnote 7.",
+          "footnote_refs": ["5"]
+        }
+      ]
+    },
+
+    {
+      "section": "Free Electives",
+      "section_hours": 13,
+      "requirements": [
+        {
+          "id": "free-electives",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives",
+          "hours_required": 13,
+          "pass_fail_allowed": true,
+          "options": [],
+          "constraints": "Not allowed: HPS 1XXX, PHYS 2XXX (AP Credit), ECE 3710, ECE 3741, LMC 2661, LMC 2662, LMC 3661, LMC 3662, MATH 1113. Maximum 6 credit hours of Special Problems or research. Exact available free elective hours depend on thread course choices and senior design option chosen.",
+          "footnote_refs": ["3", "7"]
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "max_hours_pass_fail": 15,
+    "excluded_courses": ["ECE 3710", "ECE 3741", "LMC 2661", "LMC 2662", "LMC 3661", "LMC 3662"],
+    "notes": ["Courses that are cross-listed with ECE must be taken under the ECE course number."]
+  },
+
+  "conditional_rules": [
+    {
+      "if_completed": { "code": "ECON 2100" },
+      "then_fulfills": ["social-sciences"],
+      "description": "ECON 2100 also satisfies 3 hours of Core IMPACTS Social Sciences."
+    },
+    {
+      "if_completed": { "code": "ECON 2101" },
+      "then_fulfills": ["social-sciences"],
+      "description": "ECON 2101 also satisfies 3 hours of Core IMPACTS Social Sciences."
+    },
+    {
+      "if_completed": { "code": "ECON 2105" },
+      "then_fulfills": ["social-sciences"],
+      "description": "ECON 2105 also satisfies 3 hours of Core IMPACTS Social Sciences."
+    },
+    {
+      "if_completed": { "code": "ECON 2106" },
+      "then_fulfills": ["social-sciences"],
+      "description": "ECON 2106 also satisfies 3 hours of Core IMPACTS Social Sciences."
+    }
+  ],
+
+  "footnotes": {
+    "1": "Student must complete one Ethics course during their program. At least one of the six HUM credit hours must be from an approved Ethics course. For the complete list of approved Ethics courses, see the GT Ethics Catalog page.",
+    "2": "Minimum grade of C required.",
+    "3": "Not allowed as free electives: HPS 1XXX, PHYS 2XXX (AP Credit), ECE 3710, ECE 3741, LMC 2661, LMC 2662, LMC 3661, LMC 3662, MATH 1113. Maximum of six credit hours of Special Problems or research may be applied toward the degree.",
+    "4": "Probability and Statistics requirement must be satisfied by one of: CEE 3770, ISYE 3770, MATH 3670, or ECE 3077. Must be taken on letter grade basis.",
+    "5": "Senior Design may be satisfied by: (1) ECE two-semester 4000-level Culminating Design I + Culminating Design II; (2) Approved single-semester capstone (prerequisite ECE Design Fundamentals junior course counts as free elective). VIP credit may apply — see vip.gatech.edu/how-vip-credits-count.",
+    "6": "No single course may satisfy requirements in both selected threads. If a course is required in one thread and optional in the other, it must be used as required and may not be used in the second thread. CS 3251 is required in Distributed System & Software Design; therefore, students must take ECE 3600 for the Cybersecurity networking slot.",
+    "7": "The total number of available free elective hours depends on choices made in the threads and the chosen Senior Design option.",
+    "8": "ECE electives must be 3000-level or higher. Excluded: Junior Design Fundamentals Course and ECE 3077. Special problems/research limited to one 3-hr UROP sequence (ECE 3951+3952 or ECE 4951+4952) or ECE 4699 for Research Option students.",
+    "9": "Engineering students must complete one economics course from ECON 2100, ECON 2101, ECON 2105, or ECON 2106. The course also satisfies 3 hours of Core IMPACTS Social Sciences."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/computer-engineering-bs/"
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "id": "public-policy-bs",
+  "name": "Bachelor of Science in Public Policy",
+  "total_hours": 122,
+  "max_hours_pass_fail": 17,
+  "sections": [
+    {
+      "id": "wellness",
+      "title": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 2,
+          "options": [
+            { "type": "COURSE", "code": "APPH 1040", "title": "Scientific Foundations of Health", "hours": 2 },
+            { "type": "COURSE", "code": "APPH 1050", "title": "The Science of Physical Activity and Health", "hours": 2 },
+            { "type": "COURSE", "code": "APPH 1060", "title": "Flourishing: Strategies for Well-being and Resilience", "hours": 2 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "title": "Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        { "type": "COURSE", "code": "CS 1315", "title": "Introduction to Media Computation", "hours": 3 }
+      ]
+    },
+    {
+      "id": "math-quantitative",
+      "title": "Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 4,
+          "options": [
+            { "type": "COURSE", "code": "MATH 1712", "title": "Survey of Calculus", "hours": 4 },
+            { "type": "COURSE", "code": "MATH 1552", "title": "Integral Calculus", "hours": 4 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "political-science",
+      "title": "Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        { "type": "COURSE", "code": "POL 1101", "title": "Government of the United States", "hours": 3 }
+      ]
+    },
+    {
+      "id": "humanities",
+      "title": "Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Arts, Humanities, and Ethics",
+          "hours": 6,
+          "notes": "Any approved humanities, arts, or ethics courses."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "type": "COURSE", "code": "ENGL 1101", "title": "English Composition I", "hours": 3 },
+        { "type": "COURSE", "code": "ENGL 1102", "title": "English Composition II", "hours": 3 }
+      ]
+    },
+    {
+      "id": "tech-math-sci",
+      "title": "Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "notes": "Mathematics (4 hrs): MATH 1711 (Finite Mathematics) is the primary path. Alternative: MATH 1551 (Differential Calculus, 2 hrs) + MATH 1553 (Introduction to Linear Algebra, 2 hrs) combined = 4 hrs and may substitute for MATH 1711.",
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Lab Science 1",
+          "hours": 4,
+          "notes": "Any approved laboratory science course with laboratory component (4 credit hours)."
+        },
+        {
+          "type": "CATEGORY",
+          "title": "Lab Science 2",
+          "hours": 4,
+          "notes": "Any approved laboratory science course with laboratory component (4 credit hours). Must be different from Lab Science 1."
+        },
+        {
+          "type": "COURSE",
+          "code": "MATH 1711",
+          "title": "Finite Mathematics",
+          "hours": 4,
+          "notes": "Alternative: MATH 1551 (Differential Calculus, 2 hrs) + MATH 1553 (Introduction to Linear Algebra, 2 hrs) together = 4 hrs and may substitute. If the alternative is chosen, MATH 1711 is not required."
+        }
+      ]
+    },
+    {
+      "id": "social-sciences",
+      "title": "Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Social Sciences",
+          "hours": 9,
+          "notes": "Any 9 hours from the approved Social Sciences course list."
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "title": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        { "type": "COURSE", "code": "ECON 2106", "title": "Principles of Microeconomics", "hours": 3, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "PHIL 2025", "title": "Philosophical Analysis of Policy Choices", "hours": 3, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "PUBP 2010", "title": "Political Processes", "hours": 3, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "PUBP 2030", "title": "Organizations and Policy", "hours": 3, "min_grade": "C", "footnote_refs": ["2"] },
+        {
+          "type": "CATEGORY",
+          "title": "Science, Computing, or Engineering Elective",
+          "hours": 6,
+          "min_grade": "C",
+          "footnote_refs": ["1", "2"],
+          "notes": "Select 6 credit hours from the approved list (footnote 1). Includes any AE, CEE, ECE, or ISYE course, plus a specific list of other approved courses. Minimum grade of C required."
+        }
+      ]
+    },
+    {
+      "id": "major-requirements",
+      "title": "Major Requirements",
+      "section_hours": 21,
+      "requirements": [
+        { "type": "COURSE", "code": "PUBP 3020", "title": "Applied Political Economy", "hours": 3, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "PUBP 3030", "title": "Policy Analysis", "hours": 3, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "PUBP 3120", "title": "Statistical Analysis for Public Policy", "hours": 3, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "PUBP 3130", "title": "Research Methods and Problem Solving", "hours": 3, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "PUBP 4010", "title": "Policy Task Force I", "hours": 3, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "PUBP 4020", "title": "Policy Task Force II", "hours": 3, "min_grade": "C", "footnote_refs": ["2"] },
+        {
+          "type": "OR",
+          "hours": 3,
+          "min_grade": "C",
+          "footnote_refs": ["2"],
+          "options": [
+            { "type": "COURSE", "code": "PUBP 2651", "title": "Public Policy Internship", "hours": 3 },
+            { "type": "COURSE", "code": "PUBP 4651", "title": "Public Policy Internship", "hours": 3 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clusters",
+      "title": "Cluster Electives",
+      "section_hours": 18,
+      "notes": "Students must select nine credit hours from one cluster AND nine credit hours from a second, different cluster (18 hrs total). Five clusters available: (1) Environmental and Energy Policy, (2) Science and Technology Policy, (3) Social and Urban Policy, (4) Philosophy, (5) Politics and Policy. Full course lists for each cluster are in footnote 4. Some courses are cross-listed across clusters (see footnote 4). PHIL 6010 is 2 credit hours — selecting it toward a 9-hr cluster minimum may require taking more than 3 courses from that cluster.",
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Cluster 1 — Primary (9 hrs)",
+          "hours": 9,
+          "footnote_refs": ["4"],
+          "notes": "Select 9 credit hours from one of the five available clusters. See footnote 4 for all course options per cluster."
+        },
+        {
+          "type": "CATEGORY",
+          "title": "Cluster 2 — Secondary (9 hrs)",
+          "hours": 9,
+          "footnote_refs": ["4"],
+          "notes": "Select 9 credit hours from a different cluster than Cluster 1. See footnote 4 for all course options per cluster."
+        }
+      ]
+    },
+    {
+      "id": "non-major-cluster",
+      "title": "Non-Major Cluster",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Non-Major Cluster Elective",
+          "hours": 3,
+          "min_grade": "C",
+          "footnote_refs": ["2"],
+          "notes": "Any POL, PHIL, or PUBP course not already used to satisfy another degree requirement. Minimum grade of C required."
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "title": "Free Electives",
+      "section_hours": 17,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Free Electives",
+          "hours": 17,
+          "pass_fail_allowed": true,
+          "footnote_refs": ["3"],
+          "notes": "Pass/fail grading allowed. MATH 1111 and MATH 2804 are not permitted toward any degree requirement."
+        }
+      ]
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "1",
+      "text": "Science, Computing, or Engineering Elective — approved courses: any AE course, any CEE course, any ECE course, any ISYE course, AE 1770/CEE 1770/ME 1770, BC 3630, BIOS 2300, BIOS 2600, CHEM 2211, CHEM 2311, CHEM 2312, CHEM 2380, CHEM 3380, COA 6764, CS 6764, CP 4510, CS 1171, CS 1316, CS 1331, CS 1332, CS 6754/ME 6754, EAS 2420, EAS 2600, EAS 2655, EAS 2750, EAS 4420, EAS 4430, EAS 4450, EAS 4602, ECE 2030, ID 3103, ID 4103, LMC 2700, LMC 2730, LMC 3402, LMC 3710, LMC 6312, ME 2016, MGT 4051, MGT 4058, MUSI 4630, PHYS 2030, PHYS 2213, PHYS 3123, PHYS 3141, PHYS 3266, PHYS 4142, PSYC 2020, PSYC 2270, PSYC 3011, PSYC 3020, PSYC 3031, PSYC 3040, PSYC 3790, PSYC 4010, PSYC 4031, PSYC 4050, PSYC 4090, PSYC 4100, PSYC 4270."
+    },
+    {
+      "id": "2",
+      "text": "Minimum grade of C required."
+    },
+    {
+      "id": "3",
+      "text": "MATH 1111 and MATH 2804 are not allowed toward any degree requirement."
+    },
+    {
+      "id": "4",
+      "text": "Cluster course lists. Students must complete 9 hrs from one cluster and 9 hrs from a different cluster. Cross-listed courses (marked with *) may satisfy either cluster. PHIL 6010 is 2 credit hours. | Environmental and Energy Policy: PHIL 4176* Environmental Ethics (3), PUBP 3315 Environmental Policy and Politics (3), PUBP 3600 Sustainability, Technology, and Policy (3), PUBP 4338 [title TBD] (3), PUBP 6300 Earth Systems (3), PUBP 6310 Environmental Issues (3), PUBP 6312 Economics of Environmental Policy (3), PUBP 6314 Policy Tools for Environmental Management (3), PUBP 6326 Environmental Values and Policy Goals (3), PUBP 6330 Environmental Law (3), PUBP 6760 Negotiation and Conflict Management (3). | Science and Technology Policy: PHIL 3127* Science, Technology, and Human Values (3), PUBP 3502 Information and Communications Technology Policy (3), PUBP 4111 Internet and Public Policy (3), PUBP 4214* Gender, Science, Technology, and Public Policy (3), PUBP 4410 Science, Technology, and Public Policy (3), PUBP 4414 Technology, Innovation, and Policy (3), PUBP 4416 [title TBD] (3), PUBP 4756 Technology Forecasting and Assessment (3), PUBP 6402 Research Policy and Management (3), PUBP 6415 Technology, Regions, and Policy (3), PUBP 6417 Critical Perspectives on Science and Technology (3), PUBP 6421 Development of Large-scale Socio-technical Systems (3), PUBP 6501 Information Policy and Management (3), PUBP 6740 Innovation, the State and Industrial Development in International Perspective (3), PUBP 6741 Geography of Innovation (3), PUBP 6753 Comparative Science and Technology Policy (3), PUBP 6777 Analysis of Emerging Technologies (3). | Social and Urban Policy: PUBP 3201 Introduction to Social Policy (3), PUBP 3214* African American Politics (3), PUBP 4200 Social Policy Issues (3), PUBP 4211 Urban Policy (3), PUBP 4212 Women and Public Policy (3), PUBP 4214* Gender, Science, Technology, and Public Policy (3), PUBP 6604 Methods of Urban Policy Analysis and Planning (3), PUBP 6606 Urban Development Policy (3). | Philosophy: PHIL 3102 Ancient Philosophy (3), PHIL 3103 Modern Philosophy (3), PHIL 3105 Ethical Theories (3), PHIL 3109 Engineering Ethics (3), PHIL 3113 Logic and Critical Thinking (3), PHIL 3115 Philosophy of Science (3), PHIL 3127* Science, Technology, and Human Values (3), PHIL 3790 Introduction to Cognitive Science (3), PHIL 4110 Theories of Knowledge (3), PHIL 4174 [title TBD] (3), PHIL 4176* Environmental Ethics (3), PHIL 4752 [title TBD] (3), PHIL 4790 Semi-Cognitive Science (3), PHIL 6010 Biotechnology and Research Ethics (2). | Politics and Policy: POL 2101 State and Local Government (3), PHIL 3050 Political Philosophy (3), PUBP 1142 Teams and Collaboration (3), PUBP 2142 Teams and Collaboration in Context (3), PUBP 3016 Judicial Process (3), PUBP 3141 Leading Social Organizations (3), PUBP 3214* African American Politics (3), PUBP 3510 Politics and Policy (3), PUBP 4140 Foundations of Leadership (3), PUBP 4226 Business and Government (3), PUBP 4440 Science, Technology, and Regulation (3). | Cross-listing key: PUBP 4214 appears in Science & Technology Policy and Social & Urban Policy. PHIL 3127 appears in Science & Technology Policy and Philosophy. PHIL 4176 appears in Environmental & Energy Policy and Philosophy. PUBP 3214 appears in Social & Urban Policy and Politics & Policy."
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "id": "electrical-engineering-electronic-devices-sensing-exploration-bs",
+  "name": "Bachelor of Science in Electrical Engineering",
+  "concentration": "Electronic Devices and Sensing & Exploration",
+  "total_hours": 129,
+  "max_hours_pass_fail": 19,
+  "sections": [
+    {
+      "id": "wellness",
+      "title": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 2,
+          "options": [
+            { "type": "COURSE", "code": "APPH 1040", "title": "Scientific Foundations of Health", "hours": 2 },
+            { "type": "COURSE", "code": "APPH 1050", "title": "The Science of Physical Activity and Health", "hours": 2 },
+            { "type": "COURSE", "code": "APPH 1060", "title": "Flourishing: Strategies for Well-being and Resilience", "hours": 2 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "title": "Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        { "type": "COURSE", "code": "CS 1301", "title": "Introduction to Computing", "hours": 3, "min_grade": "C", "footnote_refs": ["2"] }
+      ]
+    },
+    {
+      "id": "math-quantitative",
+      "title": "Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        { "type": "COURSE", "code": "MATH 1552", "title": "Integral Calculus", "hours": 4, "min_grade": "C", "footnote_refs": ["2"] }
+      ]
+    },
+    {
+      "id": "political-science",
+      "title": "Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "code": "HIST 2111", "title": "The United States to 1877", "hours": 3 },
+            { "type": "COURSE", "code": "HIST 2112", "title": "The United States since 1877", "hours": 3 },
+            { "type": "COURSE", "code": "INTA 1200", "title": "American Government in Comparative Perspective", "hours": 3 },
+            { "type": "COURSE", "code": "POL 1101", "title": "Government of the United States", "hours": 3 },
+            { "type": "COURSE", "code": "PUBP 3000", "title": "American Constitutional Issues", "hours": 3 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "humanities",
+      "title": "Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Any Humanities",
+          "hours": 6,
+          "pass_fail_allowed": true,
+          "footnote_refs": ["1"],
+          "notes": "At least one course must be an ethics-designated course to satisfy the Ethics Requirement listed in Major Requirements (footnote 1). Pass/fail allowed for this section per program P/F policy."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "type": "COURSE", "code": "ENGL 1101", "title": "English Composition I", "hours": 3 },
+        { "type": "COURSE", "code": "ENGL 1102", "title": "English Composition II", "hours": 3 }
+      ]
+    },
+    {
+      "id": "tech-math-sci",
+      "title": "Technology, Mathematics, and Sciences",
+      "section_hours": 14,
+      "requirements": [
+        { "type": "COURSE", "code": "PHYS 2211", "title": "Principles of Physics I", "hours": 4, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "PHYS 2212", "title": "Principles of Physics II", "hours": 4, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "MATH 1551", "title": "Differential Calculus", "hours": 2, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "MATH 1554", "title": "Linear Algebra", "hours": 4, "min_grade": "C", "footnote_refs": ["2"] }
+      ]
+    },
+    {
+      "id": "social-sciences",
+      "title": "Social Sciences",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Social Sciences (6 additional hours)",
+          "hours": 6,
+          "footnote_refs": ["10"],
+          "notes": "The GT IMPACTS requirement is 9 total Social Sciences credit hours. 3 of those 9 are satisfied by the required Economics course in Major Requirements (footnote 10). Select 6 additional hours from any approved Social Sciences course list."
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "title": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "type": "OR",
+          "title": "Chemistry",
+          "hours": 4,
+          "options": [
+            { "type": "COURSE", "code": "CHEM 1310", "title": "Principles of General Chemistry for Engineers", "hours": 4 },
+            { "type": "COURSE", "code": "CHEM 1211K", "title": "Chemical Principles I", "hours": 4 }
+          ]
+        },
+        { "type": "COURSE", "code": "ECE 2020", "title": "Digital System Design", "hours": 3, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "MATH 2551", "title": "Multivariable Calculus", "hours": 4, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "MATH 2552", "title": "Differential Equations", "hours": 4, "min_grade": "C", "footnote_refs": ["2"] },
+        {
+          "type": "CATEGORY",
+          "title": "Science Elective",
+          "hours": 3,
+          "footnote_refs": ["3"],
+          "notes": "Select any academic course from the Schools of Biological Sciences, Chemistry, Earth and Atmospheric Sciences, or Physics. Research credits may not apply to this requirement."
+        }
+      ]
+    },
+    {
+      "id": "major-requirements",
+      "title": "Major Requirements",
+      "section_hours": 29,
+      "requirements": [
+        {
+          "type": "OR",
+          "title": "Economics Requirement",
+          "hours": 3,
+          "footnote_refs": ["10"],
+          "notes": "Also satisfies 3 of the 9 required Social Sciences credit hours (see footnote 10 and Social Sciences section).",
+          "options": [
+            { "type": "COURSE", "code": "ECON 2100", "title": "The Economic Way of Thinking", "hours": 3 },
+            { "type": "COURSE", "code": "ECON 2101", "title": "Accelerated Principles of Economics", "hours": 3 },
+            { "type": "COURSE", "code": "ECON 2105", "title": "Principles of Macroeconomics", "hours": 3 },
+            { "type": "COURSE", "code": "ECON 2106", "title": "Principles of Microeconomics", "hours": 3 }
+          ]
+        },
+        {
+          "type": "OR",
+          "title": "Probability and Statistics",
+          "hours": 3,
+          "footnote_refs": ["6"],
+          "notes": "Must be taken for letter grade.",
+          "options": [
+            { "type": "COURSE", "code": "CEE 3770", "title": "Statistics and Applications", "hours": 3 },
+            { "type": "COURSE", "code": "ISYE 3770", "title": "Statistics and Applications", "hours": 3 },
+            { "type": "COURSE", "code": "MATH 3670", "title": "Probability and Statistics with Applications", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 3077", "title": "Probability and Statistics for Electrical and Computer Engineers", "hours": 3 }
+          ]
+        },
+        { "type": "COURSE", "code": "ECE 1100", "title": "ECE Discovery Studio", "hours": 1, "pass_fail_allowed": true },
+        { "type": "COURSE", "code": "ECE 2026", "title": "Introduction to Signal Processing", "hours": 3, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "ECE 2031", "title": "Digital Design Laboratory", "hours": 2, "min_grade": "C", "footnote_refs": ["2"] },
+        {
+          "type": "OR",
+          "hours": 4,
+          "min_grade": "C",
+          "footnote_refs": ["2"],
+          "options": [
+            { "type": "COURSE", "code": "ECE 2035", "title": "Programming for Hardware/Software Systems", "hours": 4 },
+            { "type": "COURSE", "code": "ECE 2036", "title": "Engineering Software Design", "hours": 4 }
+          ]
+        },
+        { "type": "COURSE", "code": "ECE 2040", "title": "Circuit Analysis", "hours": 3, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "ECE 3005", "title": "Professional and Technical Communications for ECE", "hours": 1, "pass_fail_allowed": true },
+        { "type": "COURSE", "code": "ECE 3025", "title": "Electromagnetics", "hours": 3, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "ECE 3040", "title": "Microelectronic Circuits", "hours": 4, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "ECE 3043", "title": "Measurements, Circuits, and Microelectronics Laboratory", "hours": 2, "min_grade": "C", "footnote_refs": ["2"] },
+        {
+          "type": "CONSTRAINT",
+          "title": "Ethics Requirement",
+          "hours": 0,
+          "footnote_refs": ["1"],
+          "notes": "One course during the program must be ethics-designated. Typically satisfied within the Arts, Humanities, and Ethics section. See the approved Ethics course list."
+        }
+      ]
+    },
+    {
+      "id": "electronic-devices-thread",
+      "title": "Electronic Devices Thread",
+      "section_hours": 12,
+      "requirements": [
+        { "type": "COURSE", "code": "ECE 3450", "title": "Semiconductor Devices", "hours": 3, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "ECE 4452", "title": "IC Fabrication", "hours": 3, "min_grade": "C", "footnote_refs": ["2"] },
+        {
+          "type": "OR",
+          "title": "Electronic Devices Select One",
+          "hours": 3,
+          "min_grade": "C",
+          "footnote_refs": ["2", "8"],
+          "notes": "No course used here may also be used to satisfy Sensing & Exploration thread requirements (footnote 8). ECE 4350 also appears in the S&E Select Two pool — cannot be used in both threads.",
+          "options": [
+            { "type": "COURSE", "code": "ECE 4350", "title": "Electromagnetic and Microwave Applications", "hours": 3, "notes": "Also in S&E Select Two — cannot be used in both threads (footnote 8)." },
+            { "type": "COURSE", "code": "ECE 4460", "title": "Introduction to Electronic Systems Packaging", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4470", "title": "Devices for Renewable Energy", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4500", "title": "Optical Engineering", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4751", "title": "Laser Theory and Applications", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4754", "title": "Electronics Packaging Assembly, Reliability, Thermal Management, and Test", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4755", "title": "Electronic Packaging Substrate Fabrication", "hours": 3 }
+          ]
+        },
+        {
+          "type": "CATEGORY",
+          "title": "Electronic Devices ECE Elective",
+          "hours": 3,
+          "footnote_refs": ["4"],
+          "notes": "Any ECE 3000/4000-level course subject to School approval. Excludes junior design fundamentals course and ECE 3077."
+        }
+      ]
+    },
+    {
+      "id": "sensing-exploration-thread",
+      "title": "Sensing & Exploration Thread",
+      "section_hours": 12,
+      "requirements": [
+        { "type": "COURSE", "code": "ECE 4390", "title": "Introduction to Radar and Electromagnetic Sensing", "hours": 3, "min_grade": "C", "footnote_refs": ["2"] },
+        {
+          "type": "SELECT_N",
+          "title": "Sensing & Exploration Select Two",
+          "count": 2,
+          "hours": 6,
+          "min_grade": "C",
+          "footnote_refs": ["2", "8"],
+          "notes": "No course used here may also be used to satisfy Electronic Devices thread requirements (footnote 8). ECE 4350 also appears in the ED Select One pool — cannot be used in both threads.",
+          "options": [
+            { "type": "COURSE", "code": "ECE 3084", "title": "Signals and Systems", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4260", "title": "Random Signals and Applications", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4350", "title": "Electromagnetic and Microwave Applications", "hours": 3, "notes": "Also in Electronic Devices Select One — cannot be used in both threads (footnote 8)." },
+            { "type": "COURSE", "code": "ECE 4360", "title": "RF-Microwave Measurement Laboratory", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4370", "title": "Antenna Engineering", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4371", "title": "Antenna Engineering Laboratory", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4445", "title": "Audio Engineering", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4446", "title": "Audio Engineering Laboratory", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4580", "title": "Computational Computer Vision", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4781", "title": "Biomedical Instrumentation", "hours": 3 }
+          ]
+        },
+        {
+          "type": "CATEGORY",
+          "title": "Sensing & Exploration ECE Elective",
+          "hours": 3,
+          "footnote_refs": ["4"],
+          "notes": "Any ECE 3000/4000-level course subject to School approval. Excludes junior design fundamentals course and ECE 3077."
+        }
+      ]
+    },
+    {
+      "id": "senior-design",
+      "title": "Culminating Senior Design (Capstone)",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Culminating Senior Design",
+          "hours": 3,
+          "footnote_refs": ["7"],
+          "notes": "Option 1: ECE two-semester 4000-level Culminating Design I + Culminating Design II; Option 2: Approved single-semester capstone (requires completion of ECE Design Fundamentals junior course as prerequisite, which counts as a free elective). VIP projects may satisfy requirements per VIP guidelines at vip.gatech.edu."
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "title": "Free Electives",
+      "section_hours": 11,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Free Electives",
+          "hours": 11,
+          "pass_fail_allowed": true,
+          "footnote_refs": ["5", "9"],
+          "notes": "Excludes ECE 3710, ECE 3741, HPS 1XXX, LMC 2661, LMC 2662, LMC 3661, LMC 3662, MATH 1113, and PHYS 2XXX (AP Credit). Maximum 6 credit hours of Special Problems or research may be applied toward the degree."
+        }
+      ]
+    }
+  ],
+  "footnotes": [
+    { "id": "1", "text": "Students must complete one Ethics course during their program. See the approved Ethics course list." },
+    { "id": "2", "text": "Minimum grade of C required." },
+    { "id": "3", "text": "Please select any academic course from the Schools of Biological Sciences, Chemistry, Earth and Atmospheric Sciences, or Physics. Research credits may not apply to this requirement." },
+    { "id": "4", "text": "ECE electives are subject to School approval. All ECE 3000/4000-level courses including approved special topics. Exclusions: Junior Design Fundamentals Course and ECE 3077. Special problems and undergraduate research limited — max 3 credit hours for one ECE UROP sequence (ECE 3951+3952 or ECE 4951+4952), or 3 hrs ECE 4699 for Research Option students." },
+    { "id": "5", "text": "Excluded courses: ECE 3710, ECE 3741, HPS 1XXX, LMC 2661, LMC 2662, LMC 3661, LMC 3662, MATH 1113, and PHYS 2XXX (AP Credit). Maximum of six credit hours of Special Problems or research may be applied toward the degree." },
+    { "id": "6", "text": "Probability and Statistics requirement: CEE 3770, ISYE 3770, MATH 3670, or ECE 3077. Must be taken for letter grade." },
+    { "id": "7", "text": "Senior Design may be satisfied by: (1) ECE two-semester 4000-level Culminating Design I + Culminating Design II; (2) Approved single-semester capstone (requires ECE Design Fundamentals junior course as prerequisite, which counts as free elective). VIP project may satisfy requirements per VIP guidelines." },
+    { "id": "8", "text": "No single course may be used to satisfy requirements in both selected threads. If a course is optional in both threads, it may count once toward either thread but not both." },
+    { "id": "9", "text": "The total number of available free elective hours will depend on choices made in the thread as well as the choice to fulfill Senior Design requirements according to footnote 7." },
+    { "id": "10", "text": "Engineering students must complete one of: ECON 2100, ECON 2101, ECON 2105, ECON 2106. The course will also satisfy 3 hours of Core IMPACTS Social Sciences." }
+  ]
+}

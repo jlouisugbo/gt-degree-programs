@@ -1,0 +1,372 @@
+{
+  "id": "industrial-engineering-advanced-studies-operations-research-statistics-bs",
+  "name": "Industrial Engineering - Advanced Studies in Operations Research and Statistics",
+  "degree_type": "BS",
+  "total_hours": 128,
+  "college": "College of Engineering",
+  "department": "H. Milton Stewart School of Industrial and Systems Engineering",
+  "catalog_year": "2025-2026",
+  "sections": [
+    {
+      "id": "wellness",
+      "title": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness-course",
+          "type": "OR",
+          "courses": [
+            {"code": "APPH 1040"},
+            {"code": "APPH 1050"},
+            {"code": "APPH 1060"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "title": "Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "ip-cs1301",
+          "type": "COURSE",
+          "course": {"code": "CS 1301"}
+        }
+      ]
+    },
+    {
+      "id": "math-quantitative",
+      "title": "Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "mq-math1552",
+          "type": "COURSE",
+          "course": {"code": "MATH 1552"}
+        }
+      ]
+    },
+    {
+      "id": "political-science",
+      "title": "Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "ps-us-history",
+          "type": "OR",
+          "courses": [
+            {"code": "HIST 2111"},
+            {"code": "HIST 2112"},
+            {"code": "INTA 1200"},
+            {"code": "POL 1101"},
+            {"code": "PUBP 3000"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "humanities-ethics",
+      "title": "Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "hum-any",
+          "type": "CATEGORY",
+          "category": "HUM",
+          "hours": 6
+        }
+      ]
+    },
+    {
+      "id": "communicating-writing",
+      "title": "Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "writing-engl1101",
+          "type": "COURSE",
+          "course": {"code": "ENGL 1101"}
+        },
+        {
+          "id": "writing-engl1102",
+          "type": "COURSE",
+          "course": {"code": "ENGL 1102"}
+        }
+      ]
+    },
+    {
+      "id": "technology-math-sciences",
+      "title": "Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "notes": "Minimum grade of C required for all MATH courses (footnote 1). Standard path: MATH 1553 (2 hrs) gives TMS = 12 hrs. If MATH 1554 (4 hrs) is taken instead of MATH 1553, 2 of MATH 1554's hours count toward Field of Study (giving FOS 18 hrs). MATH 1564 is preferred over MATH 1553 per footnote 2.",
+      "requirements": [
+        {
+          "id": "tms-phys2211",
+          "type": "COURSE",
+          "course": {"code": "PHYS 2211"}
+        },
+        {
+          "id": "tms-phys2212",
+          "type": "COURSE",
+          "course": {"code": "PHYS 2212"}
+        },
+        {
+          "id": "tms-math1551",
+          "type": "COURSE",
+          "course": {"code": "MATH 1551"}
+        },
+        {
+          "id": "tms-linear-algebra",
+          "type": "OR",
+          "description": "Linear algebra requirement (2 credit hours standard). MATH 1553 or MATH 1564 = 2 hrs each. MATH 1554 = 4 hrs (preferred not required per footnote 2); the 2 extra hrs count toward Field of Study. MATH 1564 is preferred but any option is acceptable.",
+          "courses": [
+            {"code": "MATH 1553"},
+            {"code": "MATH 1554"},
+            {"code": "MATH 1564"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social-sciences",
+      "title": "Social Sciences",
+      "section_hours": 9,
+      "notes": "ECON 2100, ECON 2101, ECON 2105, or ECON 2106 (Economics Requirement in Major Requirements) satisfies 3 of these 9 hours (footnote 15). PSYC 1101 is strongly recommended for the Ethics Requirement and also satisfies 3 of these 9 hours (footnote 6). Students typically need 3 additional SS hours beyond ECON and PSYC 1101.",
+      "requirements": [
+        {
+          "id": "ss-any",
+          "type": "CATEGORY",
+          "category": "SS",
+          "hours": 9
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "title": "Field of Study",
+      "section_hours": 17,
+      "notes": "Standard path (MATH 1553 in TMS): FOS = 17 hrs. If MATH 1554 is taken in TMS, 2 overflow hrs are attributed here giving FOS = 18 hrs. Only one EAS course may count toward the Lab Science requirement (footnote 5).",
+      "requirements": [
+        {
+          "id": "fos-cs2316",
+          "type": "COURSE",
+          "course": {"code": "CS 2316"}
+        },
+        {
+          "id": "fos-multivariable-calc",
+          "type": "OR",
+          "description": "Multivariable calculus requirement. MATH 2551 (4 hrs, standard) or MATH 2561 (4 hrs, honors). MATH 2550 (2 hrs, intro) is permitted when paired with MATH 1564/MATH 2550 combination from TMS path (footnote 3). Minimum grade of C required.",
+          "courses": [
+            {"code": "MATH 2551"},
+            {"code": "MATH 2550"},
+            {"code": "MATH 2561"}
+          ]
+        },
+        {
+          "id": "fos-accounting",
+          "type": "OR",
+          "description": "Introductory accounting or financial/managerial accounting.",
+          "courses": [
+            {"code": "ACCT 2101"},
+            {"code": "MGT 3000"}
+          ]
+        },
+        {
+          "id": "fos-isye2027",
+          "type": "COURSE",
+          "course": {"code": "ISYE 2027"}
+        },
+        {
+          "id": "fos-lab-science",
+          "type": "SELECT_HOURS",
+          "description": "Lab Science (4 credit hours). Only one EAS course may be applied toward the BSIE Lab Science requirement (footnote 5).",
+          "hours": 4,
+          "category": "LAB_SCIENCE"
+        }
+      ]
+    },
+    {
+      "id": "major-requirements",
+      "title": "Major Requirements",
+      "section_hours": 31,
+      "notes": "Economics Requirement: one of ECON 2100/2101/2105/2106 is required and satisfies 3 SS hours; those 3 hrs are attributed to Social Sciences (footnote 15). Ethics Requirement: satisfied by an SS course (PSYC 1101 strongly recommended, footnote 6); no separate Major credit hours. Environmental Requirement: must be satisfied by selecting an eligible environmental course within the Engineering Electives (Group 1 or Group 2) or, where applicable, within the concentration (e.g., ISYE 4501); no separate Major credit hours (footnote 7). Students must complete engineering electives from two different eligible engineering subjects (footnote 8). At most one computing course (CS or CX) may be used in engineering electives (footnote 9). Minimum GPA of 3.3 in BSIE Major Requirements required to graduate.",
+      "requirements": [
+        {
+          "id": "major-economics",
+          "type": "OR",
+          "description": "Economics Requirement (3 credit hours) — also satisfies 3 hours of Social Sciences (footnote 15). Hours are attributed to Social Sciences section.",
+          "courses": [
+            {"code": "ECON 2100"},
+            {"code": "ECON 2101"},
+            {"code": "ECON 2105"},
+            {"code": "ECON 2106"}
+          ]
+        },
+        {
+          "id": "major-cs4400",
+          "type": "COURSE",
+          "course": {"code": "CS 4400"}
+        },
+        {
+          "id": "major-isye3025",
+          "type": "COURSE",
+          "course": {"code": "ISYE 3025"}
+        },
+        {
+          "id": "major-isye3030",
+          "type": "COURSE",
+          "course": {"code": "ISYE 3030"}
+        },
+        {
+          "id": "major-isye3133",
+          "type": "COURSE",
+          "course": {"code": "ISYE 3133"}
+        },
+        {
+          "id": "major-isye3232",
+          "type": "COURSE",
+          "course": {"code": "ISYE 3232"}
+        },
+        {
+          "id": "major-isye3044",
+          "type": "COURSE",
+          "course": {"code": "ISYE 3044"}
+        },
+        {
+          "id": "major-isye4031",
+          "type": "COURSE",
+          "course": {"code": "ISYE 4031"}
+        },
+        {
+          "id": "major-isye4106",
+          "type": "COURSE",
+          "course": {"code": "ISYE 4106"}
+        },
+        {
+          "id": "major-eng-ece-select1",
+          "type": "OR",
+          "description": "Engineering Elective — ECE requirement (3 credit hours). Options: ECE 2020 (3 hrs), ECE 2026 (3 hrs), or ECE 3710 paired with ECE 3741 (3+1=4 combined hrs; if this pair is chosen, ECE 3741's 1 hr counts toward Group 1+2 engineering electives).",
+          "courses": [
+            {"code": "ECE 2020"},
+            {"code": "ECE 2026"},
+            {"code": "ECE 3710"},
+            {"code": "ECE 3741"}
+          ]
+        },
+        {
+          "id": "major-eng-groups-1-2",
+          "type": "SELECT_HOURS",
+          "description": "Engineering Electives Group 1+2 (at least 5 credit hours total). Constraint (footnote 10): at least 1 credit must come from Group 1; no more than 4 credits may come from Group 2. Constraint (footnote 8): courses must come from at least 2 different eligible engineering subjects. Constraint (footnote 9): at most 1 computing course (CS or CX) allowed, including cross-listed courses. Environmental Requirement (footnote 7) may be satisfied by selecting an eligible environmental course from Group 1 or Group 2 (e.g., CEE 2300, CEE 4300, EAS courses, BIOS 2300). Group 1 includes: AE 2220, AE 3450, BMED 3100, CHBE 2100, CHBE 2130, CHBE 4763, CHBE 4764, COE 2001, COE 3001, CEE 2040, CEE 2300, CEE 3010, CEE 4100, CEE 4300, CEE 4600, CS 2110, CS 4641, CS 6505, CX 4010, CX 4240, CX 4242, ECE 2020, ECE 2026, ECE 2040, ECE 3710, ECE 3741, ECE 4606, ECE 4823, ME 2202, ME 3322, ME 3720, MSE 2001, MSE 3012, MSE 3015, NRE 3301. Group 2 includes: AE 4370, AE 4701, AE 4793, ARCH 6271, BIOS 2400, BIOS 4740, BMED 2300, BMED 3400, BMED 4751, CHBE 4793, COE 3002, CEE 4225, CEE 4330, CEE 4793, CP 4310, CP 4510, ECE 2031, ECE 4755, ISYE 4740, MATH 4755, ME 2110, ME 3057, ME 4740, ME 4793, MSE 2021, MSE 3720, MSE 4751, MSE 4755, MSE 4793. VIP courses require ISyE Associate Chair approval; 3-4 VIP credits maximum (footnote 11).",
+          "hours": 5,
+          "category": "ENGINEERING_ELECTIVE"
+        }
+      ]
+    },
+    {
+      "id": "advanced-studies-or-stats-concentration",
+      "title": "Advanced Studies in Operations Research and Statistics Concentration",
+      "section_hours": 24,
+      "notes": "Minimum grade of B required in MATH 2106 to pursue this concentration (footnote 4). Five of the concentration courses must be ISYE courses (footnote 12 — at minimum 4 of the 5 advanced courses must be ISYE). If ISYE 3106 Cornerstone Design is taken as a breadth elective, it must be completed before ISYE 4106 Senior Design (footnote 12). The 6000-level ISYE courses in the OR/stats select-2 are preferred but not required (footnote 13).",
+      "requirements": [
+        {
+          "id": "concentration-math2106",
+          "type": "COURSE",
+          "description": "Foundations of Mathematical Proof — minimum grade of B required to pursue this concentration (footnote 4).",
+          "course": {"code": "MATH 2106"}
+        },
+        {
+          "id": "concentration-math3012",
+          "type": "COURSE",
+          "course": {"code": "MATH 3012"}
+        },
+        {
+          "id": "concentration-math3406",
+          "type": "COURSE",
+          "course": {"code": "MATH 3406"}
+        },
+        {
+          "id": "concentration-or-analysis",
+          "type": "OR",
+          "description": "OR/Analysis requirement — ISYE 8813 must be offered under the title 'Math of Operations Research'. MATH 4317 is an equivalent alternative.",
+          "courses": [
+            {"code": "ISYE 8813"},
+            {"code": "MATH 4317"}
+          ]
+        },
+        {
+          "id": "concentration-or-stats-select2",
+          "type": "SELECT_N",
+          "description": "Select 2 courses (6 credit hours) from the advanced OR/Statistics pool. 6000-level ISYE courses are preferred but not required (footnote 13).",
+          "count": 2,
+          "hours": 6,
+          "courses": [
+            {"code": "ISYE 4133"},
+            {"code": "ISYE 4232"},
+            {"code": "ISYE 6661"},
+            {"code": "ISYE 6662"},
+            {"code": "ISYE 6663"},
+            {"code": "ISYE 6664"},
+            {"code": "ISYE 6761"},
+            {"code": "ISYE 6412"}
+          ]
+        },
+        {
+          "id": "concentration-breadth-select2",
+          "type": "SELECT_N",
+          "description": "Select 2 courses (6 credit hours) from the breadth elective pool. ISYE 4803 is eligible only under the approved special topics titles: Advanced Manufacturing, Facility Layout and Warehousing, Health Systems Engineering, Introduction to Machine Learning, Online Learn/Decision Making, Reliability Engineering, or Systems Design for IEs. ISYE 4501 also satisfies the Environmental Requirement (footnote 7). If ISYE 3106 is chosen, it must be taken before ISYE 4106 Senior Design (footnote 12). Consult Academic Advisor for MGT 4910 substitution approval.",
+          "count": 2,
+          "hours": 6,
+          "courses": [
+            {"code": "ISYE 3103"},
+            {"code": "ISYE 3104"},
+            {"code": "ISYE 3106"},
+            {"code": "ISYE 3039"},
+            {"code": "ISYE 4034"},
+            {"code": "ISYE 4045"},
+            {"code": "ISYE 4111"},
+            {"code": "ISYE 4134"},
+            {"code": "ISYE 4301"},
+            {"code": "ISYE 4311"},
+            {"code": "ISYE 4501"},
+            {"code": "ISYE 4803"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "title": "Free Electives",
+      "section_hours": 11,
+      "notes": "Excluded courses: MATH 1113, MGT 2250, ISYE 3770, and PHYS 2XXX (AP Credit). Pass-fail only allowed for free electives.",
+      "requirements": [
+        {
+          "id": "free-electives-hours",
+          "type": "SELECT_HOURS",
+          "description": "Free elective coursework",
+          "hours": 11,
+          "category": "FREE_ELECTIVE"
+        }
+      ]
+    }
+  ],
+  "global_constraints": {
+    "notes": [
+      "Minimum grade of C required for all required MATH courses in the BSIE curriculum: MATH 1551, MATH 1552, MATH 1553/1554/1564, MATH 2551/2550/2561 (footnote 1).",
+      "Minimum grade of B required in MATH 2106 (Foundations of Mathematical Proof) to pursue the Advanced Studies OR & Stat Concentration (footnote 4).",
+      "Minimum GPA of 3.3 in BSIE Major Requirements (math beyond calculus, BSIE required courses, and concentration electives) required to graduate.",
+      "Pass-fail grading is allowed only for Free Electives.",
+      "MATH 1554 overflow rule (footnote 3): if MATH 1554 (4 hrs) is taken for the TMS linear algebra requirement instead of MATH 1553/1564 (2 hrs), the 2 extra hours count toward Field of Study, raising FOS to 18 hrs. Alternatively, MATH 1564 (preferred, footnote 2) + MATH 2550 may be used together.",
+      "Economics Requirement (footnote 15): one of ECON 2100, ECON 2101, ECON 2105, ECON 2106 is required and satisfies 3 credit hours of Social Sciences. Major Requirements section_hours (31) excludes those 3 hrs.",
+      "Ethics Requirement (footnote 6): strongly recommended to satisfy with PSYC 1101, which also satisfies 3 Social Sciences hours. No separate credit hours are allocated to Ethics in Major Requirements.",
+      "Environmental Requirement (footnote 7): must be satisfied by one approved course — BIOS 1107+1107L, BIOS 2300, CEE 2300, CEE 4300, EAS 1600, EAS 1601, EAS 2600, EAS 2750, EAS 3110, EAS 4480, ECON 4440, ISYE 4803 'Energy and Environmental Analysis', ISYE 4501, SLS 3120, or PHYS 2750. This is typically satisfied by a course already counted in Engineering Electives (Group 1 or 2) or the concentration (ISYE 4501); no separate credit hours are allocated.",
+      "Engineering Electives subject diversity (footnote 8): courses must come from at least two different eligible engineering elective subjects.",
+      "Engineering Electives computing limit (footnote 9): at most one computing course (CS or CX, including cross-listed courses) may count toward engineering electives.",
+      "Engineering Electives Group 1/2 proportions (footnote 10): of the 5+ Group 1+2 elective hours, at least 1 credit must come from Group 1 and no more than 4 credits may come from Group 2.",
+      "VIP coursework in Engineering Electives (footnote 11): all VIP courses must be approved by the ISyE Associate Chair; minimum 3, maximum 4 VIP credits may count toward Engineering Electives.",
+      "Concentration five-course rule (footnote 12): students must complete 5 concentration courses of which at minimum 4 must be ISYE courses. MATH 2106 is a gateway prerequisite. If ISYE 3106 Cornerstone Design is taken as a breadth elective, it must be taken prior to ISYE 4106 Senior Design.",
+      "Preferred 6000-level courses (footnote 13): ISYE 6661, 6662, 6663, 6664, 6761, and 6412 are preferred for the OR/stats select-2 but any course in the pool is acceptable.",
+      "Lab Science EAS limit (footnote 5): only one EAS course may count toward the BSIE Lab Science requirement in Field of Study."
+    ]
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "program_id": "biochemistry-general-bs",
+  "program_name": "Bachelor of Science in Biochemistry - General",
+  "program_url": "https://catalog.gatech.edu/programs/biochemistry-general-bs/",
+  "college": "College of Sciences",
+  "school": "School of Chemistry and Biochemistry",
+  "degree_type": "BS",
+  "total_hours": 122,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040", "name": "Scientific Foundations of Health", "hours": 2 } },
+            { "type": "COURSE", "course": { "code": "APPH 1050", "name": "The Science of Physical Activity and Health", "hours": 2 } },
+            { "type": "COURSE", "course": { "code": "APPH 1060", "name": "Flourishing: Strategies for Well-being and Resilience", "hours": 2 } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "OR",
+          "name": "Institutional Priority",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 1301", "name": "Introduction to Computing", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "CS 1315", "name": "Introduction to Media Computation", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "CS 1371", "name": "Computing for Engineers", "hours": 3 } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552", "name": "Integral Calculus", "hours": 4 }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111", "name": "The United States to 1877", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "HIST 2112", "name": "The United States since 1877", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "INTA 1200", "name": "American Government in Comparative Perspective", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "POL 1101", "name": "Government of the United States", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000", "name": "American Constitutional Issues", "hours": 3 } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101", "name": "English Composition I", "hours": 3 } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102", "name": "English Composition II", "hours": 3 } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "lab-science",
+          "type": "SELECT_HOURS",
+          "name": "Lab Sciences",
+          "hours_required": 8,
+          "notes": ["CHEM 1211K and PHYS 2211 are strongly recommended — both are prerequisites for required program courses"],
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551", "name": "Differential Calculus", "hours": 2 }
+        },
+        {
+          "id": "linear-algebra",
+          "type": "OR",
+          "name": "Linear Algebra",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1553", "name": "Introduction to Linear Algebra", "hours": 2 } },
+            { "type": "COURSE", "course": { "code": "MATH 1554", "name": "Linear Algebra", "hours": 4 } },
+            { "type": "COURSE", "course": { "code": "MATH 1564", "name": "Linear Algebra with Abstract Vector Spaces", "hours": 4 } }
+          ],
+          "footnote_refs": ["2"]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "phys-2212",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2212", "name": "Principles of Physics II", "hours": 4 }
+        },
+        {
+          "id": "chem-1212k",
+          "type": "COURSE",
+          "course": { "code": "CHEM 1212K", "name": "Chemical Principles II", "hours": 4 }
+        },
+        {
+          "id": "chem-2380",
+          "type": "COURSE",
+          "course": { "code": "CHEM 2380", "name": "Synthesis Laboratory I", "hours": 2 }
+        },
+        {
+          "id": "math-2551",
+          "type": "COURSE",
+          "course": { "code": "MATH 2551", "name": "Multivariable Calculus", "hours": 4 }
+        },
+        {
+          "id": "bios-1107",
+          "type": "AND",
+          "children": [
+            { "type": "COURSE", "course": { "code": "BIOS 1107", "name": "Principles of Biology I", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "BIOS 1107L", "name": "Biological Principles Laboratory", "hours": 1 } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Major Requirements",
+      "section_hours": 37,
+      "requirements": [
+        {
+          "id": "quant-analysis",
+          "type": "OR",
+          "name": "Quantitative Chemical Analysis",
+          "hours": 4,
+          "children": [
+            {
+              "type": "AND",
+              "children": [
+                { "type": "COURSE", "course": { "code": "CHEM 2216", "name": "Quantitative Chemical Analysis", "hours": 3 } },
+                { "type": "COURSE", "course": { "code": "CHEM 2216L", "name": "Quantitative Chemical Analysis Laboratory", "hours": 1 } }
+              ]
+            },
+            { "type": "COURSE", "course": { "code": "CHEM 2214", "name": "Quantitative Chemical Analysis", "hours": 4 } }
+          ]
+        },
+        {
+          "id": "chem-2311",
+          "type": "COURSE",
+          "course": { "code": "CHEM 2311", "name": "Organic Chemistry I", "hours": 3 }
+        },
+        {
+          "id": "organic-chem-2",
+          "type": "OR",
+          "name": "Organic Chemistry II",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 2312", "name": "Organic Chemistry II", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "CHEM 2313", "name": "Organic and Bioorganic Chemistry", "hours": 3 } }
+          ]
+        },
+        {
+          "id": "analytical-chem",
+          "type": "OR",
+          "name": "Analytical Chemistry",
+          "hours": 5,
+          "children": [
+            {
+              "type": "AND",
+              "children": [
+                { "type": "COURSE", "course": { "code": "CHEM 3216", "name": "Analytical Chemistry Lecture", "hours": 3 } },
+                { "type": "COURSE", "course": { "code": "CHEM 3216L", "name": "Analytical Chemistry Laboratory", "hours": 2 } }
+              ]
+            },
+            { "type": "COURSE", "course": { "code": "CHEM 3211", "name": "Analytical Chemistry", "hours": 3 } }
+          ]
+        },
+        {
+          "id": "chem-3371",
+          "type": "COURSE",
+          "course": { "code": "CHEM 3371", "name": "Organic Chemistry Laboratory", "hours": 2 }
+        },
+        {
+          "id": "chem-3411",
+          "type": "COURSE",
+          "course": { "code": "CHEM 3411", "name": "Physical Chemistry I", "hours": 3 }
+        },
+        {
+          "id": "biochem-1",
+          "type": "OR",
+          "name": "Biochemistry I",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 4511", "name": "Biochemistry I", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "CHEM 3521", "name": "Biochemistry I", "hours": 3 } }
+          ]
+        },
+        {
+          "id": "biochem-2",
+          "type": "OR",
+          "name": "Biochemistry II",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 4512", "name": "Biochemistry II", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "CHEM 3522", "name": "Biochemistry II", "hours": 3 } }
+          ]
+        },
+        {
+          "id": "chem-4521",
+          "type": "COURSE",
+          "course": { "code": "CHEM 4521", "name": "Biophysical Chemistry", "hours": 3 }
+        },
+        {
+          "id": "chem-4581",
+          "type": "COURSE",
+          "course": { "code": "CHEM 4581", "name": "Biochemistry Laboratory I", "hours": 3 }
+        },
+        {
+          "id": "chem-4582",
+          "type": "COURSE",
+          "course": { "code": "CHEM 4582", "name": "Biochemistry Laboratory II", "hours": 3 }
+        },
+        {
+          "id": "chem-4601",
+          "type": "COURSE",
+          "course": { "code": "CHEM 4601", "name": "Chemistry Seminar", "hours": 2 }
+        }
+      ]
+    },
+
+    {
+      "section": "Biology Electives",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "bios-2600",
+          "type": "COURSE",
+          "course": { "code": "BIOS 2600", "name": "Genetics", "hours": 3 }
+        },
+        {
+          "id": "bios-3450",
+          "type": "COURSE",
+          "course": { "code": "BIOS 3450", "name": "Cell and Molecular Biology", "hours": 3 }
+        },
+        {
+          "id": "bio-elective",
+          "type": "SELECT_N",
+          "name": "Biology Elective",
+          "count": 1,
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "course": { "code": "BIOS 3380", "name": "Microbiology", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "BIOS 3450", "name": "Cell and Molecular Biology", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "BIOS 4015", "name": "Cancer Biology and Biotechnology", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "BIOS 4340", "name": "Medical Microbiology", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "BIOS 4401", "name": "Experimental Design and Statistical Methods in Biological Sciences", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "BIOS 4418", "name": "Microbial Physiology", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "BIOS 4464", "name": "Developmental Biology", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "BIOS 4570", "name": "Immunology", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "BIOS 4607", "name": "Molecular Biology of Microbes: Disease, Nature, and Biotechnology", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "CHEM 4765", "name": "Drug Design, Development, and Delivery", "hours": 3 } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Free Electives",
+      "section_hours": 13,
+      "requirements": [
+        {
+          "id": "free-electives",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives",
+          "hours_required": 13,
+          "pass_fail_allowed": true,
+          "options": [],
+          "constraints": {
+            "max_hours_pass_fail": 13,
+            "notes": "VIP courses may only be used as free electives. Max 12 credit hours of CHEM 4699 on letter-grade basis. Up to 6 hours of CHEM 2699 on letter-grade basis permitted."
+          },
+          "footnote_refs": ["3", "4", "5"]
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "max_hours_pass_fail": 13,
+    "excluded_courses": []
+  },
+
+  "conditional_rules": [],
+
+  "footnotes": {
+    "1": "Students are highly encouraged to complete CHEM 1211K and PHYS 2211 for Core IMPACTS Area T. These courses are prerequisites for other courses in the program.",
+    "2": "MATH 1554 or MATH 1564 may be used in place of MATH 1553.",
+    "3": "VIP courses may be used only as free electives.",
+    "4": "A maximum of twelve credit hours of CHEM 4699 taken on a letter-grade basis are permitted for the degree program. Up to six hours of CHEM 2699 taken on a letter-grade basis may be used as free electives.",
+    "5": "Courses taken as pass-fail may only be used in free electives."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/biochemistry-general-bs/"
+  }
+}

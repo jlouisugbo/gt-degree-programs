@@ -1,0 +1,280 @@
+{
+  "id": "business-administration-strategy-innovation-bs",
+  "name": "Bachelor of Business Administration",
+  "concentration": "Strategy and Innovation",
+  "total_hours": 122,
+  "max_hours_pass_fail": 10,
+  "sections": [
+    {
+      "id": "wellness",
+      "title": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 2,
+          "options": [
+            { "type": "COURSE", "code": "APPH 1040", "title": "Scientific Foundations of Health", "hours": 2 },
+            { "type": "COURSE", "code": "APPH 1050", "title": "The Science of Physical Activity and Health", "hours": 2 },
+            { "type": "COURSE", "code": "APPH 1060", "title": "Flourishing: Strategies for Well-being and Resilience", "hours": 2 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "title": "Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "code": "CS 1301", "title": "Introduction to Computing", "hours": 3 },
+            { "type": "COURSE", "code": "CS 1315", "title": "Introduction to Media Computation", "hours": 3 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-quantitative",
+      "title": "Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 4,
+          "notes": "MATH 1712 (Survey of Calculus) credit hours unverified — may be 3 hrs. If 3 hrs, total degree hours = 121 when this option is chosen.",
+          "options": [
+            { "type": "COURSE", "code": "MATH 1552", "title": "Integral Calculus", "hours": 4 },
+            { "type": "COURSE", "code": "MATH 1712", "title": "Survey of Calculus", "hours": 4, "notes": "Verify actual credit hours — may be 3 hrs at GT." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "political-science",
+      "title": "Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "code": "HIST 2111", "title": "The United States to 1877", "hours": 3 },
+            { "type": "COURSE", "code": "HIST 2112", "title": "The United States since 1877", "hours": 3 },
+            { "type": "COURSE", "code": "INTA 1200", "title": "American Government in Comparative Perspective", "hours": 3 },
+            { "type": "COURSE", "code": "POL 1101", "title": "Government of the United States", "hours": 3 },
+            { "type": "COURSE", "code": "PUBP 3000", "title": "American Constitutional Issues", "hours": 3 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "humanities",
+      "title": "Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Any Humanities",
+          "hours": 6,
+          "notes": "Any approved humanities, arts, or ethics courses. At least one course should be ethics-designated."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "type": "COURSE", "code": "ENGL 1101", "title": "English Composition I", "hours": 3 },
+        { "type": "COURSE", "code": "ENGL 1102", "title": "English Composition II", "hours": 3 }
+      ]
+    },
+    {
+      "id": "tech-math-sci",
+      "title": "Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "notes": "Mathematics: standard path is MATH 1551 (2 hrs) + MATH 1553 (2 hrs) = 4 hrs combined. Alternative: MATH 1711 (Finite Mathematics, 3 hrs) alone replaces both — if chosen, total degree hours = 121 rather than 122.",
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Lab Science 1",
+          "hours": 4,
+          "notes": "Any approved laboratory science course with laboratory component (4 credit hours)."
+        },
+        {
+          "type": "CATEGORY",
+          "title": "Lab Science 2",
+          "hours": 4,
+          "notes": "Any approved laboratory science course with laboratory component (4 credit hours). Must be different from Lab Science 1."
+        },
+        {
+          "type": "COURSE",
+          "code": "MATH 1551",
+          "title": "Differential Calculus",
+          "hours": 2,
+          "notes": "Taken with MATH 1553 as a 4-hr pair (2+2 hrs). Both courses required unless substituting MATH 1711 (Finite Mathematics, 3 hrs) for the entire pair."
+        },
+        {
+          "type": "COURSE",
+          "code": "MATH 1553",
+          "title": "Introduction to Linear Algebra",
+          "hours": 2,
+          "notes": "Taken with MATH 1551 as a 4-hr pair. Not required if MATH 1711 is chosen instead."
+        }
+      ]
+    },
+    {
+      "id": "social-sciences",
+      "title": "Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Social Sciences",
+          "hours": 9,
+          "notes": "Any 9 hours from the approved Social Sciences course list."
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "title": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        { "type": "COURSE", "code": "ACCT 2101", "title": "Accounting I: Financial Accounting", "hours": 3 },
+        { "type": "COURSE", "code": "ACCT 2102", "title": "Accounting II: Managerial Accounting", "hours": 3 },
+        { "type": "COURSE", "code": "ECON 2105", "title": "Principles of Macroeconomics", "hours": 3 },
+        { "type": "COURSE", "code": "ECON 2106", "title": "Principles of Microeconomics", "hours": 3 },
+        { "type": "COURSE", "code": "MGT 2106", "title": "Legal, Social, Ethical Aspects of Business", "hours": 3 },
+        { "type": "COURSE", "code": "MGT 2210", "title": "Information Systems and Digital Transformation", "hours": 3 }
+      ]
+    },
+    {
+      "id": "major-requirements",
+      "title": "Major Requirements",
+      "section_hours": 31,
+      "requirements": [
+        { "type": "COURSE", "code": "LMC 3403", "title": "Technical Communication, Theory and Practice", "hours": 3 },
+        { "type": "COURSE", "code": "MGT 2250", "title": "Management Statistics", "hours": 3 },
+        { "type": "COURSE", "code": "MGT 2255", "title": "Quantitative Analysis for Business", "hours": 3 },
+        { "type": "COURSE", "code": "MGT 3062", "title": "Financial Management", "hours": 3 },
+        { "type": "COURSE", "code": "MGT 3101", "title": "Organizational Behavior", "hours": 3 },
+        { "type": "COURSE", "code": "MGT 3102", "title": "Managing Human Resources within a Regulatory Environment", "hours": 3 },
+        { "type": "COURSE", "code": "MGT 3300", "title": "Marketing Management I", "hours": 3 },
+        { "type": "COURSE", "code": "MGT 3501", "title": "Operations Management", "hours": 3 },
+        { "type": "COURSE", "code": "MGT 3599", "title": "Career Development Workshop", "hours": 1 },
+        { "type": "COURSE", "code": "MGT 3659", "title": "Foundations of Strategy", "hours": 3 },
+        { "type": "COURSE", "code": "MGT 3660", "title": "International Business", "hours": 3 }
+      ]
+    },
+    {
+      "id": "concentration",
+      "title": "Strategy and Innovation Concentration",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "type": "COURSE",
+          "code": "MGT 3664",
+          "title": "Corporate Strategy",
+          "hours": 3,
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "type": "COURSE",
+          "code": "MGT 4196",
+          "title": "Strategy Consulting Practicum",
+          "hours": 3,
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "type": "COURSE",
+          "code": "MGT 4220",
+          "title": "Integrative Management Experience",
+          "hours": 3,
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "type": "SELECT_N",
+          "title": "Concentration Electives — Group B (required minimum 2 courses)",
+          "count": 2,
+          "hours": 6,
+          "min_grade": "C",
+          "footnote_refs": ["1", "2"],
+          "notes": "At least 2 courses (6 hrs) must come from Group B. The remaining 3 elective hours may also be from Group B, or from Group C — see Additional Elective below. A course used here may not also be used for the Additional Elective.",
+          "options": [
+            { "type": "COURSE", "code": "MGT 3661", "title": "Advanced Concepts in International Business", "hours": 3 },
+            { "type": "COURSE", "code": "MGT 3662", "title": "Management in the Healthcare Sector", "hours": 3 },
+            { "type": "COURSE", "code": "MGT 3663", "title": "Technology Strategy", "hours": 3 },
+            { "type": "COURSE", "code": "MGT 4667", "title": "Strategic Entrepreneurship", "hours": 3 },
+            {
+              "type": "COURSE",
+              "code": "MGT 4803",
+              "title": "Special Topics in Management (Technology Innovation Lab)",
+              "hours": 3,
+              "footnote_refs": ["4"],
+              "notes": "Other advisor-approved MGT 4803 courses offered by the Strategy & Innovation Faculty also qualify."
+            }
+          ]
+        },
+        {
+          "type": "SELECT_N",
+          "title": "Concentration Elective — Additional (Group B or Group C, 1 course)",
+          "count": 1,
+          "hours": 3,
+          "min_grade": "C",
+          "footnote_refs": ["1", "2"],
+          "notes": "Select one additional course from Group B or Group C. Choosing Group B completes 9 hrs from Group B (Option 1). Choosing Group C means 6 hrs Group B + 3 hrs Group C (Option 2). A course already used in the Group B minimum above may not be reused here.",
+          "options": [
+            { "type": "COURSE", "code": "MGT 3661", "title": "Advanced Concepts in International Business", "hours": 3, "notes": "Group B — cannot be used here if already used for the Group B minimum." },
+            { "type": "COURSE", "code": "MGT 3662", "title": "Management in the Healthcare Sector", "hours": 3, "notes": "Group B — cannot be used here if already used for the Group B minimum." },
+            { "type": "COURSE", "code": "MGT 3663", "title": "Technology Strategy", "hours": 3, "notes": "Group B — cannot be used here if already used for the Group B minimum." },
+            { "type": "COURSE", "code": "MGT 4667", "title": "Strategic Entrepreneurship", "hours": 3, "notes": "Group B — cannot be used here if already used for the Group B minimum." },
+            {
+              "type": "COURSE",
+              "code": "MGT 4803",
+              "title": "Special Topics in Management (Technology Innovation Lab)",
+              "hours": 3,
+              "footnote_refs": ["4"],
+              "notes": "Group B — cannot be used here if already used for the Group B minimum. Other advisor-approved MGT 4803 courses offered by Strategy & Innovation Faculty also qualify."
+            },
+            { "type": "COURSE", "code": "MGT 3510", "title": "Management of Technology", "hours": 3, "notes": "Group C" },
+            { "type": "COURSE", "code": "MGT 3743", "title": "Analysis of Emerging Technologies", "hours": 3, "notes": "Group C" },
+            { "type": "COURSE", "code": "MGT 3744", "title": "Managing Product, Service & Technology Development", "hours": 3, "notes": "Group C" },
+            { "type": "COURSE", "code": "MGT 4050", "title": "Business Analytics", "hours": 3, "notes": "Group C" },
+            { "type": "COURSE", "code": "MGT 4072", "title": "Entrepreneurial Finance", "hours": 3, "notes": "Group C" },
+            { "type": "COURSE", "code": "MGT 4341", "title": "Management of Healthcare Operations", "hours": 3, "notes": "Group C" },
+            { "type": "COURSE", "code": "MGT 4369", "title": "Sustainable Business Consulting Practicum", "hours": 3, "notes": "Group C" },
+            { "type": "COURSE", "code": "MGT 4670", "title": "Entrepreneurship", "hours": 3, "notes": "Group C" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "title": "Free Electives",
+      "section_hours": 10,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Free Electives",
+          "hours": 10,
+          "pass_fail_allowed": true,
+          "footnote_refs": ["3"],
+          "notes": "Pass/fail allowed. Sub-limits: maximum 3 credit hours of internship; maximum 9 credit hours of undergraduate research; maximum 3 credit hours of Special Problems/Independent Study."
+        }
+      ]
+    }
+  ],
+  "footnotes": [
+    { "id": "1", "text": "Minimum grade of C required." },
+    { "id": "2", "text": "Students must select one of two options: (1) select 9 credit hours of coursework from Group B; or (2) select 6 credit hours from Group B and 3 credit hours from Group C." },
+    { "id": "3", "text": "Maximum 3 credits of internship; Maximum 9 credits of undergraduate research; Maximum 3 credits of Special Problems/Independent Study." },
+    { "id": "4", "text": "Other advisor-approved MGT 4803 courses offered by the Strategy & Innovation Faculty also qualify as a Group B elective." }
+  ]
+}

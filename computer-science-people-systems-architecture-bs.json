@@ -1,0 +1,406 @@
+{
+  "id": "computer-science-people-systems-architecture-bs",
+  "name": "Computer Science - People & Systems and Architecture",
+  "degree_type": "BS",
+  "total_hours": 126,
+  "college": "College of Computing",
+  "department": "School of Computer Science",
+  "catalog_year": "2025-2026",
+  "sections": [
+    {
+      "id": "wellness",
+      "title": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness-course",
+          "type": "OR",
+          "courses": [
+            {"code": "APPH 1040"},
+            {"code": "APPH 1050"},
+            {"code": "APPH 1060"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "title": "Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "ip-cs1301",
+          "type": "COURSE",
+          "course": {"code": "CS 1301"}
+        }
+      ]
+    },
+    {
+      "id": "math-quantitative",
+      "title": "Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "mq-math1552",
+          "type": "COURSE",
+          "course": {"code": "MATH 1552"}
+        }
+      ]
+    },
+    {
+      "id": "political-science",
+      "title": "Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "ps-us-history",
+          "type": "OR",
+          "courses": [
+            {"code": "HIST 2111"},
+            {"code": "HIST 2112"},
+            {"code": "INTA 1200"},
+            {"code": "POL 1101"},
+            {"code": "PUBP 3000"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "humanities-ethics",
+      "title": "Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "hum-any",
+          "type": "CATEGORY",
+          "category": "HUM",
+          "hours": 6
+        }
+      ]
+    },
+    {
+      "id": "communicating-writing",
+      "title": "Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "writing-engl1101",
+          "type": "COURSE",
+          "course": {"code": "ENGL 1101"}
+        },
+        {
+          "id": "writing-engl1102",
+          "type": "COURSE",
+          "course": {"code": "ENGL 1102"}
+        }
+      ]
+    },
+    {
+      "id": "technology-math-sciences",
+      "title": "Technology, Mathematics, and Sciences",
+      "section_hours": 14,
+      "notes": "Lab Science (8 hrs): two of the three labs must be from the same lab sequence (footnote 2). Footnote 4: two credit hours of MATH 1554 may alternatively count toward Field of Study alongside MATH 2550 — current model places all 4 hrs in this section (Tech=14, Field=16). MATH 1564 is an honors alternative to MATH 1554; footnote 4 applies only to MATH 1554.",
+      "requirements": [
+        {
+          "id": "tms-lab-science",
+          "type": "SELECT_HOURS",
+          "description": "Lab Science — 8 credit hours total; at least two of the three labs must form a sequence (footnote 2)",
+          "hours": 8,
+          "category": "LAB_SCIENCE"
+        },
+        {
+          "id": "tms-math1551",
+          "type": "COURSE",
+          "course": {"code": "MATH 1551"}
+        },
+        {
+          "id": "tms-math1554",
+          "type": "OR",
+          "description": "Linear Algebra — footnote 4 applies to MATH 1554 (2 hrs may count in Field of Study); MATH 1564 is a more abstract honors equivalent",
+          "courses": [
+            {"code": "MATH 1554"},
+            {"code": "MATH 1564"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social-sciences",
+      "title": "Social Sciences",
+      "section_hours": 9,
+      "notes": "Footnote 5: PSYC 1101 (Introduction to Psychology) is highly encouraged as it serves as a prerequisite to PSYC 2012 (required in Concentration), PSYC 2210, PSYC 2760, and PSYC 3040. PSYC 1101 may count toward these 9 Social Sciences hours.",
+      "requirements": [
+        {
+          "id": "ss-any",
+          "type": "CATEGORY",
+          "category": "SS",
+          "hours": 9
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "title": "Field of Study",
+      "section_hours": 16,
+      "notes": "Footnote 4: two credit hours of MATH 1554 may count along with MATH 2550 to give Field of Study 18 credit hours — current model places all 4 hrs of MATH 1554 in Technology, Mathematics, and Sciences (Tech=14, Field=16). CS 1100 is pass-fail.",
+      "requirements": [
+        {
+          "id": "fos-phys2211",
+          "type": "COURSE",
+          "course": {"code": "PHYS 2211"}
+        },
+        {
+          "id": "fos-cs1100",
+          "type": "COURSE",
+          "course": {"code": "CS 1100"}
+        },
+        {
+          "id": "fos-cs1331",
+          "type": "COURSE",
+          "course": {"code": "CS 1331"}
+        },
+        {
+          "id": "fos-cs1332",
+          "type": "COURSE",
+          "course": {"code": "CS 1332"}
+        },
+        {
+          "id": "fos-cs2050",
+          "type": "OR",
+          "courses": [
+            {"code": "CS 2050"},
+            {"code": "CS 2051"}
+          ]
+        },
+        {
+          "id": "fos-math2550",
+          "type": "COURSE",
+          "course": {"code": "MATH 2550"}
+        }
+      ]
+    },
+    {
+      "id": "major-requirements",
+      "title": "Major Requirements",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "major-cs2340",
+          "type": "COURSE",
+          "course": {"code": "CS 2340"}
+        },
+        {
+          "id": "major-prof-ethics",
+          "type": "OR",
+          "description": "Professionalism/Ethics requirement.",
+          "courses": [
+            {"code": "CS 3001"},
+            {"code": "CS 4001"},
+            {"code": "CS 4002"},
+            {"code": "CS 4003"},
+            {"code": "CS 4726"},
+            {"code": "SLS 3110"}
+          ]
+        },
+        {
+          "id": "major-junior-design",
+          "type": "SPECIALIZATION",
+          "description": "Junior Design Options — select one option and may not change. 6 credit hours count toward Major Requirements; overage credits may be used as free electives (see footnote 3 for option details).",
+          "tracks": [
+            {
+              "id": "jd-option1",
+              "name": "Option 1 - LMC/CS Junior Design",
+              "notes": "LMC 3432 + LMC 3431 + CS 3311 + CS 3312 = 12 hrs total; only 6 count toward Major Requirements; excess 6 hrs may apply as free electives.",
+              "requirements": [
+                {"id": "jd1-lmc3432", "type": "COURSE", "course": {"code": "LMC 3432"}},
+                {"id": "jd1-lmc3431", "type": "COURSE", "course": {"code": "LMC 3431"}},
+                {"id": "jd1-cs3311", "type": "COURSE", "course": {"code": "CS 3311"}},
+                {"id": "jd1-cs3312", "type": "COURSE", "course": {"code": "CS 3312"}}
+              ]
+            },
+            {
+              "id": "jd-option2",
+              "name": "Option 2 - VIP + LMC 3403",
+              "notes": "VIP 1 + VIP 2 + VIP 3 (3 semesters required, 5 credit hours total) + LMC 3403 (3 hrs) = 8 hrs total; 6 count toward Major, up to 2 hrs VIP overage may be used as free electives.",
+              "requirements": [
+                {"id": "jd2-lmc3403", "type": "COURSE", "course": {"code": "LMC 3403"}},
+                {"id": "jd2-vip", "type": "SELECT_HOURS", "description": "VIP courses — three semesters required (VIP 1+2+3 = 5 credit hours)", "hours": 5, "category": "VIP"}
+              ]
+            },
+            {
+              "id": "jd-option3",
+              "name": "Option 3 - Georgia Tech Research Option",
+              "notes": "Satisfies Junior Design through the GT Research Option. Contact advisor for specific course requirements. Once an option is selected it may not be changed.",
+              "requirements": []
+            },
+            {
+              "id": "jd-option4",
+              "name": "Option 4 - CREATE-X / I2P",
+              "notes": "Two paths: (a) CS 2701 (3 hrs) + CS 4699-I2P (3 hrs) + LMC 3403 (3 hrs) = 9 hrs total, OR (b) CS 4699-I2P (6 hrs) + LMC 3403 (3 hrs) = 9 hrs total. 6 hrs count toward Major; extra 3 hrs may be used as free electives.",
+              "requirements": [
+                {"id": "jd4-lmc3403", "type": "COURSE", "course": {"code": "LMC 3403"}},
+                {"id": "jd4-i2p", "type": "COURSE", "course": {"code": "CS 4699"}}
+              ]
+            },
+            {
+              "id": "jd-option5",
+              "name": "Option 5 - CS 4723 + LMC 3403",
+              "requirements": [
+                {"id": "jd5-cs4723", "type": "COURSE", "course": {"code": "CS 4723"}},
+                {"id": "jd5-lmc3403", "type": "COURSE", "course": {"code": "LMC 3403"}}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "concentration",
+      "title": "Concentration",
+      "section_hours": 40,
+      "notes": "PSYC 1101 is strongly recommended as a prerequisite to PSYC 2012 (required), PSYC 2210, PSYC 2760, and PSYC 3040 (footnote 5). No double-count footnotes apply in this thread.",
+      "requirements": [
+        {
+          "id": "conc-cs2110",
+          "type": "COURSE",
+          "course": {"code": "CS 2110"}
+        },
+        {
+          "id": "conc-cs2200",
+          "type": "COURSE",
+          "course": {"code": "CS 2200"}
+        },
+        {
+          "id": "conc-cs3210",
+          "type": "COURSE",
+          "course": {"code": "CS 3210"}
+        },
+        {
+          "id": "conc-cs3220",
+          "type": "COURSE",
+          "course": {"code": "CS 3220"}
+        },
+        {
+          "id": "conc-cs3510",
+          "type": "OR",
+          "courses": [
+            {"code": "CS 3510"},
+            {"code": "CS 3511"}
+          ]
+        },
+        {
+          "id": "conc-ece2031",
+          "type": "COURSE",
+          "course": {"code": "ECE 2031"}
+        },
+        {
+          "id": "conc-psyc2012",
+          "type": "COURSE",
+          "course": {"code": "PSYC 2012"}
+        },
+        {
+          "id": "conc-hci-design",
+          "type": "OR",
+          "description": "Select 1 course (3 credit hours) for Human Computer Interface Design and Evaluation.",
+          "courses": [
+            {"code": "CS 3750"},
+            {"code": "CS 3751"}
+          ]
+        },
+        {
+          "id": "conc-hct-courses",
+          "type": "SELECT_N",
+          "description": "Select 6 credit hours (2 courses) for Human-Centered Technology.",
+          "count": 2,
+          "hours": 6,
+          "courses": [
+            {"code": "CS 3790"},
+            {"code": "CS 4660"},
+            {"code": "CS 4460"},
+            {"code": "CS 4470"},
+            {"code": "CS 4605"},
+            {"code": "CS 4472"},
+            {"code": "CS 4745"}
+          ]
+        },
+        {
+          "id": "conc-social-behavioral",
+          "type": "OR",
+          "description": "Select 1 course (3 credit hours) for Social/Behavioral Science for Computing. PSYC 1101 is strongly recommended as a prerequisite for these courses.",
+          "courses": [
+            {"code": "PSYC 2210"},
+            {"code": "PSYC 2760"},
+            {"code": "PSYC 3040"}
+          ]
+        },
+        {
+          "id": "conc-systems-software",
+          "type": "OR",
+          "description": "Select 1 course (3 credit hours) for Systems Software Tools.",
+          "courses": [
+            {"code": "CS 3300"},
+            {"code": "CS 4240"}
+          ]
+        },
+        {
+          "id": "conc-advanced-systems",
+          "type": "OR",
+          "description": "Select 1 course (3 credit hours) for Advanced Systems Architectures.",
+          "courses": [
+            {"code": "CS 4210"},
+            {"code": "CS 4220"},
+            {"code": "CS 4290"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other-required-courses",
+      "title": "Other Required Courses",
+      "section_hours": 6,
+      "notes": "ISYE 2027 + ISYE 3030 is a two-course combination alternative for the Probability/Statistics requirement; both must be taken together. Combined credit hours may exceed 3 hrs — verify with advisor.",
+      "requirements": [
+        {
+          "id": "other-math3012",
+          "type": "COURSE",
+          "course": {"code": "MATH 3012"}
+        },
+        {
+          "id": "other-probstats",
+          "type": "OR",
+          "description": "Select one Probability/Statistics option. ISYE 2027 and ISYE 3030 must be taken together as a paired alternative; neither satisfies the requirement alone.",
+          "courses": [
+            {"code": "MATH 3215"},
+            {"code": "MATH 3670"},
+            {"code": "CEE 3770"},
+            {"code": "ISYE 3770"},
+            {"code": "ISYE 2027"},
+            {"code": "ISYE 3030"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "title": "Free Electives",
+      "section_hours": 5,
+      "notes": "Pass-fail allowed for Free Electives (maximum 6 credit hours of free electives may be taken pass-fail; with only 5 free elective hours the effective pass-fail cap is 5). Junior Design overage credits (from Options 1, 2, or 4) may be applied here.",
+      "requirements": [
+        {
+          "id": "free-electives-hours",
+          "type": "SELECT_HOURS",
+          "description": "Free elective coursework",
+          "hours": 5,
+          "category": "FREE_ELECTIVE"
+        }
+      ]
+    }
+  ],
+  "global_constraints": {
+    "notes": [
+      "Minimum grade of C required for all courses marked with footnote 1 (most CS courses in Field of Study, Major Requirements, and Concentration).",
+      "Pass-fail only allowed for Free Electives (max 6 credit hours pass-fail, effective cap 5 given pool size) and CS 1100. All other courses require a letter grade.",
+      "PSYC 1101 is strongly recommended before taking PSYC 2012 (required in Concentration), PSYC 2210, PSYC 2760, or PSYC 3040, as it serves as a prerequisite (footnote 5). It may count toward the 9 Social Sciences credit hours."
+    ]
+  }
+}

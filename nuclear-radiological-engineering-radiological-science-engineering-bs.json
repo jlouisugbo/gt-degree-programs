@@ -1,0 +1,458 @@
+{
+  "program_id": "nuclear-radiological-engineering-radiological-science-engineering-bs",
+  "program_name": "Bachelor of Science in Nuclear and Radiological Engineering - Radiological Science and Engineering",
+  "program_url": "https://catalog.gatech.edu/programs/nuclear-radiological-engineering-radiological-science-engineering-bs/",
+  "college": "College of Engineering",
+  "school": "School of Nuclear and Radiological Engineering",
+  "degree_type": "BS",
+  "total_hours": 126,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "COURSE",
+          "course": { "code": "CS 1371" }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552" },
+          "footnote_refs": ["1"]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "footnote_refs": ["2"],
+          "notes": ["Ethics Overlay course may be applied here (satisfying 3h of this requirement) or toward Social Sciences instead (footnote 2)."],
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "notes": "MATH 1553 (2h) is the TMS baseline; MATH 1554 (4h) or MATH 1564 (4h) may substitute (adding 2h to the degree total if taken). Minimum grade C required in all math courses (footnote 1).",
+      "requirements": [
+        {
+          "id": "phys-2211",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2211" }
+        },
+        {
+          "id": "phys-2212",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2212" }
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551" },
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "math-1553",
+          "type": "OR",
+          "name": "Linear Algebra",
+          "hours": 2,
+          "footnote_refs": ["1"],
+          "notes": ["MATH 1553 (2h) is the baseline. MATH 1554 (4h) or MATH 1564 (4h) may substitute, adding 2h to the degree total."],
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1553" } },
+            { "type": "COURSE", "course": { "code": "MATH 1554" } },
+            { "type": "COURSE", "course": { "code": "MATH 1564" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9,
+          "footnote_refs": ["2", "10"],
+          "notes": [
+            "Economics course (ECON 2100/2101/2105/2106) satisfies 3h of this requirement (footnote 10).",
+            "Ethics Overlay course may alternatively be applied here (satisfying 3h) instead of toward HUM (footnote 2)."
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "chem-1310",
+          "type": "OR",
+          "name": "General Chemistry",
+          "hours": 4,
+          "footnote_refs": ["4"],
+          "notes": ["CHEM 1211K may substitute for CHEM 1310. CHEM 1211K and CHEM 1212K are recommended for pre-health students."],
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 1310" } },
+            { "type": "COURSE", "course": { "code": "CHEM 1211K" } }
+          ]
+        },
+        {
+          "id": "math-2551",
+          "type": "COURSE",
+          "course": { "code": "MATH 2551" },
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "math-2552",
+          "type": "COURSE",
+          "course": { "code": "MATH 2552" },
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "mse-2001",
+          "type": "COURSE",
+          "course": { "code": "MSE 2001" }
+        },
+        {
+          "id": "nre-2120",
+          "type": "COURSE",
+          "course": { "code": "NRE 2120" }
+        }
+      ]
+    },
+
+    {
+      "section": "Major Requirements",
+      "section_hours": 21,
+      "notes": "Economics requirement (footnote 10) cross-fulfills 3h of Core IMPACTS Social Sciences — not counted in section_hours. Ethics requirement (footnote 2) cross-fulfills 3h of Core IMPACTS HUM or SS (student's choice) — not counted in section_hours. Ethics overlay course may be taken pass-fail; all other required courses must be taken for a letter grade. Minimum Major GPA of 2.0 (truncated) required to graduate; Major GPA includes all required NRE and ME courses plus concentration courses.",
+      "requirements": [
+        {
+          "id": "economics-req",
+          "type": "OR",
+          "name": "Economics Requirement",
+          "hours": 0,
+          "footnote_refs": ["10"],
+          "notes": [
+            "Cross-fulfills 3h of Core IMPACTS Social Sciences. Select one of ECON 2100, ECON 2101, ECON 2105, or ECON 2106. Not counted in section_hours.",
+            "Students may receive credit for only one of ECON 2100/2101/2105/2106, except ECON 2105 and ECON 2106 together may count for 6h (footnote 3)."
+          ],
+          "children": [
+            { "type": "COURSE", "course": { "code": "ECON 2100" } },
+            { "type": "COURSE", "course": { "code": "ECON 2101" } },
+            { "type": "COURSE", "course": { "code": "ECON 2105" } },
+            { "type": "COURSE", "course": { "code": "ECON 2106" } }
+          ]
+        },
+        {
+          "id": "ethics-req",
+          "type": "CATEGORY",
+          "category_code": "ETHICS",
+          "category_name": "Ethics Requirement",
+          "hours_required": 0,
+          "footnote_refs": ["2"],
+          "notes": [
+            "Cross-fulfills 3h of Core IMPACTS HUM or SS (student's choice). Not counted in section_hours.",
+            "Ethics overlay course is the only course in this program that may be taken pass-fail.",
+            "For full ethics course list see: https://catalog.gatech.edu/academics/undergraduate/core-curriculum/ethics/"
+          ]
+        },
+        {
+          "id": "nre-3026",
+          "type": "COURSE",
+          "course": { "code": "NRE 3026" }
+        },
+        {
+          "id": "nre-3112",
+          "type": "COURSE",
+          "course": { "code": "NRE 3112" }
+        },
+        {
+          "id": "nre-3208",
+          "type": "COURSE",
+          "course": { "code": "NRE 3208" }
+        },
+        {
+          "id": "nre-3301",
+          "type": "COURSE",
+          "course": { "code": "NRE 3301" }
+        },
+        {
+          "id": "nre-3316",
+          "type": "COURSE",
+          "course": { "code": "NRE 3316" }
+        },
+        {
+          "id": "nre-4350",
+          "type": "COURSE",
+          "course": { "code": "NRE 4350" }
+        },
+        {
+          "id": "nre-4351",
+          "type": "COURSE",
+          "course": { "code": "NRE 4351" }
+        }
+      ]
+    },
+
+    {
+      "section": "Non-NRE Requirements",
+      "section_hours": 15,
+      "requirements": [
+        {
+          "id": "coe-2001",
+          "type": "COURSE",
+          "course": { "code": "COE 2001" }
+        },
+        {
+          "id": "ece-3710",
+          "type": "COURSE",
+          "course": { "code": "ECE 3710" }
+        },
+        {
+          "id": "ece-3741",
+          "type": "COURSE",
+          "course": { "code": "ECE 3741" }
+        },
+        {
+          "id": "isye-3025",
+          "type": "COURSE",
+          "course": { "code": "ISYE 3025" }
+        },
+        {
+          "id": "me-3322",
+          "type": "COURSE",
+          "course": { "code": "ME 3322" }
+        },
+        {
+          "id": "me-3340",
+          "type": "COURSE",
+          "course": { "code": "ME 3340" }
+        },
+        {
+          "id": "prob-stats",
+          "type": "OR",
+          "name": "Probability and Statistics",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 3670" } },
+            { "type": "COURSE", "course": { "code": "ECE 3077" } },
+            { "type": "COURSE", "course": { "code": "ISYE 3770" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Radiological Science and Engineering Concentration",
+      "section_hours": 15,
+      "notes": "Students must satisfy either the Nuclear Engineering (NE) concentration or the Radiological Science and Engineering (RSE) concentration. Students may complete both using free or engineering electives (footnote 5). RSE concentration requires NRE 4328 plus two courses from the RSE pick-two pool.",
+      "requirements": [
+        {
+          "id": "nre-4328",
+          "type": "COURSE",
+          "course": { "code": "NRE 4328" },
+          "footnote_refs": ["5"]
+        },
+        {
+          "id": "rse-select-two",
+          "type": "SELECT_N",
+          "name": "RSE Concentration — select two",
+          "count": 2,
+          "hours": 6,
+          "footnote_refs": ["5"],
+          "notes": ["NRE 4803 must be the Special Topics: Nuclear Safeguards section."],
+          "options": [
+            { "type": "COURSE", "course": { "code": "NRE 4407" } },
+            { "type": "COURSE", "course": { "code": "NRE 4750" } },
+            { "type": "COURSE", "course": { "code": "NRE 4803" } }
+          ]
+        },
+        {
+          "id": "math-sci-elective",
+          "type": "SELECT_HOURS",
+          "name": "Math/Science Elective",
+          "hours_required": 3,
+          "footnote_refs": ["6"],
+          "notes": [
+            "Any Math or Science course at the 2000-level or higher.",
+            "Exception: the following 1000-level courses are also allowed: BIOS 1107/BIOS 1107L, BIOS 1108/BIOS 1108L, and CHEM 1212K.",
+            "Cannot duplicate any other material used to satisfy the BSNRE degree requirements."
+          ]
+        },
+        {
+          "id": "engineering-elective",
+          "type": "SELECT_HOURS",
+          "name": "Engineering Elective",
+          "hours_required": 3,
+          "footnote_refs": ["7"],
+          "notes": [
+            "Any College of Engineering course at the 2000-level or higher.",
+            "Excluded courses: ME 3141, ME 3700, ME 3720, ME 3743, ME 3744, ME 4741, ME 4742, ME 4753.",
+            "Also excludes project-type courses: VIP, and 2699, 2903, 4699, 4903 courses from any department.",
+            "Cannot duplicate any other material used to satisfy the BSNRE degree requirements."
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Free Electives",
+      "section_hours": 12,
+      "notes": "No pass-fail allowed for free electives (pass-fail is only permitted for the Ethics overlay course in Major Requirements).",
+      "requirements": [
+        {
+          "id": "free-elective-1000",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives (1000-level or higher)",
+          "hours_required": 3,
+          "pass_fail_allowed": false,
+          "footnote_refs": ["8"],
+          "notes": ["1000-level or higher. Cannot duplicate any other material used to satisfy the BSNRE degree requirements (footnote 8)."]
+        },
+        {
+          "id": "free-elective-2000",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives (2000-level or higher)",
+          "hours_required": 9,
+          "pass_fail_allowed": false,
+          "footnote_refs": ["9", "11"],
+          "notes": [
+            "2000-level or higher. At most 4h may be 1000-level via one of: BIOS 1107/BIOS 1107L, BIOS 1108/BIOS 1108L, or CHEM 1212K (footnote 9).",
+            "Maximum 6 credit hours of VIP courses (ECE 2811, 381X, 481X) or maximum 6 credit hours of undergraduate research and special problems (2699, 4699, 4903), not to exceed 9 credit hours from both groups combined toward degree requirements (footnote 11).",
+            "Cannot duplicate any other material used to satisfy the BSNRE degree requirements."
+          ]
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "pass_fail_sections": [],
+    "notes": [
+      "No pass-fail courses allowed except for the Ethics overlay requirement (which may be taken pass-fail).",
+      "Minimum Major GPA of 2.0 (truncated) required to graduate. Major GPA includes all required NRE and ME courses plus concentration courses. If a course is repeated, only the last grade is included.",
+      "Minimum grade C required in all required MATH courses (footnote 1).",
+      "Economics course (ECON 2100/2101/2105/2106) cross-fulfills 3h of Core IMPACTS Social Sciences (footnote 10).",
+      "Ethics overlay course cross-fulfills 3h of Core IMPACTS HUM or SS — student's choice (footnote 2).",
+      "Only ECON 2105 and ECON 2106 together may count as 6h; credit for only one of ECON 2100/2101/2105/2106 otherwise (footnote 3).",
+      "Students may complete both NE and RSE concentrations using free or engineering electives (footnote 5).",
+      "Math/Science Elective and Engineering Elective cannot duplicate any other BSNRE degree requirements."
+    ]
+  },
+
+  "conditional_rules": [
+    {
+      "id": "econ-fulfills-ss",
+      "description": "Economics requirement course (ECON 2100/2101/2105/2106) satisfies 3h of Core IMPACTS Social Sciences.",
+      "type": "CROSS_FULFILLMENT",
+      "source_section": "Major Requirements",
+      "source_requirement_id": "economics-req",
+      "target_section": "Core IMPACTS - Social Sciences",
+      "hours": 3
+    },
+    {
+      "id": "ethics-fulfills-hum-or-ss",
+      "description": "Ethics overlay course satisfies 3h of Core IMPACTS HUM or SS (student's choice).",
+      "type": "CROSS_FULFILLMENT_CHOICE",
+      "source_section": "Major Requirements",
+      "source_requirement_id": "ethics-req",
+      "target_sections": ["Core IMPACTS - Arts, Humanities, and Ethics", "Core IMPACTS - Social Sciences"],
+      "hours": 3
+    }
+  ],
+
+  "footnotes": {
+    "1": "Minimum grade C required.",
+    "2": "Ethics Overlay may satisfy Core IMPACTS Arts, Humanities & Ethics or Social Sciences and can be any course from the GT-approved list: http://www.catalog.gatech.edu/academics/undergraduate/core-curriculum/ethics/. The Ethics overlay course is the only course in the BSNRE program that may be taken pass-fail.",
+    "3": "Students can receive credit for only one of ECON 2100, ECON 2101, ECON 2105 and ECON 2106. The only exception is that students can receive 6 hours credit for both ECON 2105 and ECON 2106.",
+    "4": "CHEM 1211K can substitute for CHEM 1310. CHEM 1211K and CHEM 1212K are recommended for pre-health students.",
+    "5": "Students must satisfy requirements of either the Nuclear Engineering (NE) Concentration or the Radiological Science and Engineering (RSE) Concentration. NE Concentration requires ME 3345, NRE 4210, and NRE 4214. RSE Concentration requires NRE 4328 and two courses from: NRE 4750, NRE 4803 (Nuclear Safeguards), and NRE 4407. Students may complete both concentrations using free or engineering electives.",
+    "6": "Math/Science Elective: Any Math or Science course at the 2000-level or higher. Exception: BIOS 1107/BIOS 1107L, BIOS 1108/BIOS 1108L, and CHEM 1212K (1000-level) are also allowed. Cannot duplicate any other material used to satisfy BSNRE degree requirements.",
+    "7": "Engineering Elective: Any College of Engineering course at the 2000-level or higher, excluding ME 3141, ME 3700, ME 3720, ME 3743, ME 3744, ME 4741, ME 4742, and ME 4753. Also excludes project-type courses such as VIP, and 2699, 2903, 4699, 4903 courses. Cannot duplicate any other BSNRE degree requirement.",
+    "8": "Free Electives (1000-level+): Cannot duplicate any other material used to satisfy the BSNRE degree requirements.",
+    "9": "Free Electives (2000-level+): At least 9 hours must be at the 2000-level or above, with the exception that up to 4 hours may be satisfied with one of: BIOS 1107/BIOS 1107L, BIOS 1108/BIOS 1108L, or CHEM 1212K. Cannot duplicate any other BSNRE degree requirement.",
+    "10": "Engineering students must complete an Economics course: ECON 2100, ECON 2101, ECON 2105, or ECON 2106. The course will also satisfy 3 hours of Core IMPACTS Social Sciences.",
+    "11": "Students can use a maximum of 6 credit hours of VIP courses (ECE 2811, 381X, 481X) or a maximum of 6 credit hours of undergraduate research and special problems courses (2699, 4699, 4903 from any department), not to exceed 9 credit hours from both groups combined toward degree requirements. Note: catalog footnote references 'BSME degree' — this is a catalog typo and applies to the BSNRE degree."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/nuclear-radiological-engineering-radiological-science-engineering-bs/",
+    "catalog_notes": "First NRE program file. Total hours = 126. IP = CS 1371 (Computing for Engineers, not CS 1301). Ethics overlay unusually flexible: can satisfy HUM or SS (student's choice); is the only P/F-allowed course in the program. Cross-fulfillments: Economics → SS (3h); Ethics → HUM or SS (3h, choice). FoS = 18h (CHEM 1310=4 + MATH 2551=4 + MATH 2552=4 + MSE 2001=3 + NRE 2120=3). Major Req = 21h (7 NRE courses, 3h each). Non-NRE Req = 15h (COE 2001=2 + ECE 3710=2 + ECE 3741=1 + ISYE 3025=1 + ME 3322=3 + ME 3340=3 + Prob/Stats OR=3). RSE Concentration = 15h (NRE 4328=3 + select-two=6 + Math/Sci=3 + Eng Elective=3). FE = 12h (1000+=3 + 2000+=9). Footnote 11 contains catalog typo 'BSME' (should be BSNRE). Section sums: 2+3+4+3+6+6+12+9+18+21+15+15+12 = 126."
+  }
+}

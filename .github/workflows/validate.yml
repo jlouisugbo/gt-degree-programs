@@ -1,0 +1,61 @@
+name: Validate Programs
+
+on:
+  pull_request:
+    paths: ['**.json']
+  push:
+    branches: [main]
+    paths: ['**.json']
+
+jobs:
+  # ── PRs: dry-run validation only, no DB ──────────────────────────────────
+  validate:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install gtplanner backend
+        run: |
+          git clone --depth=1 https://github.com/jlouisugbo/gtplanner.git app
+          pip install -r app/backend/requirements.txt
+
+      - name: Validate changed program files
+        env:
+          BASE_REF: ${{ github.base_ref }}
+          SECRET_KEY: validate-only
+          DATABASE_URL: postgresql://u:p@localhost/db
+          SUPABASE_SERVICE_KEY: validate-only
+          DEBUG: 'True'
+        run: |
+          git fetch origin "$BASE_REF" --depth=1
+          mapfile -t changed < <(git diff --name-only "origin/$BASE_REF...HEAD" -- '*.json' | grep -v '^docs/')
+          if [ ${#changed[@]} -eq 0 ]; then
+            echo "No program JSON files changed."
+            exit 0
+          fi
+          failed=0
+          for f in "${changed[@]}"; do
+            echo "── Validating $f"
+            (cd app/backend && python manage.py import_degree_requirements "../../$f" --dry-run) || failed=1
+          done
+          exit $failed
+
+  # ── Merges to main: notify gtplanner to re-import ────────────────────────
+  dispatch:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger import in gtplanner
+        env:
+          GH_TOKEN: ${{ secrets.GTPLANNER_DISPATCH_TOKEN }}
+        run: |
+          gh api repos/jlouisugbo/gtplanner/dispatches \
+            --method POST \
+            -f event_type=degree-programs-updated

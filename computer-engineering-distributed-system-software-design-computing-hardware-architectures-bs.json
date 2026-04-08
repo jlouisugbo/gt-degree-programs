@@ -1,0 +1,301 @@
+{
+  "id": "computer-engineering-distributed-system-software-design-computing-hardware-architectures-bs",
+  "name": "Bachelor of Science in Computer Engineering",
+  "concentration": "Distributed System & Software Design and Computing Hardware & Emerging Architectures",
+  "total_hours": 129,
+  "max_hours_pass_fail": 13,
+  "sections": [
+    {
+      "id": "wellness",
+      "title": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 2,
+          "options": [
+            { "type": "COURSE", "code": "APPH 1040", "title": "Scientific Foundations of Health", "hours": 2 },
+            { "type": "COURSE", "code": "APPH 1050", "title": "The Science of Physical Activity and Health", "hours": 2 },
+            { "type": "COURSE", "code": "APPH 1060", "title": "Flourishing: Strategies for Well-being and Resilience", "hours": 2 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "title": "Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "type": "COURSE",
+          "code": "CS 1301",
+          "title": "Introduction to Computing",
+          "hours": 3,
+          "footnote_refs": ["2"],
+          "min_grade": "C"
+        }
+      ]
+    },
+    {
+      "id": "math-quantitative",
+      "title": "Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "type": "COURSE",
+          "code": "MATH 1552",
+          "title": "Integral Calculus",
+          "hours": 4,
+          "footnote_refs": ["2"],
+          "min_grade": "C"
+        }
+      ]
+    },
+    {
+      "id": "political-science",
+      "title": "Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "code": "HIST 2111", "title": "The United States to 1877", "hours": 3 },
+            { "type": "COURSE", "code": "HIST 2112", "title": "The United States since 1877", "hours": 3 },
+            { "type": "COURSE", "code": "INTA 1200", "title": "American Government in Comparative Perspective", "hours": 3 },
+            { "type": "COURSE", "code": "POL 1101", "title": "Government of the United States", "hours": 3 },
+            { "type": "COURSE", "code": "PUBP 3000", "title": "American Constitutional Issues", "hours": 3 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "humanities-ethics",
+      "title": "Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Any Humanities",
+          "hours": 6,
+          "footnote_refs": ["1"],
+          "notes": "Must include one Ethics course from the Ethics Catalog page. Ethics requirement is satisfied within these 6 hours."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "type": "COURSE", "code": "ENGL 1101", "title": "English Composition I", "hours": 3 },
+        { "type": "COURSE", "code": "ENGL 1102", "title": "English Composition II", "hours": 3 }
+      ]
+    },
+    {
+      "id": "tech-math-sci",
+      "title": "Technology, Mathematics, and Sciences",
+      "section_hours": 14,
+      "requirements": [
+        { "type": "COURSE", "code": "PHYS 2211", "title": "Principles of Physics I", "hours": 4, "footnote_refs": ["2"], "min_grade": "C" },
+        { "type": "COURSE", "code": "PHYS 2212", "title": "Principles of Physics II", "hours": 4, "footnote_refs": ["2"], "min_grade": "C" },
+        { "type": "COURSE", "code": "MATH 1551", "title": "Differential Calculus", "hours": 2, "footnote_refs": ["2"], "min_grade": "C" },
+        { "type": "COURSE", "code": "MATH 1554", "title": "Linear Algebra", "hours": 4, "footnote_refs": ["2"], "min_grade": "C" }
+      ]
+    },
+    {
+      "id": "social-sciences",
+      "title": "Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Any Social Sciences",
+          "hours": 9,
+          "notes": "3 hours satisfied by the Economics Requirement in Major Requirements (see footnote 9)."
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "title": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        { "type": "COURSE", "code": "CS 1331", "title": "Introduction to Object Oriented Programming", "hours": 3, "footnote_refs": ["2"], "min_grade": "C" },
+        { "type": "COURSE", "code": "CS 1332", "title": "Data Structures and Algorithms for Applications", "hours": 3, "footnote_refs": ["2"], "min_grade": "C" },
+        {
+          "type": "OR",
+          "hours": 3,
+          "footnote_refs": ["2"],
+          "min_grade": "C",
+          "options": [
+            { "type": "COURSE", "code": "CS 2050", "title": "Introduction to Discrete Mathematics for Computer Science", "hours": 3 },
+            { "type": "COURSE", "code": "CS 2051", "title": "Honors - Introduction to Discrete Mathematics for Computer Science", "hours": 3 }
+          ]
+        },
+        { "type": "COURSE", "code": "ECE 2020", "title": "Digital System Design", "hours": 3, "footnote_refs": ["2"], "min_grade": "C" },
+        { "type": "COURSE", "code": "MATH 2550", "title": "Introduction to Multivariable Calculus", "hours": 2, "footnote_refs": ["2"], "min_grade": "C" },
+        { "type": "COURSE", "code": "MATH 2552", "title": "Differential Equations", "hours": 4, "footnote_refs": ["2"], "min_grade": "C" }
+      ]
+    },
+    {
+      "id": "major-requirements",
+      "title": "Major Requirements",
+      "section_hours": 25,
+      "requirements": [
+        {
+          "type": "OR",
+          "id": "econ-requirement",
+          "title": "Economics Requirement",
+          "hours": 3,
+          "footnote_refs": ["9"],
+          "notes": "Satisfies 3 hours of the Social Sciences requirement.",
+          "options": [
+            { "type": "COURSE", "code": "ECON 2100", "title": "The Economic Way of Thinking", "hours": 3 },
+            { "type": "COURSE", "code": "ECON 2101", "title": "Markets and Society", "hours": 3 },
+            { "type": "COURSE", "code": "ECON 2105", "title": "Principles of Macroeconomics", "hours": 3 },
+            { "type": "COURSE", "code": "ECON 2106", "title": "Principles of Microeconomics", "hours": 3 }
+          ]
+        },
+        {
+          "type": "CATEGORY",
+          "title": "Ethics",
+          "hours": 0,
+          "footnote_refs": ["1"],
+          "notes": "One Ethics course required; satisfied within the Arts, Humanities, and Ethics section (6 hrs)."
+        },
+        {
+          "type": "SELECT_N",
+          "id": "prob-stats",
+          "title": "Probability and Statistics",
+          "count": 1,
+          "hours": 3,
+          "footnote_refs": ["4"],
+          "notes": "Must be taken on Letter/Grade basis.",
+          "options": [
+            { "type": "COURSE", "code": "CEE 3770", "title": "Probability and Statistics with Applications", "hours": 3 },
+            { "type": "COURSE", "code": "ISYE 3770", "title": "Statistics and Applications", "hours": 3 },
+            { "type": "COURSE", "code": "MATH 3670", "title": "Probability and Statistics with Applications", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 3077", "title": "Introduction to Probability and Statistics for ECE", "hours": 3 }
+          ]
+        },
+        {
+          "type": "OR",
+          "hours": 4,
+          "footnote_refs": ["2"],
+          "min_grade": "C",
+          "options": [
+            { "type": "COURSE", "code": "CHEM 1310", "title": "Principles of General Chemistry for Engineers", "hours": 4 },
+            { "type": "COURSE", "code": "CHEM 1211K", "title": "Chemical Principles I", "hours": 4 }
+          ]
+        },
+        { "type": "COURSE", "code": "ECE 1100", "title": "ECE Discovery Studio", "hours": 1 },
+        { "type": "COURSE", "code": "ECE 2031", "title": "Digital Design Laboratory", "hours": 2, "footnote_refs": ["2"], "min_grade": "C" },
+        { "type": "COURSE", "code": "ECE 2035", "title": "Programming for Hardware/Software Systems", "hours": 4, "footnote_refs": ["2"], "min_grade": "C" },
+        { "type": "COURSE", "code": "ECE 2040", "title": "Circuit Analysis", "hours": 3, "footnote_refs": ["2"], "min_grade": "C" },
+        { "type": "COURSE", "code": "ECE 3005", "title": "Professional and Technical Communications for ECE", "hours": 1 },
+        { "type": "COURSE", "code": "ECE 3058", "title": "Architecture, Systems, Concurrency, and Energy in Computation", "hours": 4, "footnote_refs": ["2"], "min_grade": "C" }
+      ]
+    },
+    {
+      "id": "distributed-system-software-design-thread",
+      "title": "Distributed System & Software Design Thread",
+      "section_hours": 12,
+      "footnote_refs": ["2", "6"],
+      "requirements": [
+        {
+          "type": "COURSE",
+          "code": "CS 3251",
+          "title": "Computer Networking I",
+          "hours": 3,
+          "footnote_refs": ["2", "6"],
+          "min_grade": "C"
+        },
+        {
+          "type": "SELECT_N",
+          "id": "dssd-advanced-software",
+          "title": "Advanced Software (select three)",
+          "count": 3,
+          "hours": 9,
+          "footnote_refs": ["2", "6"],
+          "min_grade": "C",
+          "notes": "CS 4220, ECE 4180, and ECE 4150 also appear in the Computing Hardware & Emerging Architectures thread's select-three pool. Per footnote 6, a course used here may not also be used to satisfy any requirement in the CHA thread.",
+          "options": [
+            { "type": "COURSE", "code": "CS 4220", "title": "Programming Embedded Systems", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4122", "title": "Advanced Programming Techniques for Engineering Applications", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4795", "title": "GPU Programming for Video Games", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4150", "title": "Cloud Computing", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4180", "title": "Embedded Systems Design", "hours": 3 },
+            { "type": "COURSE", "code": "CS 4605", "title": "Mobile and Ubiquitous Computing", "hours": 3 },
+            { "type": "COURSE", "code": "CS 3651", "title": "Prototyping Intelligent Devices", "hours": 3 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "computing-hardware-thread",
+      "title": "Computing Hardware & Emerging Architectures Thread",
+      "section_hours": 16,
+      "footnote_refs": ["2", "6"],
+      "requirements": [
+        { "type": "COURSE", "code": "ECE 3150", "title": "VLSI and Advanced Digital Design", "hours": 4, "footnote_refs": ["2"], "min_grade": "C" },
+        { "type": "COURSE", "code": "ECE 3030", "title": "Physical Foundations of Computer Engineering", "hours": 3, "footnote_refs": ["2"], "min_grade": "C" },
+        {
+          "type": "SELECT_N",
+          "id": "cha-select-three",
+          "title": "Select three of the following",
+          "count": 3,
+          "hours": 9,
+          "footnote_refs": ["2", "6"],
+          "min_grade": "C",
+          "notes": "CS 4220, ECE 4180, and ECE 4150 also appear in the DS&SD thread's Advanced Software select-three pool. Per footnote 6, a course used here may not also be used to satisfy any requirement in the DS&SD thread.",
+          "options": [
+            { "type": "COURSE", "code": "CS 4220", "title": "Programming Embedded Systems", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4180", "title": "Embedded Systems Design", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4181", "title": "Embedded Computing Systems", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4130", "title": "Advanced VLSI Systems", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4420", "title": "Digital Integrated Circuits", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4452", "title": "IC Fabrication", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4460", "title": "Introduction to Electronic Systems Packaging", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4100", "title": "Advanced Computer Architecture", "hours": 3 },
+            { "type": "COURSE", "code": "ECE 4150", "title": "Cloud Computing", "hours": 3 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "senior-design",
+      "title": "Culminating Senior Design",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Culminating Senior Design",
+          "hours": 3,
+          "footnote_refs": ["5"],
+          "notes": "May be satisfied by: (1) two-semester ECE Culminating Design I + II, or (2) approved single-semester capstone (requires ECE Design Fundamentals junior course, which counts as a free elective). VIP projects may qualify with restrictions."
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "title": "Free Electives",
+      "section_hours": 11,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Free Electives",
+          "hours": 11,
+          "footnote_refs": ["3", "7"],
+          "notes": "Excluded: HPS 1XXX, PHYS 2XXX (AP Credit), ECE 3710, ECE 3741, LMC 2661, LMC 2662, LMC 3661, LMC 3662, MATH 1113. Max 6 credit hours of Special Problems/research. Total free elective hours depend on thread choices and Senior Design option selected."
+        }
+      ]
+    }
+  ],
+  "conditional_rules": [
+    { "if_course": "ECON 2100", "then_fulfills": ["social-sciences"] },
+    { "if_course": "ECON 2101", "then_fulfills": ["social-sciences"] },
+    { "if_course": "ECON 2105", "then_fulfills": ["social-sciences"] },
+    { "if_course": "ECON 2106", "then_fulfills": ["social-sciences"] }
+  ]
+}

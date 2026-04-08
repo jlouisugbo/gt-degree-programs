@@ -1,0 +1,434 @@
+{
+  "program_id": "biochemistry-business-option-bs",
+  "program_name": "Bachelor of Science in Biochemistry - Business Option",
+  "program_url": "https://catalog.gatech.edu/programs/biochemistry-business-option-bs/",
+  "college": "College of Sciences",
+  "school": "School of Chemistry and Biochemistry",
+  "degree_type": "BS",
+  "total_hours": 122,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "OR",
+          "name": "Institutional Priority",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 1301" } },
+            { "type": "COURSE", "course": { "code": "CS 1315" } },
+            { "type": "COURSE", "course": { "code": "CS 1371" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552" }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "lab-science",
+          "type": "SELECT_HOURS",
+          "name": "Lab Sciences",
+          "hours_required": 8,
+          "notes": ["CHEM 1211K and PHYS 2211 are strongly recommended — both are prerequisites for required program courses"],
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551" }
+        },
+        {
+          "id": "linear-algebra",
+          "type": "OR",
+          "name": "Linear Algebra",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1553" } },
+            { "type": "COURSE", "course": { "code": "MATH 1554" } },
+            { "type": "COURSE", "course": { "code": "MATH 1564" } }
+          ],
+          "footnote_refs": ["3"]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "phys-2212",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2212" }
+        },
+        {
+          "id": "chem-1212k",
+          "type": "COURSE",
+          "course": { "code": "CHEM 1212K" }
+        },
+        {
+          "id": "chem-2380",
+          "type": "COURSE",
+          "course": { "code": "CHEM 2380" }
+        },
+        {
+          "id": "math-2551",
+          "type": "COURSE",
+          "course": { "code": "MATH 2551" }
+        },
+        {
+          "id": "bios-1107",
+          "type": "AND",
+          "children": [
+            { "type": "COURSE", "course": { "code": "BIOS 1107" } },
+            { "type": "COURSE", "course": { "code": "BIOS 1107L" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Major Requirements",
+      "section_hours": 37,
+      "requirements": [
+        {
+          "id": "quant-analysis",
+          "type": "OR",
+          "name": "Quantitative Chemical Analysis",
+          "hours": 4,
+          "children": [
+            {
+              "type": "AND",
+              "children": [
+                { "type": "COURSE", "course": { "code": "CHEM 2216" } },
+                { "type": "COURSE", "course": { "code": "CHEM 2216L" } }
+              ]
+            },
+            { "type": "COURSE", "course": { "code": "CHEM 2214" } }
+          ]
+        },
+        {
+          "id": "chem-2311",
+          "type": "COURSE",
+          "course": { "code": "CHEM 2311" }
+        },
+        {
+          "id": "organic-chem-2",
+          "type": "OR",
+          "name": "Organic Chemistry II",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 2312" } },
+            { "type": "COURSE", "course": { "code": "CHEM 2313" } }
+          ]
+        },
+        {
+          "id": "analytical-chem",
+          "type": "OR",
+          "name": "Analytical Chemistry",
+          "hours": 5,
+          "children": [
+            {
+              "type": "AND",
+              "children": [
+                { "type": "COURSE", "course": { "code": "CHEM 3216" } },
+                { "type": "COURSE", "course": { "code": "CHEM 3216L" } }
+              ]
+            },
+            { "type": "COURSE", "course": { "code": "CHEM 3211" } }
+          ]
+        },
+        {
+          "id": "chem-3371",
+          "type": "COURSE",
+          "course": { "code": "CHEM 3371" }
+        },
+        {
+          "id": "chem-3411",
+          "type": "COURSE",
+          "course": { "code": "CHEM 3411" }
+        },
+        {
+          "id": "biochem-1",
+          "type": "OR",
+          "name": "Biochemistry I",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 4511" } },
+            { "type": "COURSE", "course": { "code": "CHEM 3521" } }
+          ]
+        },
+        {
+          "id": "biochem-2",
+          "type": "OR",
+          "name": "Biochemistry II",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 4512" } },
+            { "type": "COURSE", "course": { "code": "CHEM 3522" } }
+          ]
+        },
+        {
+          "id": "chem-4521",
+          "type": "COURSE",
+          "course": { "code": "CHEM 4521" }
+        },
+        {
+          "id": "chem-4581",
+          "type": "COURSE",
+          "course": { "code": "CHEM 4581" }
+        },
+        {
+          "id": "chem-4582",
+          "type": "COURSE",
+          "course": { "code": "CHEM 4582" }
+        },
+        {
+          "id": "chem-4601",
+          "type": "COURSE",
+          "course": { "code": "CHEM 4601" }
+        }
+      ]
+    },
+
+    {
+      "section": "Biology Electives",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "bios-2600",
+          "type": "COURSE",
+          "course": { "code": "BIOS 2600" }
+        },
+        {
+          "id": "bios-3450",
+          "type": "COURSE",
+          "course": { "code": "BIOS 3450" }
+        },
+        {
+          "id": "bio-elective",
+          "type": "SELECT_N",
+          "name": "Biology Elective",
+          "count": 1,
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "course": { "code": "BIOS 3380" } },
+            { "type": "COURSE", "course": { "code": "BIOS 3450" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4015" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4340" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4400" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4401" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4418" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4464" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4570" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4607" } },
+            { "type": "COURSE", "course": { "code": "CHEM 4765" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Business Option",
+      "section_hours": 15,
+      "requirements": [
+        {
+          "id": "econ-2106",
+          "type": "COURSE",
+          "course": { "code": "ECON 2106" },
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "accounting",
+          "type": "OR",
+          "name": "Accounting",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "ACCT 2101" } },
+            { "type": "COURSE", "course": { "code": "MGT 3000" } }
+          ]
+        },
+        {
+          "id": "management",
+          "type": "OR",
+          "name": "Organizational Behavior or Management",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MGT 3101" } },
+            { "type": "COURSE", "course": { "code": "MGT 3150" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2220" } }
+          ]
+        },
+        {
+          "id": "business-electives",
+          "type": "SELECT_N",
+          "name": "Business Electives",
+          "count": 2,
+          "hours": 6,
+          "options": [
+            { "type": "COURSE", "course": { "code": "MGT 3062" } },
+            { "type": "COURSE", "course": { "code": "MGT 3078" } },
+            { "type": "COURSE", "course": { "code": "MGT 3300" } },
+            { "type": "COURSE", "course": { "code": "MGT 3660" } },
+            { "type": "COURSE", "course": { "code": "MGT 4015" } },
+            { "type": "COURSE", "course": { "code": "MGT 4026" } },
+            { "type": "COURSE", "course": { "code": "MGT 4030" } },
+            { "type": "COURSE", "course": { "code": "MGT 4190" } },
+            { "type": "COURSE", "course": { "code": "MGT 4191" } },
+            { "type": "COURSE", "course": { "code": "MGT 4192" } },
+            { "type": "COURSE", "course": { "code": "MGT 4193" } },
+            { "type": "COURSE", "course": { "code": "MGT 4194" } },
+            { "type": "COURSE", "course": { "code": "MGT 4303" } },
+            { "type": "COURSE", "course": { "code": "MGT 4304" } },
+            { "type": "COURSE", "course": { "code": "MGT 4307" } },
+            { "type": "COURSE", "course": { "code": "MGT 4335" } },
+            { "type": "COURSE", "course": { "code": "MGT 4610" } },
+            { "type": "COURSE", "course": { "code": "MGT 4670" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Free Electives",
+      "section_hours": 1,
+      "requirements": [
+        {
+          "id": "free-electives",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives",
+          "hours_required": 1,
+          "pass_fail_allowed": true,
+          "options": [],
+          "constraints": {
+            "notes": "VIP courses may only be used as free electives. Max 12 credit hours of CHEM 4699 on letter-grade basis. Up to 6 hours of CHEM 2699 on letter-grade basis permitted."
+          },
+          "footnote_refs": ["4", "5", "6"]
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "max_hours_pass_fail": 1,
+    "excluded_courses": []
+  },
+
+  "conditional_rules": [
+    {
+      "if_completed": { "code": "ECON 2106" },
+      "then_fulfills": ["social-sciences"],
+      "description": "ECON 2106 satisfies 3 credit hours of Core IMPACTS Social Sciences and fulfills the ECON requirement for the Business Option."
+    }
+  ],
+
+  "footnotes": {
+    "1": "Students are highly encouraged to complete CHEM 1211K and PHYS 2211 for Core IMPACTS Area T. These courses are pre-requisites for other courses in the program.",
+    "2": "ECON 2106 will satisfy 3 credit hours of Social Sciences and the ECON requirement for the Business Option.",
+    "3": "MATH 1554 or MATH 1564 may be used in place of MATH 1553.",
+    "4": "VIP courses may be used only as free electives.",
+    "5": "A maximum of twelve credit hours of CHEM 4699 taken on a letter-grade basis are permitted for the degree program. Up to six hours of CHEM 2699 taken on a letter-grade basis may be used as free electives.",
+    "6": "Courses taken as pass-fail may only be used in free electives."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/biochemistry-business-option-bs/"
+  }
+}

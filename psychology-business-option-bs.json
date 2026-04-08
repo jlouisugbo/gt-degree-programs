@@ -1,0 +1,424 @@
+{
+  "program_id": "psychology-business-option-bs",
+  "program_name": "Bachelor of Science in Psychology - Business Option",
+  "program_url": "https://catalog.gatech.edu/programs/psychology-business-option-bs/",
+  "college": "College of Sciences",
+  "school": "School of Psychology",
+  "degree_type": "BS",
+  "total_hours": 122,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "OR",
+          "name": "Institutional Priority",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 1301" } },
+            { "type": "COURSE", "course": { "code": "CS 1315" } },
+            { "type": "COURSE", "course": { "code": "CS 1371" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "OR",
+          "name": "Integral Calculus",
+          "hours": 4,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1552" } },
+            { "type": "COURSE", "course": { "code": "MATH 1555" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "lab-science",
+          "type": "SELECT_HOURS",
+          "name": "Lab Science",
+          "hours_required": 8,
+          "options": [],
+          "constraints": "Any GT Core IMPACTS Lab Science courses totaling 8 credit hours (typically two 4-credit lecture+lab sequences)."
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551" }
+        },
+        {
+          "id": "math-1553",
+          "type": "OR",
+          "name": "Linear Algebra",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1553" } },
+            { "type": "COURSE", "course": { "code": "MATH 1554" } },
+            { "type": "COURSE", "course": { "code": "MATH 1564" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9,
+          "notes": [
+            "ECON 2106 (required for the Business Option) satisfies 3 of these 9 hours. See footnote 5."
+          ],
+          "footnote_refs": ["5"]
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "bios-1107",
+          "type": "AND",
+          "name": "Biological Principles (Lecture + Lab)",
+          "hours": 4,
+          "children": [
+            { "type": "COURSE", "course": { "code": "BIOS 1107" } },
+            { "type": "COURSE", "course": { "code": "BIOS 1107L" } }
+          ]
+        },
+        {
+          "id": "bios-1108",
+          "type": "AND",
+          "name": "Organismal Biology (Lecture + Lab)",
+          "hours": 4,
+          "children": [
+            { "type": "COURSE", "course": { "code": "BIOS 1108" } },
+            { "type": "COURSE", "course": { "code": "BIOS 1108L" } }
+          ]
+        },
+        {
+          "id": "psyc-1101",
+          "type": "COURSE",
+          "course": { "code": "PSYC 1101" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "psyc-2020",
+          "type": "COURSE",
+          "course": { "code": "PSYC 2020" },
+          "min_grade": "C",
+          "footnote_refs": ["2"]
+        },
+        {
+          "id": "psyc-fos-elective",
+          "type": "OR",
+          "name": "Psychology Field of Study Elective",
+          "hours": 3,
+          "min_grade": "C",
+          "footnote_refs": ["2"],
+          "children": [
+            { "type": "COURSE", "course": { "code": "PSYC 2103" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2210" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2230" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2240" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Major Requirements",
+      "section_hours": 16,
+      "notes": "At least 21 hours of 3000/4000-level psychology courses must be completed across Major Requirements and PSYC Electives combined.",
+      "requirements": [
+        {
+          "id": "psyc-2015",
+          "type": "COURSE",
+          "course": { "code": "PSYC 2015" }
+        },
+        {
+          "id": "psyc-advanced-core",
+          "type": "SELECT_N",
+          "name": "Advanced Psychology Core",
+          "count": 2,
+          "hours": 8,
+          "min_grade": "C",
+          "footnote_refs": ["2", "3"],
+          "options": [
+            { "type": "COURSE", "course": { "code": "PSYC 4011" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4020" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4025" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4041" } }
+          ]
+        },
+        {
+          "id": "psyc-capstone",
+          "type": "OR",
+          "name": "Psychology Capstone",
+          "hours": 4,
+          "footnote_refs": ["3"],
+          "children": [
+            { "type": "COURSE", "course": { "code": "PSYC 4031" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4601" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "PSYC Electives",
+      "section_hours": 15,
+      "requirements": [
+        {
+          "id": "psyc-electives",
+          "type": "SELECT_HOURS",
+          "name": "Psychology Electives",
+          "hours_required": 15,
+          "min_grade": "C",
+          "footnote_refs": ["1", "2", "4"],
+          "notes": [
+            "PSYC 2220 may count here OR toward the Business Option (MGT 3101/PSYC 2220 requirement), but not both.",
+            "PSYC 2103, PSYC 2210, PSYC 2230, and PSYC 2240 also appear in Field of Study; a course used to satisfy the Field of Study requirement may not also count here.",
+            "PSYC 4011, PSYC 4020, PSYC 4025, and PSYC 4041 may count here only to the extent not already used for the Major Requirements Advanced Psychology Core."
+          ],
+          "options": [
+            { "type": "COURSE", "course": { "code": "PSYC 2005" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2103" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2130" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2210" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2230" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2240" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2270" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2280" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2695" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2699" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2760" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2803" } },
+            { "type": "COURSE", "course": { "code": "PSYC 3000" } },
+            { "type": "COURSE", "course": { "code": "PSYC 3005" } },
+            { "type": "COURSE", "course": { "code": "PSYC 3009" } },
+            { "type": "COURSE", "course": { "code": "PSYC 3031" } },
+            { "type": "COURSE", "course": { "code": "PSYC 3100" } },
+            { "type": "COURSE", "course": { "code": "PSYC 3750" } },
+            { "type": "COURSE", "course": { "code": "PSYC 3790" } },
+            { "type": "COURSE", "course": { "code": "PSYC 3803" } },
+            { "type": "COURSE", "course": { "code": "PSYC 3873" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4010" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4011" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4020" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4025" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4041" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4050" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4090" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4100" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4200" } }
+          ],
+          "constraints": {
+            "max_hours_internship_research": 6,
+            "notes": "Maximum of 6 credit hours from PSYC 2695, PSYC 2699, PSYC 4695, and PSYC 4699 combined may count toward PSYC Electives. A maximum of 12 credit hours across these courses may count toward the BSPSYC degree in total (additional beyond 6 may count toward Free Electives)."
+          }
+        }
+      ]
+    },
+
+    {
+      "section": "Business Option",
+      "section_hours": 15,
+      "requirements": [
+        {
+          "id": "econ-2106",
+          "type": "COURSE",
+          "course": { "code": "ECON 2106" },
+          "footnote_refs": ["5"]
+        },
+        {
+          "id": "accounting",
+          "type": "OR",
+          "name": "Accounting",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "ACCT 2101" } },
+            { "type": "COURSE", "course": { "code": "MGT 3000" } }
+          ]
+        },
+        {
+          "id": "org-behavior",
+          "type": "OR",
+          "name": "Organizational Behavior",
+          "hours": 3,
+          "footnote_refs": ["4"],
+          "notes": ["PSYC 2220 may satisfy this requirement OR count as a PSYC Elective, but not both."],
+          "children": [
+            { "type": "COURSE", "course": { "code": "MGT 3101" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2220" } }
+          ]
+        },
+        {
+          "id": "business-electives",
+          "type": "SELECT_N",
+          "name": "Business Electives",
+          "count": 2,
+          "hours": 6,
+          "options": [
+            { "type": "COURSE", "course": { "code": "MGT 3062" } },
+            { "type": "COURSE", "course": { "code": "MGT 3078" } },
+            { "type": "COURSE", "course": { "code": "MGT 3300" } },
+            { "type": "COURSE", "course": { "code": "MGT 3660" } },
+            { "type": "COURSE", "course": { "code": "MGT 4015" } },
+            { "type": "COURSE", "course": { "code": "MGT 4026" } },
+            { "type": "COURSE", "course": { "code": "MGT 4030" } },
+            { "type": "COURSE", "course": { "code": "MGT 4190" } },
+            { "type": "COURSE", "course": { "code": "MGT 4191" } },
+            { "type": "COURSE", "course": { "code": "MGT 4192" } },
+            { "type": "COURSE", "course": { "code": "MGT 4193" } },
+            { "type": "COURSE", "course": { "code": "MGT 4194" } },
+            { "type": "COURSE", "course": { "code": "MGT 4303" } },
+            { "type": "COURSE", "course": { "code": "MGT 4304" } },
+            { "type": "COURSE", "course": { "code": "MGT 4307" } },
+            { "type": "COURSE", "course": { "code": "MGT 4335" } },
+            { "type": "COURSE", "course": { "code": "MGT 4610" } },
+            { "type": "COURSE", "course": { "code": "MGT 4670" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Free Electives",
+      "section_hours": 16,
+      "requirements": [
+        {
+          "id": "free-electives",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives",
+          "hours_required": 16,
+          "pass_fail_allowed": true,
+          "options": [],
+          "notes": [
+            "Pass-fail grading is only allowed for Free Electives.",
+            "Additional PSYC internship/research hours beyond 6 (from PSYC 2695, 2699, 4695, 4699) that do not count toward PSYC Electives may count here, up to the 12-hour combined cap."
+          ]
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "excluded_courses": [],
+    "notes": [
+      "At least 39 credit hours of upper division (3000/4000-level) coursework required for the degree.",
+      "At least 21 credit hours of 3000/4000-level psychology courses required across Major Requirements and PSYC Electives combined.",
+      "Pass-fail grading is only allowed for Free Electives.",
+      "Maximum of 6 credit hours from PSYC 2695, PSYC 2699, PSYC 4695, PSYC 4699 may count toward PSYC Electives. Maximum of 12 credit hours across these courses may count toward the BSPSYC degree.",
+      "PSYC 2220 may satisfy the Business Option Organizational Behavior requirement OR count as a PSYC Elective, but not both.",
+      "ECON 2106 (required for Business Option) also satisfies 3 hours of Core IMPACTS Social Sciences."
+    ]
+  },
+
+  "conditional_rules": [
+    {
+      "if_completed": { "code": "ECON 2106" },
+      "then_fulfills": ["social-sciences"],
+      "description": "ECON 2106 (required for the Business Option) also satisfies 3 hours of Core IMPACTS Social Science."
+    }
+  ],
+
+  "footnotes": {
+    "1": "Maximum of six credit hours of PSYC 2695, PSYC 2699, PSYC 4695, and PSYC 4699 may count toward PSYC Electives; additional credit hours from these courses may count toward Free Electives. A maximum of 12 credit hours across all four of these courses may count toward the BSPSYC degree.",
+    "2": "Minimum grade of C required.",
+    "3": "If the two chosen Advanced Psychology Core courses account for fewer than 8 credits, the remaining credits may be satisfied by PSYC Electives.",
+    "4": "PSYC 2220 (Industrial/Organizational Psychology) can be used to satisfy either the Business Option Organizational Behavior requirement or the PSYC Electives requirement, but cannot be used to fulfill both.",
+    "5": "ECON 2106 is required for the Business Option. This course will also satisfy 3 hours of Core IMPACTS Social Science requirements."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/psychology-business-option-bs/",
+    "catalog_notes": "College of Sciences, School of Psychology. Total = 122h. section_hours sum = 125 (3h overcounted due to ECON 2106 double-fulfilling SS — consistent with biology-business-option-bs pattern). Field of Study = 18h (BIOS 1107+L AND BIOS 1108+L + PSYC 1101 + PSYC 2020 + choose-one PSYC). Major Requirements = 16h (PSYC 2015 + SELECT_N 2-of-4 upper PSYC + capstone OR). PSYC Electives = 15h. Business Option = 15h (ECON 2106 + ACCT/MGT + MGT/PSYC OR + SELECT_N 2-of-MGT). Free Electives = 16h (P/F allowed). TMS uses open lab-science SELECT_HOURS (no specific courses prescribed). PSYC 2220 dual-use constraint across Business Option and PSYC Electives."
+  }
+}

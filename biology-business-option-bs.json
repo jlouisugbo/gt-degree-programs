@@ -1,0 +1,455 @@
+{
+  "program_id": "biology-business-option-bs",
+  "program_name": "Bachelor of Science in Biology - Business Option",
+  "program_url": "https://catalog.gatech.edu/programs/biology-business-option-bs/",
+  "college": "College of Sciences",
+  "school": "School of Biological Sciences",
+  "degree_type": "BS",
+  "total_hours": 122,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "OR",
+          "name": "Institutional Priority",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 1301" } },
+            { "type": "COURSE", "course": { "code": "CS 1315" } },
+            { "type": "COURSE", "course": { "code": "CS 1371" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552" }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "tech-math-sci",
+          "type": "AND",
+          "footnote_refs": ["5"],
+          "notes": [
+            "PHYS 2211 and PHYS 2212 are also Biology degree requirements. Highly recommended to complete them here as the Lab Sciences component. If taken elsewhere, they still count toward the degree but may apply to Free Electives."
+          ],
+          "children": [
+            { "type": "COURSE", "course": { "code": "PHYS 2211" } },
+            { "type": "COURSE", "course": { "code": "PHYS 2212" } },
+            { "type": "COURSE", "course": { "code": "MATH 1551" } },
+            { "type": "COURSE", "course": { "code": "MATH 1553" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9,
+          "notes": [
+            "ECON 2106 (required for the Business Option) satisfies 3 of these 9 hours. See footnote 6."
+          ],
+          "footnote_refs": ["6"]
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "bio-principles-1",
+          "type": "OR",
+          "name": "Biological Principles I",
+          "hours": 4,
+          "children": [
+            {
+              "type": "AND",
+              "children": [
+                { "type": "COURSE", "course": { "code": "BIOS 1207" } },
+                { "type": "COURSE", "course": { "code": "BIOS 1207L" } }
+              ]
+            },
+            {
+              "type": "AND",
+              "children": [
+                { "type": "COURSE", "course": { "code": "BIOS 1107" } },
+                { "type": "COURSE", "course": { "code": "BIOS 1107L" } }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-1211k",
+          "type": "COURSE",
+          "course": { "code": "CHEM 1211K" }
+        },
+        {
+          "id": "chem-1212k",
+          "type": "COURSE",
+          "course": { "code": "CHEM 1212K" }
+        },
+        {
+          "id": "chem-2311",
+          "type": "COURSE",
+          "course": { "code": "CHEM 2311" }
+        },
+        {
+          "id": "organic-chem-2",
+          "type": "OR",
+          "name": "Organic Chemistry II",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 2312" } },
+            { "type": "COURSE", "course": { "code": "CHEM 2313" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Major Requirements",
+      "section_hours": 22,
+      "requirements": [
+        {
+          "id": "organismal-biology",
+          "type": "OR",
+          "name": "Organismal Biology",
+          "hours": 4,
+          "children": [
+            {
+              "type": "AND",
+              "children": [
+                { "type": "COURSE", "course": { "code": "BIOS 1208" } },
+                { "type": "COURSE", "course": { "code": "BIOS 1208L" } }
+              ]
+            },
+            {
+              "type": "AND",
+              "children": [
+                { "type": "COURSE", "course": { "code": "BIOS 1108" } },
+                { "type": "COURSE", "course": { "code": "BIOS 1108L" } }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ecology",
+          "type": "OR",
+          "name": "Ecology",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "BIOS 2300" } },
+            { "type": "COURSE", "course": { "code": "BIOS 2310" } }
+          ]
+        },
+        {
+          "id": "bios-3450",
+          "type": "COURSE",
+          "course": { "code": "BIOS 3450" }
+        },
+        {
+          "id": "genetics",
+          "type": "OR",
+          "name": "Genetics",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "BIOS 2600" } },
+            { "type": "COURSE", "course": { "code": "BIOS 2610" } }
+          ]
+        },
+        {
+          "id": "bio-labs",
+          "type": "SELECT_N",
+          "name": "Biology Lab 1",
+          "count": 2,
+          "hours": 2,
+          "footnote_refs": ["1"],
+          "notes": [
+            "Complete 2 of the 3 lab categories. Each lab should be taken concurrently with its associated lecture. If all 3 are taken, the 3000-level lab (BIOS 3451) may count toward Biology Electives instead."
+          ],
+          "options": [
+            {
+              "type": "OR",
+              "name": "Ecology Lab",
+              "children": [
+                { "type": "COURSE", "course": { "code": "BIOS 2301" } },
+                { "type": "COURSE", "course": { "code": "BIOS 2311" } }
+              ]
+            },
+            {
+              "type": "OR",
+              "name": "Genetics Lab",
+              "children": [
+                { "type": "COURSE", "course": { "code": "BIOS 2601" } },
+                { "type": "COURSE", "course": { "code": "BIOS 2611" } }
+              ]
+            },
+            { "type": "COURSE", "course": { "code": "BIOS 3451" } }
+          ]
+        },
+        {
+          "id": "bios-3600",
+          "type": "COURSE",
+          "course": { "code": "BIOS 3600" }
+        },
+        {
+          "id": "bios-4460",
+          "type": "COURSE",
+          "course": { "code": "BIOS 4460" }
+        },
+        {
+          "id": "bio-research",
+          "type": "OR",
+          "name": "Biology Research",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "BIOS 4590" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4690" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Non-Biology Courses",
+      "section_hours": 5,
+      "requirements": [
+        {
+          "id": "chem-2380",
+          "type": "OR",
+          "name": "Synthesis Laboratory I",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 2380" } },
+            { "type": "COURSE", "course": { "code": "CHEM 2380U" } }
+          ]
+        },
+        {
+          "id": "quant-bio",
+          "type": "SELECT_N",
+          "name": "Quantitative/Computational Biology",
+          "count": 1,
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "course": { "code": "BIOS 3400" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4150" } },
+            { "type": "COURSE", "course": { "code": "BIOS 4401" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Biology Electives",
+      "section_hours": 15,
+      "requirements": [
+        {
+          "id": "bio-electives",
+          "type": "SELECT_HOURS",
+          "name": "Biology Electives",
+          "hours_required": 15,
+          "footnote_refs": ["2"],
+          "constraints": "12 credit hours must be 3000-level or higher BIOS-prefix courses (depth, excluding BIOS 4694–4699). Remaining 3 credit hours may come from additional BIOS 3000+ courses, BIOS experiential learning courses, or approved 3000+ level courses in BMED, CHEM, EAS, NEUR, MATH, PHYS, or PSYC (with exclusions — see footnote 2).",
+          "options": []
+        }
+      ]
+    },
+
+    {
+      "section": "Business Option",
+      "section_hours": 15,
+      "requirements": [
+        {
+          "id": "econ-2106",
+          "type": "COURSE",
+          "course": { "code": "ECON 2106" },
+          "footnote_refs": ["6"]
+        },
+        {
+          "id": "accounting",
+          "type": "OR",
+          "name": "Accounting",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "ACCT 2101" } },
+            { "type": "COURSE", "course": { "code": "MGT 3000" } }
+          ]
+        },
+        {
+          "id": "business-core",
+          "type": "SELECT_N",
+          "name": "Business Core",
+          "count": 1,
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "course": { "code": "MGT 3101" } },
+            { "type": "COURSE", "course": { "code": "MGT 3150" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2220" } }
+          ]
+        },
+        {
+          "id": "business-electives",
+          "type": "SELECT_N",
+          "name": "Business Electives",
+          "count": 2,
+          "hours": 6,
+          "options": [
+            { "type": "COURSE", "course": { "code": "MGT 3062" } },
+            { "type": "COURSE", "course": { "code": "MGT 3078" } },
+            { "type": "COURSE", "course": { "code": "MGT 3300" } },
+            { "type": "COURSE", "course": { "code": "MGT 3660" } },
+            { "type": "COURSE", "course": { "code": "MGT 4015" } },
+            { "type": "COURSE", "course": { "code": "MGT 4026" } },
+            { "type": "COURSE", "course": { "code": "MGT 4029" } },
+            { "type": "COURSE", "course": { "code": "MGT 4030" } },
+            { "type": "COURSE", "course": { "code": "MGT 4190" } },
+            { "type": "COURSE", "course": { "code": "MGT 4191" } },
+            { "type": "COURSE", "course": { "code": "MGT 4192" } },
+            { "type": "COURSE", "course": { "code": "MGT 4193" } },
+            { "type": "COURSE", "course": { "code": "MGT 4194" } },
+            { "type": "COURSE", "course": { "code": "MGT 4303" } },
+            { "type": "COURSE", "course": { "code": "MGT 4304" } },
+            { "type": "COURSE", "course": { "code": "MGT 4307" } },
+            { "type": "COURSE", "course": { "code": "MGT 4335" } },
+            { "type": "COURSE", "course": { "code": "MGT 4610" } },
+            { "type": "COURSE", "course": { "code": "MGT 4670" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Free Electives",
+      "section_hours": 5,
+      "requirements": [
+        {
+          "id": "free-electives",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives",
+          "hours_required": 5,
+          "pass_fail_allowed": true,
+          "options": [],
+          "footnote_refs": ["3", "4"],
+          "constraints": {
+            "notes": "CETL 2000 may apply toward free electives. Pass-fail grading allowed per Institute Rules."
+          }
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "excluded_courses": []
+  },
+
+  "conditional_rules": [
+    {
+      "if_completed": { "code": "ECON 2106" },
+      "then_fulfills": ["social-sciences"],
+      "description": "ECON 2106 (required for the Business Option) also satisfies 3 hours of Core IMPACTS Social Science."
+    }
+  ],
+
+  "footnotes": {
+    "1": "Students must complete two of the three lab categories: (1) Ecology or Problem-based Ecology lab — BIOS 2301 or BIOS 2311; (2) Genetics or Integrative Genetics lab — BIOS 2601 or BIOS 2611; (3) Cell and Molecular Biology lab — BIOS 3451. Each lab should be taken concurrently with its associated lecture when possible. If all three lab courses are taken, the 3000-level lab (BIOS 3451) may count toward Biology Electives instead of the Core Lab requirement.",
+    "2": "Biology electives (15 credit hours for Business Option) are defined as follows: 12 depth credit hours must be 3000-level or higher BIOS-prefix courses, excluding BIOS 4694–BIOS 4699 (BIOS courses cross-listed with other departments count). The remaining 3 breadth credit hours may come from other BIOS 3000+ courses, BIOS experiential learning courses (BIOS 4695, BIOS 4697, BIOS 4699, and VIP courses with a Biological Sciences instructor), or approved courses in other departments at 3000-level or higher: BMED, CHEM, EAS, NEUR, MATH, PHYS, PSYC — excluding BMED 4699, BMED 4900–4903, CHEM 4601, CHEM 4695, CHEM 4699, CHEM 4901–4903, EAS 4651, EAS 4699, EAS 4900, MATH 4080, MATH 4090, MATH 4695, MATH 4699, MATH 4999, NEUR 4697, NEUR 4699, NEUR 4901, PHYS 4601, PHYS 4602, PHYS 4699, PSYC 4600, PSYC 4601, PSYC 4695, PSYC 4697, PSYC 4699, PSYC 4900–4910. All non-BIOS experiential learning courses are excluded from breadth electives.",
+    "3": "CETL 2000 may apply toward free electives.",
+    "4": "Pass-Fail allowed for Free Electives only. Refer to Institute Rules for maximum Pass-Fail Credits allowed.",
+    "5": "PHYS 2211 and PHYS 2212 are Biology degree requirements and serve as prerequisites for other required courses. It is highly recommended that students complete these as the Lab Sciences component of Core IMPACTS Technology, Mathematics, and Sciences. If not taken as Core IMPACTS courses, they are still required, must be taken for a letter grade, and may count toward Free Electives.",
+    "6": "ECON 2106 is required for the Business Option and will also fulfill 3 hours of Core IMPACTS Social Science."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/biology-business-option-bs/"
+  }
+}

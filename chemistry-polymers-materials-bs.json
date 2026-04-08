@@ -1,0 +1,418 @@
+{
+  "program_id": "chemistry-polymers-materials-bs",
+  "program_name": "Bachelor of Science in Chemistry - Polymers and Materials Option",
+  "program_url": "https://catalog.gatech.edu/programs/chemistry-polymers-materials-bs/",
+  "college": "College of Sciences",
+  "school": "School of Chemistry and Biochemistry",
+  "degree_type": "BS",
+  "total_hours": 122,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "COURSE",
+          "course": { "code": "CS 1301" },
+          "footnote_refs": ["6"]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552" }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "lab-science",
+          "type": "SELECT_HOURS",
+          "name": "Lab Sciences",
+          "hours_required": 8,
+          "notes": ["CHEM 1211K and PHYS 2211 are strongly recommended — both are prerequisites for required program courses"],
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551" }
+        },
+        {
+          "id": "linear-algebra",
+          "type": "OR",
+          "name": "Linear Algebra",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1553" } },
+            { "type": "COURSE", "course": { "code": "MATH 1554" } },
+            { "type": "COURSE", "course": { "code": "MATH 1564" } }
+          ],
+          "footnote_refs": ["3"]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "phys-2212",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2212" }
+        },
+        {
+          "id": "chem-1212k",
+          "type": "COURSE",
+          "course": { "code": "CHEM 1212K" }
+        },
+        {
+          "id": "chem-2380",
+          "type": "COURSE",
+          "course": { "code": "CHEM 2380" }
+        },
+        {
+          "id": "math-2551",
+          "type": "COURSE",
+          "course": { "code": "MATH 2551" }
+        },
+        {
+          "id": "bios-1107",
+          "type": "AND",
+          "children": [
+            { "type": "COURSE", "course": { "code": "BIOS 1107" } },
+            { "type": "COURSE", "course": { "code": "BIOS 1107L" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Major Requirements",
+      "section_hours": 30,
+      "requirements": [
+        {
+          "id": "chem-2601",
+          "type": "COURSE",
+          "course": { "code": "CHEM 2601" }
+        },
+        {
+          "id": "quant-analysis",
+          "type": "OR",
+          "name": "Quantitative Chemical Analysis",
+          "hours": 4,
+          "children": [
+            {
+              "type": "AND",
+              "children": [
+                { "type": "COURSE", "course": { "code": "CHEM 2216" } },
+                { "type": "COURSE", "course": { "code": "CHEM 2216L" } }
+              ]
+            },
+            { "type": "COURSE", "course": { "code": "CHEM 2214" } }
+          ]
+        },
+        {
+          "id": "chem-2311",
+          "type": "COURSE",
+          "course": { "code": "CHEM 2311" }
+        },
+        {
+          "id": "organic-chem-2",
+          "type": "OR",
+          "name": "Organic Chemistry II",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 2312" } },
+            { "type": "COURSE", "course": { "code": "CHEM 2313" } }
+          ]
+        },
+        {
+          "id": "chem-3111",
+          "type": "COURSE",
+          "course": { "code": "CHEM 3111" }
+        },
+        {
+          "id": "analytical-chem",
+          "type": "OR",
+          "name": "Analytical Chemistry",
+          "hours": 5,
+          "children": [
+            {
+              "type": "AND",
+              "children": [
+                { "type": "COURSE", "course": { "code": "CHEM 3216" } },
+                { "type": "COURSE", "course": { "code": "CHEM 3216L" } }
+              ]
+            },
+            { "type": "COURSE", "course": { "code": "CHEM 3211" } }
+          ]
+        },
+        {
+          "id": "chem-3380",
+          "type": "COURSE",
+          "course": { "code": "CHEM 3380" }
+        },
+        {
+          "id": "chem-3411",
+          "type": "COURSE",
+          "course": { "code": "CHEM 3411" }
+        },
+        {
+          "id": "chem-3412",
+          "type": "COURSE",
+          "course": { "code": "CHEM 3412" }
+        },
+        {
+          "id": "chem-3481",
+          "type": "COURSE",
+          "course": { "code": "CHEM 3481" }
+        }
+      ]
+    },
+
+    {
+      "section": "Additional Major Requirements",
+      "section_hours": 5,
+      "requirements": [
+        {
+          "id": "research-experience",
+          "type": "OR",
+          "name": "Research Experience",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 4695" } },
+            { "type": "COURSE", "course": { "code": "CHEM 4699" } }
+          ],
+          "footnote_refs": ["2", "4", "5"]
+        },
+        {
+          "id": "biochemistry-survey",
+          "type": "OR",
+          "name": "Survey of Biochemistry or Biochemistry",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 3511" } },
+            { "type": "COURSE", "course": { "code": "CHEM 4511" } },
+            { "type": "COURSE", "course": { "code": "CHEM 4512" } },
+            { "type": "COURSE", "course": { "code": "CHEM 3521" } },
+            { "type": "COURSE", "course": { "code": "CHEM 3522" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Polymers and Materials Courses",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "mse-2001",
+          "type": "COURSE",
+          "course": { "code": "MSE 2001" }
+        },
+        {
+          "id": "polymer-science-1",
+          "type": "OR",
+          "name": "Polymer Science and Engineering I",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 4775" } },
+            { "type": "COURSE", "course": { "code": "MSE 4775" } }
+          ]
+        },
+        {
+          "id": "polymers-materials-track",
+          "type": "SPECIALIZATION",
+          "name": "Polymers or Materials Track",
+          "hours": 6,
+          "select_count": 1,
+          "tracks": [
+            {
+              "name": "Polymers Interest",
+              "requirements": [
+                {
+                  "type": "SELECT_HOURS",
+                  "hours_required": 6,
+                  "notes": ["Select 6 credit hours from the approved polymers courses list. CHEM/MSE 6750, 6751, 6752, and 6757 are cross-listed and may be taken under either department prefix."],
+                  "options": [
+                    { "type": "COURSE", "course": { "code": "MSE 4025" } },
+                    { "type": "COURSE", "course": { "code": "MSE 4335" } },
+                    { "type": "COURSE", "course": { "code": "MSE 4751" } },
+                    { "type": "COURSE", "course": { "code": "MSE 4793" } },
+                    { "type": "COURSE", "course": { "code": "CHEM 6750" } },
+                    { "type": "COURSE", "course": { "code": "MSE 6750" } },
+                    { "type": "COURSE", "course": { "code": "CHEM 6751" } },
+                    { "type": "COURSE", "course": { "code": "MSE 6751" } },
+                    { "type": "COURSE", "course": { "code": "CHEM 6752" } },
+                    { "type": "COURSE", "course": { "code": "MSE 6752" } },
+                    { "type": "COURSE", "course": { "code": "CHEM 6757" } },
+                    { "type": "COURSE", "course": { "code": "MSE 6757" } }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Materials Interest",
+              "requirements": [
+                {
+                  "type": "COURSE",
+                  "course": { "code": "MSE 2021" }
+                },
+                {
+                  "type": "SELECT_N",
+                  "name": "Materials Interest Additional Course",
+                  "count": 1,
+                  "hours": 3,
+                  "notes": ["CHEM/MSE/CHBE/ME 4759 is cross-listed and may be taken under any of the listed department prefixes."],
+                  "options": [
+                    { "type": "COURSE", "course": { "code": "MSE 3015" } },
+                    { "type": "COURSE", "course": { "code": "MSE 4010" } },
+                    { "type": "COURSE", "course": { "code": "MSE 4325" } },
+                    { "type": "COURSE", "course": { "code": "MSE 4330" } },
+                    { "type": "COURSE", "course": { "code": "CHEM 4759" } },
+                    { "type": "COURSE", "course": { "code": "MSE 4759" } },
+                    { "type": "COURSE", "course": { "code": "CHBE 4759" } },
+                    { "type": "COURSE", "course": { "code": "ME 4759" } }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Free Electives",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "free-electives",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives",
+          "hours_required": 12,
+          "pass_fail_allowed": true,
+          "options": [],
+          "constraints": {
+            "notes": "VIP courses may only be used as free electives (or in place of CHEM 4699 with pre-approval). Max 12 credit hours of CHEM 4699 on letter-grade basis. Up to 6 hours of CHEM 2699 on letter-grade basis permitted."
+          },
+          "footnote_refs": ["2", "5", "7"]
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "max_hours_pass_fail": 12,
+    "excluded_courses": []
+  },
+
+  "conditional_rules": [],
+
+  "footnotes": {
+    "1": "Students are highly encouraged to complete CHEM 1211K and PHYS 2211 for Core IMPACTS Area T. These courses are pre-requisites for other courses in the program.",
+    "2": "VIP courses may be used only as free electives, or in place of CHEM 4699 with pre-approval of the Associate Chair for Academic Programs or their designate.",
+    "3": "MATH 1554 or MATH 1564 may be used in place of MATH 1553.",
+    "4": "A maximum of twelve credit hours of CHEM 4699 taken on a letter-grade basis are permitted for the degree program.",
+    "5": "Up to six hours of CHEM 2699 taken on a letter-grade basis may be used as free electives.",
+    "6": "CS 1371 may be used in place of CS 1301 with approval of the Associate Chair for Academic Programs or their designate.",
+    "7": "Pass-fail grading is only allowed for Free Electives."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/chemistry-polymers-materials-bs/"
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "id": "economics-bs",
+  "name": "Bachelor of Science in Economics",
+  "total_hours": 122,
+  "max_hours_pass_fail": 25,
+  "sections": [
+    {
+      "id": "wellness",
+      "title": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 2,
+          "options": [
+            { "type": "COURSE", "code": "APPH 1040", "title": "Scientific Foundations of Health", "hours": 2 },
+            { "type": "COURSE", "code": "APPH 1050", "title": "The Science of Physical Activity and Health", "hours": 2 },
+            { "type": "COURSE", "code": "APPH 1060", "title": "Flourishing: Strategies for Well-being and Resilience", "hours": 2 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "title": "Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "code": "CS 1315", "title": "Introduction to Media Computation", "hours": 3 },
+            { "type": "COURSE", "code": "CS 1301", "title": "Introduction to Computing", "hours": 3 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-quantitative",
+      "title": "Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 4,
+          "options": [
+            { "type": "COURSE", "code": "MATH 1712", "title": "Survey of Calculus", "hours": 4 },
+            { "type": "COURSE", "code": "MATH 1552", "title": "Integral Calculus", "hours": 4 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "political-science",
+      "title": "Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "code": "HIST 2111", "title": "The United States to 1877", "hours": 3 },
+            { "type": "COURSE", "code": "HIST 2112", "title": "The United States since 1877", "hours": 3 },
+            { "type": "COURSE", "code": "INTA 1200", "title": "American Government in Comparative Perspective", "hours": 3 },
+            { "type": "COURSE", "code": "POL 1101", "title": "Government of the United States", "hours": 3 },
+            { "type": "COURSE", "code": "PUBP 3000", "title": "American Constitutional Issues", "hours": 3 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "humanities",
+      "title": "Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        { "type": "CATEGORY", "title": "Any Humanities", "hours": 6 }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "type": "COURSE", "code": "ENGL 1101", "title": "English Composition I", "hours": 3 },
+        { "type": "COURSE", "code": "ENGL 1102", "title": "English Composition II", "hours": 3 }
+      ]
+    },
+    {
+      "id": "tech-math-sci",
+      "title": "Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Lab Science I",
+          "hours": 4,
+          "notes": "Must be a lab science course from the approved IMPACTS Area T list."
+        },
+        {
+          "type": "CATEGORY",
+          "title": "Lab Science II",
+          "hours": 4,
+          "notes": "Must be a lab science course from the approved IMPACTS Area T list."
+        },
+        {
+          "type": "OR",
+          "hours": 4,
+          "footnote_refs": ["2"],
+          "options": [
+            { "type": "COURSE", "code": "MATH 1711", "title": "Finite Mathematics", "hours": 3 },
+            {
+              "type": "AND",
+              "hours": 4,
+              "options": [
+                { "type": "COURSE", "code": "MATH 1551", "title": "Differential Calculus", "hours": 2 },
+                { "type": "COURSE", "code": "MATH 1553", "title": "Introduction to Linear Algebra", "hours": 2 }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social-sciences",
+      "title": "Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        { "type": "CATEGORY", "title": "Any Social Sciences", "hours": 9 }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "title": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        { "type": "COURSE", "code": "ECON 2105", "title": "Principles of Macroeconomics", "hours": 3 },
+        { "type": "COURSE", "code": "ECON 2106", "title": "Principles of Microeconomics", "hours": 3 },
+        { "type": "COURSE", "code": "ECON 2250", "title": "Introduction to Statistics for Economists", "hours": 3 },
+        {
+          "type": "SELECT_HOURS",
+          "title": "STEM, Business, or Policy Electives",
+          "hours_required": 9,
+          "footnote_refs": ["1"],
+          "notes": "9 credit hours from approved STEM, Business, or Policy course list."
+        }
+      ]
+    },
+    {
+      "id": "major-requirements",
+      "title": "Major Requirements",
+      "section_hours": 10,
+      "requirements": [
+        { "type": "COURSE", "code": "ECON 3110", "title": "Intermediate Macroeconomics", "hours": 3, "min_grade": "C" },
+        { "type": "COURSE", "code": "ECON 3120", "title": "Intermediate Microeconomics", "hours": 3, "min_grade": "C" },
+        { "type": "COURSE", "code": "ECON 3161", "title": "Econometrics I", "hours": 3, "min_grade": "C" },
+        { "type": "COURSE", "code": "ECON 4010", "title": "Career Development Workshop", "hours": 1 }
+      ]
+    },
+    {
+      "id": "econ-electives",
+      "title": "Economics Electives",
+      "section_hours": 24,
+      "requirements": [
+        {
+          "type": "SELECT_HOURS",
+          "title": "ECON Electives",
+          "hours_required": 24,
+          "min_grade": "C",
+          "footnote_refs": ["3"],
+          "notes": "Any ECON-prefix course. Max 9 credit hours from ECON 2698, ECON 2699, ECON 4698, ECON 4699, ECON 4901, ECON 4910 (research/independent study) may count toward this requirement."
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "title": "Free Electives",
+      "section_hours": 25,
+      "requirements": [
+        {
+          "type": "SELECT_HOURS",
+          "title": "Free Electives",
+          "hours_required": 25,
+          "pass_fail_allowed": true,
+          "notes": "Pass-fail grading is only permitted for Free Elective courses. No stated cap on P/F hours within this block."
+        }
+      ]
+    }
+  ],
+  "global_constraints": {
+    "min_upper_level_hours": 39,
+    "max_hours_pass_fail": 25,
+    "notes": "At least 39 credit hours must be at the 3000-level or above. Pass-fail grading is restricted to Free Electives only."
+  },
+  "footnotes": {
+    "1": "The 9-credit STEM, Business, or Policy elective block within Field of Study must be drawn from courses on the approved list. Eligible areas include STEM disciplines (mathematics, natural sciences, engineering, computing), business (accounting, management, industrial engineering), and policy/social science concentrations (public policy, international affairs). See the Economics undergraduate advisor for the current approved list.",
+    "2": "For the TMS mathematics requirement, students may take either MATH 1711 (Finite Mathematics, 3 credit hours) or the combination of MATH 1551 (Differential Calculus, 2 credit hours) + MATH 1553 (Introduction to Linear Algebra, 2 credit hours). If MATH 1711 is chosen, TMS section total is 11 credit hours rather than 12; the 1-credit difference should be applied to Free Electives (expanding that block to 26 hours) to meet the 122-credit total.",
+    "3": "A maximum of 9 credit hours from the following research/independent study courses may count toward the 24-hour Economics Electives requirement: ECON 2698, ECON 2699, ECON 4698, ECON 4699, ECON 4901, ECON 4910."
+  }
+}

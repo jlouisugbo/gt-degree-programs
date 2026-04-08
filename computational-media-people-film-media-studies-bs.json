@@ -1,0 +1,490 @@
+{
+  "program_id": "computational-media-people-film-media-studies-bs",
+  "program_name": "Bachelor of Science in Computational Media - People/Film & Media Studies",
+  "program_url": "https://catalog.gatech.edu/programs/computational-media-bs/",
+  "college": "College of Computing",
+  "school": "School of Interactive Computing",
+  "degree_type": "BS",
+  "total_hours": 122,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "OR",
+          "name": "Institutional Priority",
+          "hours": 3,
+          "min_grade": "C",
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 1301" } },
+            { "type": "COURSE", "course": { "code": "CS 1315" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552" }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 14,
+      "requirements": [
+        {
+          "id": "lab-science",
+          "type": "SELECT_HOURS",
+          "name": "Lab Science",
+          "hours_required": 8,
+          "options": []
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551" }
+        },
+        {
+          "id": "linear-algebra",
+          "type": "OR",
+          "name": "Linear Algebra",
+          "hours": 4,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1554" } },
+            { "type": "COURSE", "course": { "code": "MATH 1564" } }
+          ],
+          "footnote_refs": ["4"]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9,
+          "notes": ["PSYC 1101 is not required but strongly recommended — it is a prerequisite for many upper-level major courses."],
+          "footnote_refs": ["2"]
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 17,
+      "requirements": [
+        {
+          "id": "cs-1331",
+          "type": "COURSE",
+          "course": { "code": "CS 1331" },
+          "min_grade": "C"
+        },
+        {
+          "id": "cs-1332",
+          "type": "COURSE",
+          "course": { "code": "CS 1332" },
+          "min_grade": "C"
+        },
+        {
+          "id": "cs-2050",
+          "type": "COURSE",
+          "course": { "code": "CS 2050" },
+          "min_grade": "C"
+        },
+        {
+          "id": "cs-2340",
+          "type": "COURSE",
+          "course": { "code": "CS 2340" },
+          "min_grade": "C"
+        },
+        {
+          "id": "lmc-2700",
+          "type": "COURSE",
+          "course": { "code": "LMC 2700" },
+          "min_grade": "C"
+        },
+        {
+          "id": "math-2550",
+          "type": "COURSE",
+          "course": { "code": "MATH 2550" },
+          "min_grade": "C",
+          "footnote_refs": ["4"]
+        }
+      ]
+    },
+
+    {
+      "section": "Major Requirement",
+      "section_hours": 7,
+      "requirements": [
+        {
+          "id": "cs-2261",
+          "type": "COURSE",
+          "course": { "code": "CS 2261" },
+          "min_grade": "C"
+        },
+        {
+          "id": "computing-society",
+          "type": "OR",
+          "name": "Computing, Society, and Professionalism",
+          "hours": 3,
+          "min_grade": "C",
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 4001" } },
+            { "type": "COURSE", "course": { "code": "CS 3001" } },
+            { "type": "COURSE", "course": { "code": "CS 4726" } },
+            { "type": "COURSE", "course": { "code": "SLS 3110" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Junior Design Options",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "junior-design",
+          "type": "SPECIALIZATION",
+          "name": "Junior Design Options (Capstone)",
+          "hours": 6,
+          "min_grade": "C",
+          "select_count": 1,
+          "notes": [
+            "Six credits of the chosen Junior Design option count toward Major Requirements. Overage credits (e.g., VIP research hours, CREATE-X hours beyond 6) may be used as free electives.",
+            "Students must pick one option and may not change."
+          ],
+          "tracks": [
+            {
+              "name": "Option 1 - LMC/CS Junior Design",
+              "requirements": [
+                {
+                  "type": "AND",
+                  "children": [
+                    { "type": "COURSE", "course": { "code": "LMC 3432" } },
+                    { "type": "COURSE", "course": { "code": "LMC 3431" } },
+                    { "type": "COURSE", "course": { "code": "CS 3311" } },
+                    { "type": "COURSE", "course": { "code": "CS 3312" } }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Option 2 - VIP",
+              "requirements": [
+                {
+                  "type": "AND",
+                  "children": [
+                    {
+                      "type": "SELECT_HOURS",
+                      "name": "VIP Courses",
+                      "hours_required": 5,
+                      "options": [],
+                      "constraints": "At least three semesters of VIP required (VIP 1 + VIP 2 + VIP 3 = 5 credit hours total)."
+                    },
+                    { "type": "COURSE", "course": { "code": "LMC 3403" } }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Option 3 - Research Option",
+              "requirements": [
+                {
+                  "type": "CATEGORY",
+                  "category_code": "RESEARCH_OPTION",
+                  "category_name": "Georgia Tech Research Option",
+                  "hours_required": 0
+                }
+              ]
+            },
+            {
+              "name": "Option 4 - CREATE-X / Idea 2 Prototype",
+              "requirements": [
+                {
+                  "type": "AND",
+                  "notes": ["Take CS 4699-I2P (3 or 6 hrs) plus CS 2701 if taking only 3 hrs I2P, along with LMC 3403 (3 hrs). Total = 9 hrs; 6 count for Junior Design and 3 extra may be used as free electives."],
+                  "children": [
+                    { "type": "COURSE", "course": { "code": "LMC 3403" } },
+                    { "type": "COURSE", "course": { "code": "CS 4699" } }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Option 5 - CS 4723",
+              "requirements": [
+                {
+                  "type": "AND",
+                  "children": [
+                    { "type": "COURSE", "course": { "code": "CS 4723" } },
+                    { "type": "COURSE", "course": { "code": "LMC 3403" } }
+                  ]
+                }
+              ]
+            }
+          ],
+          "footnote_refs": ["1", "3"]
+        }
+      ]
+    },
+
+    {
+      "section": "People Requirements",
+      "section_hours": 15,
+      "requirements": [
+        {
+          "id": "psyc-2012",
+          "type": "COURSE",
+          "course": { "code": "PSYC 2012" },
+          "min_grade": "C"
+        },
+        {
+          "id": "hci-course",
+          "type": "OR",
+          "name": "Human Computer Interface Design",
+          "hours": 3,
+          "min_grade": "C",
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 3750" } },
+            { "type": "COURSE", "course": { "code": "CS 3751" } }
+          ]
+        },
+        {
+          "id": "social-behavioral-science",
+          "type": "SELECT_N",
+          "name": "Social/Behavioral Science",
+          "count": 1,
+          "hours": 3,
+          "min_grade": "C",
+          "options": [
+            { "type": "COURSE", "course": { "code": "PSYC 2210" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2760" } },
+            { "type": "COURSE", "course": { "code": "PSYC 3040" } }
+          ],
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "human-centered-technology",
+          "type": "SELECT_N",
+          "name": "Human-Centered Technology",
+          "count": 2,
+          "hours": 6,
+          "min_grade": "C",
+          "options": [
+            { "type": "COURSE", "course": { "code": "CS 3790" } },
+            { "type": "COURSE", "course": { "code": "CS 4460" } },
+            { "type": "COURSE", "course": { "code": "CS 4470" } },
+            { "type": "COURSE", "course": { "code": "CS 4472" } },
+            { "type": "COURSE", "course": { "code": "CS 4605" } },
+            { "type": "COURSE", "course": { "code": "CS 4660" } },
+            { "type": "COURSE", "course": { "code": "CS 4745" } }
+          ],
+          "footnote_refs": ["1"]
+        }
+      ]
+    },
+
+    {
+      "section": "Film & Media Studies Requirements",
+      "section_hours": 24,
+      "requirements": [
+        {
+          "id": "lmc-2400",
+          "type": "COURSE",
+          "course": { "code": "LMC 2400" },
+          "min_grade": "C"
+        },
+        {
+          "id": "lmc-4813",
+          "type": "COURSE",
+          "course": { "code": "LMC 4813" },
+          "min_grade": "C"
+        },
+        {
+          "id": "film-media-making",
+          "type": "SELECT_N",
+          "name": "Film and Media Making Course",
+          "count": 1,
+          "hours": 3,
+          "min_grade": "C",
+          "notes": ["Any LMC 27XX or LMC 37XX course also satisfies this requirement."],
+          "options": [
+            { "type": "COURSE", "course": { "code": "LMC 4720" } }
+          ],
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "film-media-studies-courses",
+          "type": "SELECT_HOURS",
+          "name": "Film and Media Studies Courses",
+          "hours_required": 9,
+          "min_grade": "C",
+          "notes": ["LMC courses cannot count in two thread areas at the same time — no double counting between requirements."],
+          "options": [
+            { "type": "COURSE", "course": { "code": "LMC 2400" } },
+            { "type": "COURSE", "course": { "code": "LMC 2500" } },
+            { "type": "COURSE", "course": { "code": "LMC 2600" } },
+            { "type": "COURSE", "course": { "code": "LMC 3206" } },
+            { "type": "COURSE", "course": { "code": "LMC 3314" } },
+            { "type": "COURSE", "course": { "code": "LMC 3352" } },
+            { "type": "COURSE", "course": { "code": "LMC 3402" } },
+            { "type": "COURSE", "course": { "code": "LMC 3406" } }
+          ],
+          "constraints": "Any LMC 325X or LMC 38XX course also qualifies.",
+          "footnote_refs": ["1", "6"]
+        },
+        {
+          "id": "cm-lmc-courses",
+          "type": "SELECT_HOURS",
+          "name": "CM or LMC Courses",
+          "hours_required": 6,
+          "min_grade": "C",
+          "notes": ["LMC courses cannot count in two thread areas at the same time — no double counting between requirements."],
+          "options": [],
+          "constraints": "Any LMC 2XXX, LMC 3XXX, or LMC 4XXX course.",
+          "footnote_refs": ["1", "6"]
+        }
+      ]
+    },
+
+    {
+      "section": "Probability and Statistics",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "probability-statistics",
+          "type": "SELECT_N",
+          "name": "Probability and Statistics",
+          "count": 1,
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "course": { "code": "PSYC 2020" } },
+            { "type": "COURSE", "course": { "code": "MATH 3215" } },
+            { "type": "COURSE", "course": { "code": "MATH 3670" } },
+            { "type": "COURSE", "course": { "code": "CEE 3770" } },
+            { "type": "COURSE", "course": { "code": "ISYE 3770" } },
+            { "type": "COURSE", "course": { "code": "ISYE 2028" } }
+          ],
+          "footnote_refs": ["5"]
+        }
+      ]
+    },
+
+    {
+      "section": "Free Electives",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "free-electives",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives",
+          "hours_required": 3,
+          "pass_fail_allowed": true,
+          "options": [],
+          "constraints": "Any course not already used to fulfill degree requirements. Pass-fail grading allowed."
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "max_hours_pass_fail": 3,
+    "excluded_courses": []
+  },
+
+  "conditional_rules": [],
+
+  "footnotes": {
+    "1": "Minimum grade of C required.",
+    "2": "PSYC 1101 is not required but strongly recommended as it is a prerequisite for many upper-level major course requirements.",
+    "3": "Junior Design Options: (1) LMC 3432 + LMC 3431 + CS 3311 + CS 3312; (2) ECE VIP (5 hrs, 3+ semesters) + LMC 3403; (3) Georgia Tech Research Option; (4) CS 4699-I2P + CS 2701 + LMC 3403 (or 6 hrs CS 4699-I2P + LMC 3403); (5) CS 4723 + LMC 3403. Only 6 hrs count toward Junior Design; overage may be used as free electives.",
+    "4": "Two credit hours of MATH 1554 may count along with MATH 2550 to give Field of Study 18 credit hours.",
+    "5": "Students will select one of the following: PSYC 2020, MATH 3215, MATH 3670, CEE 3770, ISYE 3770, ISYE 2028.",
+    "6": "LMC courses cannot count in two thread areas simultaneously. There is no double counting between Film & Media Studies requirements."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/computational-media-bs/"
+  }
+}

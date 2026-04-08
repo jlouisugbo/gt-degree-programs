@@ -1,0 +1,469 @@
+{
+  "program_id": "computational-media-music-technology-intelligence-bs",
+  "program_name": "Bachelor of Science in Computational Media - Music Technology-Intelligence",
+  "program_url": "https://catalog.gatech.edu/programs/computational-media-bs/",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "School of Literature, Media, and Communication",
+  "degree_type": "BS",
+  "total_hours": 122,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "OR",
+          "name": "Institutional Priority",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 1301" } },
+            { "type": "COURSE", "course": { "code": "CS 1315" } }
+          ],
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552" }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 14,
+      "requirements": [
+        {
+          "id": "lab-science",
+          "type": "SELECT_HOURS",
+          "name": "Lab Sciences",
+          "hours_required": 8,
+          "options": [],
+          "constraints": "Any two approved laboratory science courses (4 credit hours each) from the Core IMPACTS Area T list.",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "linear-algebra",
+          "type": "OR",
+          "name": "Linear Algebra",
+          "hours": 4,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1554" } },
+            { "type": "COURSE", "course": { "code": "MATH 1564" } }
+          ],
+          "min_grade": "C",
+          "footnote_refs": ["3"]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9,
+          "notes": ["PSYC 1101 is not required but strongly recommended as a prerequisite for many upper-level program courses; see footnote 5."],
+          "footnote_refs": ["5"]
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 17,
+      "requirements": [
+        {
+          "id": "cs-1331",
+          "type": "COURSE",
+          "course": { "code": "CS 1331" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "cs-1332",
+          "type": "COURSE",
+          "course": { "code": "CS 1332" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "cs-2050",
+          "type": "COURSE",
+          "course": { "code": "CS 2050" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "cs-2340",
+          "type": "COURSE",
+          "course": { "code": "CS 2340" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "lmc-2700",
+          "type": "COURSE",
+          "course": { "code": "LMC 2700" },
+          "min_grade": "C",
+          "footnote_refs": ["1", "2"]
+        },
+        {
+          "id": "math-2550",
+          "type": "COURSE",
+          "course": { "code": "MATH 2550" },
+          "footnote_refs": ["3"]
+        }
+      ]
+    },
+
+    {
+      "section": "Junior Design Options (Capstone)",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "junior-design",
+          "type": "SPECIALIZATION",
+          "name": "Junior Design Options",
+          "select_count": 1,
+          "notes": [
+            "Students must pick one option and may not change. Six credits count toward Major Requirements; overage credits (VIP: up to 2 hrs; CREATE-X: 3 hrs) may be used as Free Electives.",
+            "VIP option: complete at least 3 semesters (VIP 1 + VIP 2 + VIP 3 = 5 credit hours total) + LMC 3403 = 8 hrs; 6 count as Junior Design.",
+            "CREATE-X option: at least 6 hrs of Start-up Lab/I2P (min 3 hrs must be I2P) + LMC 3403 (3 hrs) = 9 hrs; extra 3 hrs may be used as Free Electives.",
+            "See advisor for requirements to substitute Research Option, VIP, or MUSI 4705/MUSI 4706 for Junior Design."
+          ],
+          "footnote_refs": ["2"],
+          "tracks": [
+            {
+              "name": "Option 1 - LMC/CS Junior Design",
+              "requirements": [
+                {
+                  "type": "AND",
+                  "notes": ["Source text garbled — four courses modeled from other CM track patterns: LMC 3432 + LMC 3431 + CS 3311 + CS 3312. All four assumed 3 hrs each (12 hrs total); only 6 hrs count toward Junior Design. Verify at catalog."],
+                  "children": [
+                    { "type": "COURSE", "course": { "code": "LMC 3432" } },
+                    { "type": "COURSE", "course": { "code": "LMC 3431" } },
+                    { "type": "COURSE", "course": { "code": "CS 3311" } },
+                    { "type": "COURSE", "course": { "code": "CS 3312" } }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Option 2 - ECE VIP + LMC 3403",
+              "requirements": [
+                {
+                  "type": "AND",
+                  "notes": ["Complete at least 3 semesters of ECE VIP (5 credit hours total) plus LMC 3403 (3 credit hours) = 8 hrs total. Only 6 hrs count toward Junior Design; 2 overage hrs may be used as Free Electives."],
+                  "children": [
+                    { "type": "COURSE", "course": { "code": "LMC 3403" } }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Option 3 - Research Option",
+              "requirements": [
+                {
+                  "type": "SELECT_HOURS",
+                  "name": "Research Option",
+                  "hours_required": 6,
+                  "options": [],
+                  "constraints": "Satisfy Georgia Tech Research Option. See advisor for specific course requirements."
+                }
+              ]
+            },
+            {
+              "name": "Option 4 - CREATE-X",
+              "requirements": [
+                {
+                  "type": "AND",
+                  "notes": [
+                    "Path A: CS 2701 (3 hrs) + CS 4699-I2P (3 hrs) + LMC 3403 (3 hrs) = 9 hrs.",
+                    "Path B: CS 4699-I2P (6 hrs) + LMC 3403 (3 hrs) = 9 hrs.",
+                    "At least 3 of the 6 CREATE-X hours must be I2P. Extra 3 hrs may be used as Free Electives."
+                  ],
+                  "children": [
+                    { "type": "COURSE", "course": { "code": "LMC 3403" } }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Option 5 - CS 4723 + LMC 3403",
+              "requirements": [
+                {
+                  "type": "AND",
+                  "children": [
+                    { "type": "COURSE", "course": { "code": "CS 4723" } },
+                    { "type": "COURSE", "course": { "code": "LMC 3403" } }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "CS Intelligence Requirements",
+      "section_hours": 25,
+      "requirements": [
+        {
+          "id": "cs-2110",
+          "type": "COURSE",
+          "course": { "code": "CS 2110" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "computing-society",
+          "type": "OR",
+          "name": "Computing, Society, and Professionalism",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 4001" } },
+            { "type": "COURSE", "course": { "code": "CS 3001" } },
+            { "type": "COURSE", "course": { "code": "CS 4726" } },
+            { "type": "COURSE", "course": { "code": "SLS 3110" } }
+          ],
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "cs-3510",
+          "type": "COURSE",
+          "course": { "code": "CS 3510" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "cs-3600",
+          "type": "COURSE",
+          "course": { "code": "CS 3600" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "embodied-intelligence",
+          "type": "OR",
+          "name": "Embodied Intelligence",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 3630" } },
+            { "type": "COURSE", "course": { "code": "CS 3790" } },
+            { "type": "COURSE", "course": { "code": "PSYC 3040" } }
+          ],
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "approaches-to-intelligence",
+          "type": "SELECT_N",
+          "name": "Approaches to Intelligence",
+          "count": 3,
+          "hours": 9,
+          "options": [
+            { "type": "COURSE", "course": { "code": "CS 4476" } },
+            { "type": "COURSE", "course": { "code": "CS 4510" } },
+            { "type": "COURSE", "course": { "code": "CS 4635" } },
+            { "type": "COURSE", "course": { "code": "CS 4641" } },
+            { "type": "COURSE", "course": { "code": "CS 4649" } },
+            { "type": "COURSE", "course": { "code": "CS 4650" } },
+            { "type": "COURSE", "course": { "code": "CS 4731" } }
+          ],
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        }
+      ]
+    },
+
+    {
+      "section": "Music Technology Requirements",
+      "section_hours": 25,
+      "requirements": [
+        {
+          "id": "musi-2010",
+          "type": "COURSE",
+          "course": { "code": "MUSI 2010" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "musi-2011",
+          "type": "COURSE",
+          "course": { "code": "MUSI 2011" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "musi-2525",
+          "type": "COURSE",
+          "course": { "code": "MUSI 2525" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "musi-2526",
+          "type": "COURSE",
+          "course": { "code": "MUSI 2526" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "musi-3770",
+          "type": "COURSE",
+          "course": { "code": "MUSI 3770" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "music-thread-electives",
+          "type": "SELECT_N",
+          "name": "Music Thread Electives",
+          "count": 3,
+          "hours": 9,
+          "options": [
+            { "type": "COURSE", "course": { "code": "MUSI 4450" } },
+            { "type": "COURSE", "course": { "code": "MUSI 4456" } },
+            { "type": "COURSE", "course": { "code": "MUSI 4457" } },
+            { "type": "COURSE", "course": { "code": "MUSI 4458" } },
+            { "type": "COURSE", "course": { "code": "MUSI 4459" } },
+            { "type": "COURSE", "course": { "code": "MUSI 4630" } },
+            { "type": "COURSE", "course": { "code": "MUSI 4650" } },
+            { "type": "COURSE", "course": { "code": "MUSI 4670" } },
+            { "type": "COURSE", "course": { "code": "MUSI 4677" } }
+          ],
+          "min_grade": "C",
+          "footnote_refs": ["1", "4"],
+          "notes": ["Ensemble courses may count toward Thread Electives up to a maximum of 4 credit hours total; see footnote 4."]
+        }
+      ]
+    },
+
+    {
+      "section": "Free Electives",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "free-electives",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives",
+          "hours_required": 2,
+          "pass_fail_allowed": true,
+          "options": [],
+          "constraints": "Any coursework. Pass-fail grading permitted. Overage credits from VIP Junior Design option (2 hrs) or CREATE-X option (3 hrs) may be applied here.",
+          "notes": ["Pass-fail is allowed for Free Electives."]
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "max_hours_pass_fail": 2,
+    "excluded_courses": [],
+    "notes": "Pass-fail grading permitted only for Free Electives."
+  },
+
+  "conditional_rules": [],
+
+  "footnotes": {
+    "1": "Minimum grade of C required.",
+    "2": "Junior Design Options (students must pick one and may not change): Option 1 - LMC 3432, LMC 3431, CS 3311, CS 3312. Option 2 - ECE VIP courses (at least 3 semesters = 5 hrs total) + LMC 3403 (3 hrs) = 8 hrs; 6 count as Junior Design, 2 overage to free electives. Option 3 - Satisfy Georgia Tech Research Option. Option 4 - CS 2701 (3 hrs) + CS 4699-I2P (3 hrs) + LMC 3403 (3 hrs) = 9 hrs, OR CS 4699-I2P (6 hrs) + LMC 3403 (3 hrs) = 9 hrs; extra 3 hrs to free electives. Option 5 - CS 4723 (3 hrs) + LMC 3403 (3 hrs) = 6 hrs. See advisor for Research Option, VIP, or MUSI 4705/MUSI 4706 substitution.",
+    "3": "Two credit hours of MATH 1554 may count along with MATH 2550 to give Field of Study 18 credit hours.",
+    "4": "Four (4) credit hours of Ensemble maximum toward Music Thread Electives.",
+    "5": "PSYC 1101 is not required but strongly recommended as it is a prerequisite for many upper-level major course requirements."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/computational-media-bs/",
+    "notes": "Section hours: Wellness 2 + IP 3 + MQ 4 + PS 3 + HUM 6 + Writing 6 + Tech 14 + SS 9 + Field 17 + JD 6 + CSIntel 25 + MusicTech 25 + Free 2 = 122. Tech/Math/Sci = 14 hrs (MATH 1554 = 4 hrs). Field of Study = 17 hrs; footnote 3 notes 2 hrs of MATH 1554 may overlap for 18 hrs — not modeled as a conditional_rule. Ensemble courses (up to 4 hrs) can count toward Music Thread Electives per footnote 4. Junior Design Option 1 source was garbled; modeled from parallel CM track patterns — verify at live catalog. PSYC 3040 appears as Embodied Intelligence option; PSYC 1101 is a recommended prerequisite per footnote 5. Catalog shows superscript '4' on MATH 1554 row, but footnote 4 describes Ensemble maximum — likely a catalog numbering artifact; footnote 3 is the applicable reference for MATH 1554/MATH 2550."
+  }
+}

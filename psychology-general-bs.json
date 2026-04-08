@@ -1,0 +1,367 @@
+{
+  "program_id": "psychology-general-bs",
+  "program_name": "Bachelor of Science in Psychology - General",
+  "program_url": "https://catalog.gatech.edu/programs/psychology-general-bs/",
+  "college": "College of Sciences",
+  "school": "School of Psychology",
+  "degree_type": "BS",
+  "total_hours": 122,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "OR",
+          "name": "Introduction to Computing",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 1301" } },
+            { "type": "COURSE", "course": { "code": "CS 1315" } },
+            { "type": "COURSE", "course": { "code": "CS 1371" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "OR",
+          "name": "Calculus",
+          "hours": 4,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1552" } },
+            { "type": "COURSE", "course": { "code": "MATH 1555" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "lab-science",
+          "type": "SELECT_HOURS",
+          "name": "Lab Science",
+          "hours_required": 8,
+          "notes": ["BIOS 1107/1107L and BIOS 1108/1108L (required in Field of Study) are recommended as lab sciences and will satisfy this requirement."]
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551" }
+        },
+        {
+          "id": "math-1553",
+          "type": "OR",
+          "name": "Linear Algebra",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1553" } },
+            { "type": "COURSE", "course": { "code": "MATH 1554" } },
+            { "type": "COURSE", "course": { "code": "MATH 1564" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "bios-1107-pair",
+          "type": "AND",
+          "name": "Biological Principles (lecture + lab)",
+          "hours": 4,
+          "min_grade": "C",
+          "children": [
+            { "type": "COURSE", "course": { "code": "BIOS 1107" } },
+            { "type": "COURSE", "course": { "code": "BIOS 1107L" } }
+          ]
+        },
+        {
+          "id": "bios-1108-pair",
+          "type": "AND",
+          "name": "Organismal Biology (lecture + lab)",
+          "hours": 4,
+          "min_grade": "C",
+          "children": [
+            { "type": "COURSE", "course": { "code": "BIOS 1108" } },
+            { "type": "COURSE", "course": { "code": "BIOS 1108L" } }
+          ]
+        },
+        {
+          "id": "psyc-1101",
+          "type": "COURSE",
+          "course": { "code": "PSYC 1101" },
+          "min_grade": "C"
+        },
+        {
+          "id": "psyc-2020",
+          "type": "COURSE",
+          "course": { "code": "PSYC 2020" },
+          "min_grade": "C"
+        },
+        {
+          "id": "fos-psyc-choose-one",
+          "type": "SELECT_N",
+          "name": "Introductory Psychology Course — choose one",
+          "count": 1,
+          "hours": 3,
+          "min_grade": "C",
+          "options": [
+            { "type": "COURSE", "course": { "code": "PSYC 2103" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2210" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2230" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2240" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Major Requirements",
+      "section_hours": 16,
+      "requirements": [
+        {
+          "id": "psyc-2015",
+          "type": "COURSE",
+          "course": { "code": "PSYC 2015" },
+          "min_grade": "C"
+        },
+        {
+          "id": "major-choose-two",
+          "type": "SELECT_N",
+          "name": "Upper-Level Psychology — choose two",
+          "count": 2,
+          "hours": 8,
+          "min_grade": "C",
+          "notes": [
+            "If the two selected courses together total fewer than 8 credit hours (e.g., two 3-credit courses = 6h), remaining credits may be satisfied from PSYC Electives (footnote 3)."
+          ],
+          "options": [
+            { "type": "COURSE", "course": { "code": "PSYC 4011" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4020" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4025" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4041" } }
+          ]
+        },
+        {
+          "id": "psyc-capstone",
+          "type": "OR",
+          "name": "Psychology Capstone or Senior Thesis",
+          "hours": 4,
+          "min_grade": "C",
+          "children": [
+            { "type": "COURSE", "course": { "code": "PSYC 4031" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4601" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "PSYC Electives",
+      "section_hours": 15,
+      "requirements": [
+        {
+          "id": "psyc-electives",
+          "type": "SELECT_HOURS",
+          "name": "PSYC Electives — choose 15 credits",
+          "hours_required": 15,
+          "min_grade": "C",
+          "notes": [
+            "Maximum 6 credit hours across PSYC 2695, PSYC 2699, PSYC 4695, and PSYC 4699 combined may count toward PSYC Electives.",
+            "Additional hours beyond the 6h cap from these courses may count toward Free Electives.",
+            "Maximum 12 credit hours across PSYC 2695, PSYC 2699, PSYC 4695, and PSYC 4699 combined may count toward the BSPSYC degree.",
+            "Courses already applied to Field of Study or Major Requirements may not be double-counted here.",
+            "If Major Requirements 'choose two' courses total fewer than 8h, remaining credits may come from this pool (footnote 3).",
+            "At least 21 credit hours of PSYC 3000/4000-level courses must be completed across Major Requirements and PSYC Electives combined."
+          ],
+          "options": [
+            { "type": "COURSE", "course": { "code": "PSYC 2005" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2103" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2130" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2210" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2220" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2230" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2240" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2270" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2280" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2695" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2699" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2760" } },
+            { "type": "COURSE", "course": { "code": "PSYC 2803" } },
+            { "type": "COURSE", "course": { "code": "PSYC 3000" } },
+            { "type": "COURSE", "course": { "code": "PSYC 3005" } },
+            { "type": "COURSE", "course": { "code": "PSYC 3009" } },
+            { "type": "COURSE", "course": { "code": "PSYC 3031" } },
+            { "type": "COURSE", "course": { "code": "PSYC 3100" } },
+            { "type": "COURSE", "course": { "code": "PSYC 3750" } },
+            { "type": "COURSE", "course": { "code": "PSYC 3790" } },
+            { "type": "COURSE", "course": { "code": "PSYC 3803" } },
+            { "type": "COURSE", "course": { "code": "PSYC 3873" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4010" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4011" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4020" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4025" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4041" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4050" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4090" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4100" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4200" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4260" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4270" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4600" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4690" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4695" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4697" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4699" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4740" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4745" } },
+            { "type": "COURSE", "course": { "code": "PSYC 4803" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Free Electives",
+      "section_hours": 28,
+      "requirements": [
+        {
+          "id": "free-electives",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives",
+          "hours_required": 28,
+          "pass_fail_allowed": true,
+          "notes": [
+            "Pass-fail grading is permitted for Free Electives only.",
+            "PSYC internship and research courses (PSYC 2695, 2699, 4695, 4699) exceeding the 6h PSYC Elective cap may count here, up to the 12h degree-level cap."
+          ]
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "pass_fail_sections": ["Free Electives"],
+    "notes": [
+      "Pass-fail grading is only permitted for Free Electives.",
+      "At least 39 credit hours of upper-division (3000/4000-level) coursework are required across the entire degree.",
+      "At least 21 credit hours of 3000/4000-level PSYC courses must be completed across Major Requirements and PSYC Electives combined.",
+      "Minimum grade of C required for: all Field of Study courses (BIOS 1107/1107L, BIOS 1108/1108L, PSYC 1101, PSYC 2020, FoS choose-one), all Major Requirements courses (PSYC 2015, choose-two, PSYC 4031/4601), and all PSYC Electives.",
+      "Maximum 6 credit hours of PSYC 2695, PSYC 2699, PSYC 4695, and PSYC 4699 combined may count toward PSYC Electives. Maximum 12 credit hours of these courses may count toward the BSPSYC degree.",
+      "BIOS 1107/1107L and BIOS 1108/1108L (Field of Study requirements) are recommended as lab sciences and will satisfy the TMS Lab Science (8h) requirement, reducing the need for additional lab science courses."
+    ]
+  },
+
+  "conditional_rules": [
+    {
+      "id": "bios-fulfills-tms-lab-science",
+      "description": "BIOS 1107/BIOS 1107L and BIOS 1108/BIOS 1108L (required in Field of Study) are recommended as the TMS Lab Science courses and will satisfy the 8h TMS Lab Science requirement.",
+      "source_section": "Field of Study",
+      "target_section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "hours": 8
+    }
+  ],
+
+  "footnotes": {
+    "1": "Maximum 6 credit hours across PSYC 2695, PSYC 2699, PSYC 4695, and PSYC 4699 may count toward PSYC Electives. Additional credit hours may count toward Free Electives. Maximum 12 credit hours across these courses may count toward the BSPSYC degree.",
+    "2": "Minimum grade of C required for all Field of Study courses, Major Requirements courses, and PSYC Electives.",
+    "3": "If the two chosen Major Requirements upper-level courses account for fewer than 8 credits (e.g., two 3-credit courses = 6h), remaining credits may be satisfied from PSYC Electives."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/psychology-general-bs/",
+    "catalog_notes": "First Psychology program file. College of Sciences, School of Psychology. Total = 122h. IP = OR(CS 1301, CS 1315, CS 1371); MQ = OR(MATH 1552, MATH 1555). TMS Lab Sci 8h is separate from FoS BIOS requirement (section_hours: TMS 12h, FoS 18h = 122h total); BIOS fulfills TMS per conditional_rule. FoS BIOS pairs modeled as AND nodes. FoS 'choose one' = SELECT_N count=1 from 4 courses. Major Req 16h: PSYC 2015(4) + SELECT_N count=2 hours=8 + OR(PSYC 4031, PSYC 4601)(4). Footnote 3: if choose-two < 8h, deficit from PSYC Electives. PSYC Electives = 41-course pool, 15h, min C, internship/research capped at 6h in pool (12h degree total). Free Electives = 28h, P/F allowed. Global upper-division constraints: 39h total upper-div; 21h PSYC 3000/4000-level across Major Req + Electives."
+  }
+}

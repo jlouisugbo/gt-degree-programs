@@ -1,0 +1,499 @@
+{
+  "program_id": "environmental-engineering-bs",
+  "program_name": "Bachelor of Science in Environmental Engineering",
+  "program_url": "https://catalog.gatech.edu/programs/environmental-engineering-bs/",
+  "college": "College of Engineering",
+  "school": "School of Civil and Environmental Engineering",
+  "degree_type": "BS",
+  "total_hours": 129,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "COURSE",
+          "course": { "code": "CS 1371" }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552" },
+          "min_grade": "C",
+          "footnote_refs": ["3"]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "notes": ["The required Ethics course (footnote 1) satisfies hours within this section."],
+          "footnote_refs": ["1"],
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "notes": "TMS totals 12h when MATH 1553 (2h) is taken. If MATH 1554 or MATH 1564 (4h each) is taken instead, TMS becomes 14h and total degree hours become 131. Catalog total of 129 corresponds to the MATH 1553 baseline.",
+      "requirements": [
+        {
+          "id": "phys-2211",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2211" },
+          "min_grade": "C",
+          "footnote_refs": ["2", "3"]
+        },
+        {
+          "id": "phys-2212",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2212" }
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551" },
+          "min_grade": "C",
+          "footnote_refs": ["3"]
+        },
+        {
+          "id": "linear-algebra",
+          "type": "OR",
+          "name": "Linear Algebra",
+          "hours": 2,
+          "min_grade": "C",
+          "notes": ["MATH 1553 (2h) is the baseline option. MATH 1554 (4h) or MATH 1564 (4h) may be substituted, adding 2 extra hours to degree total."],
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1553" } },
+            { "type": "COURSE", "course": { "code": "MATH 1554" } },
+            { "type": "COURSE", "course": { "code": "MATH 1564" } }
+          ],
+          "footnote_refs": ["3"]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9,
+          "notes": ["The required Economics course (footnote 6) may be applied toward these 9 Social Sciences credit hours. Discuss with advisor."],
+          "footnote_refs": ["6"]
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "coe-2001",
+          "type": "COURSE",
+          "course": { "code": "COE 2001" },
+          "min_grade": "C",
+          "footnote_refs": ["3"]
+        },
+        {
+          "id": "math-2551",
+          "type": "COURSE",
+          "course": { "code": "MATH 2551" }
+        },
+        {
+          "id": "math-2552",
+          "type": "COURSE",
+          "course": { "code": "MATH 2552" },
+          "min_grade": "C",
+          "footnote_refs": ["3"]
+        },
+        {
+          "id": "chem-1310",
+          "type": "COURSE",
+          "course": { "code": "CHEM 1310" },
+          "min_grade": "C",
+          "footnote_refs": ["3"]
+        },
+        {
+          "id": "bios-1107",
+          "type": "AND",
+          "name": "Biological Principles + Lab",
+          "hours": 4,
+          "children": [
+            { "type": "COURSE", "course": { "code": "BIOS 1107" } },
+            { "type": "COURSE", "course": { "code": "BIOS 1107L" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Major Requirements",
+      "section_hours": 32,
+      "notes": "Ethics course (3h) satisfies hours within Arts, Humanities, and Ethics section (footnote 1) and is not counted here. Economics course (3h) may satisfy 3 of the 9 Social Sciences hours (footnote 6) and is not counted here. Students must earn a 2.0 average in all CEE courses.",
+      "requirements": [
+        {
+          "id": "ethics",
+          "type": "SELECT_HOURS",
+          "name": "Ethics Requirement",
+          "hours_required": 3,
+          "notes": ["One Ethics course required; satisfies hours within Arts, Humanities, and Ethics (HUM) section. See GT catalog for approved Ethics course list."],
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "economics",
+          "type": "OR",
+          "name": "Economics Requirement",
+          "hours": 3,
+          "notes": ["May also be applied toward Core IMPACTS Social Science credit hours. Discuss with advisor."],
+          "children": [
+            { "type": "COURSE", "course": { "code": "ECON 2100" } },
+            { "type": "COURSE", "course": { "code": "ECON 2101" } },
+            { "type": "COURSE", "course": { "code": "ECON 2105" } },
+            { "type": "COURSE", "course": { "code": "ECON 2106" } }
+          ],
+          "footnote_refs": ["6"]
+        },
+        {
+          "id": "cee-1070",
+          "type": "COURSE",
+          "course": { "code": "CEE 1070" }
+        },
+        {
+          "id": "cee-1090",
+          "type": "COURSE",
+          "course": { "code": "CEE 1090" }
+        },
+        {
+          "id": "cee-2040",
+          "type": "COURSE",
+          "course": { "code": "CEE 2040" }
+        },
+        {
+          "id": "cee-2090",
+          "type": "COURSE",
+          "course": { "code": "CEE 2090" }
+        },
+        {
+          "id": "cee-2300",
+          "type": "COURSE",
+          "course": { "code": "CEE 2300" }
+        },
+        {
+          "id": "cee-3040",
+          "type": "COURSE",
+          "course": { "code": "CEE 3040" }
+        },
+        {
+          "id": "cee-3090",
+          "type": "COURSE",
+          "course": { "code": "CEE 3090" }
+        },
+        {
+          "id": "cee-3340",
+          "type": "COURSE",
+          "course": { "code": "CEE 3340" }
+        },
+        {
+          "id": "cee-3770",
+          "type": "OR",
+          "name": "Statistics and Applications",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CEE 3770" } },
+            { "type": "COURSE", "course": { "code": "ISYE 3770" } }
+          ]
+        },
+        {
+          "id": "cee-4090",
+          "type": "COURSE",
+          "course": { "code": "CEE 4090" }
+        },
+        {
+          "id": "cee-4200",
+          "type": "COURSE",
+          "course": { "code": "CEE 4200" }
+        },
+        {
+          "id": "coe-3001",
+          "type": "COURSE",
+          "course": { "code": "COE 3001" }
+        }
+      ]
+    },
+
+    {
+      "section": "Additional Requirements",
+      "section_hours": 10,
+      "requirements": [
+        {
+          "id": "chem-1315",
+          "type": "COURSE",
+          "course": { "code": "CHEM 1315" }
+        },
+        {
+          "id": "eas-2600",
+          "type": "COURSE",
+          "course": { "code": "EAS 2600" }
+        },
+        {
+          "id": "thermodynamics",
+          "type": "SELECT_N",
+          "name": "Thermodynamics — select one",
+          "count": 1,
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "course": { "code": "CHBE 2130" } },
+            { "type": "COURSE", "course": { "code": "CHEM 3411" } },
+            { "type": "COURSE", "course": { "code": "EAS 3603" } },
+            { "type": "COURSE", "course": { "code": "ME 3322" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Environmental Engineering Technical Elective",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "env-tech-elective",
+          "type": "SELECT_N",
+          "name": "Environmental Engineering Technical Elective — select one",
+          "count": 1,
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "course": { "code": "CEE 4210" } },
+            { "type": "COURSE", "course": { "code": "CEE 3400" } },
+            { "type": "COURSE", "course": { "code": "CEE 4620" } },
+            { "type": "COURSE", "course": { "code": "CEE 4795" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Design Elective",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "design-elective",
+          "type": "SELECT_N",
+          "name": "Design Elective — select one",
+          "count": 1,
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "course": { "code": "CEE 4310" } },
+            { "type": "COURSE", "course": { "code": "CEE 4320" } },
+            { "type": "COURSE", "course": { "code": "CEE 4330" } },
+            { "type": "COURSE", "course": { "code": "CEE 4340" } },
+            { "type": "COURSE", "course": { "code": "CEE 4370" } },
+            { "type": "COURSE", "course": { "code": "CEE 4395" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Technical Elective Focus",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "technical-electives",
+          "type": "SELECT_HOURS",
+          "name": "Technical Electives",
+          "hours_required": 12,
+          "notes": [
+            "Maximum of 3 credit hours of CEE 4699 and CEE 4900 combined may be applied.",
+            "Must earn minimum 49 credit hours from the College of Engineering (40 required + minimum 9 from electives)."
+          ],
+          "options": [
+            { "type": "COURSE", "course": { "code": "BIOS 3380" } },
+            { "type": "COURSE", "course": { "code": "BMED 3400" } },
+            { "type": "COURSE", "course": { "code": "BMED 4757" } },
+            { "type": "COURSE", "course": { "code": "BMED 4758" } },
+            { "type": "COURSE", "course": { "code": "CEE 3010" } },
+            { "type": "COURSE", "course": { "code": "CEE 3020" } },
+            { "type": "COURSE", "course": { "code": "CEE 3051" } },
+            { "type": "COURSE", "course": { "code": "CEE 3052" } },
+            { "type": "COURSE", "course": { "code": "CEE 3400" } },
+            { "type": "COURSE", "course": { "code": "CEE 4000" } },
+            { "type": "COURSE", "course": { "code": "CEE 4005" } },
+            { "type": "COURSE", "course": { "code": "CEE 4100" } },
+            { "type": "COURSE", "course": { "code": "CEE 4160" } },
+            { "type": "COURSE", "course": { "code": "CEE 4180" } },
+            { "type": "COURSE", "course": { "code": "CEE 4210" } },
+            { "type": "COURSE", "course": { "code": "CEE 4211" } },
+            { "type": "COURSE", "course": { "code": "CEE 4225" } },
+            { "type": "COURSE", "course": { "code": "CEE 4300" } },
+            { "type": "COURSE", "course": { "code": "CEE 4310" } },
+            { "type": "COURSE", "course": { "code": "CEE 4320" } },
+            { "type": "COURSE", "course": { "code": "CEE 4330" } },
+            { "type": "COURSE", "course": { "code": "CEE 4340" } },
+            { "type": "COURSE", "course": { "code": "CEE 4350" } },
+            { "type": "COURSE", "course": { "code": "CEE 4360" } },
+            { "type": "COURSE", "course": { "code": "CEE 4370" } },
+            { "type": "COURSE", "course": { "code": "CEE 4395" } },
+            { "type": "COURSE", "course": { "code": "CEE 4405" } },
+            { "type": "COURSE", "course": { "code": "CEE 4420" } },
+            { "type": "COURSE", "course": { "code": "CEE 4430" } },
+            { "type": "COURSE", "course": { "code": "CEE 4460" } },
+            { "type": "COURSE", "course": { "code": "CEE 4560" } },
+            { "type": "COURSE", "course": { "code": "CEE 4600" } },
+            { "type": "COURSE", "course": { "code": "CEE 4620" } },
+            { "type": "COURSE", "course": { "code": "CEE 4660" } },
+            { "type": "COURSE", "course": { "code": "CEE 4670" } },
+            { "type": "COURSE", "course": { "code": "CEE 4795" } },
+            { "type": "COURSE", "course": { "code": "CEE 4699" } },
+            { "type": "COURSE", "course": { "code": "CEE 4900" } },
+            { "type": "COURSE", "course": { "code": "CHBE 3200" } },
+            { "type": "COURSE", "course": { "code": "CHEM 3281" } },
+            { "type": "COURSE", "course": { "code": "CHEM 3511" } },
+            { "type": "COURSE", "course": { "code": "CHEM 4740" } },
+            { "type": "COURSE", "course": { "code": "CP 4210" } },
+            { "type": "COURSE", "course": { "code": "CP 4510" } },
+            { "type": "COURSE", "course": { "code": "EAS 4110" } },
+            { "type": "COURSE", "course": { "code": "EAS 4300" } },
+            { "type": "COURSE", "course": { "code": "EAS 4410" } },
+            { "type": "COURSE", "course": { "code": "EAS 4420" } },
+            { "type": "COURSE", "course": { "code": "EAS 4430" } },
+            { "type": "COURSE", "course": { "code": "EAS 4480" } },
+            { "type": "COURSE", "course": { "code": "EAS 4610" } },
+            { "type": "COURSE", "course": { "code": "EAS 4625" } },
+            { "type": "COURSE", "course": { "code": "EAS 4740" } },
+            { "type": "COURSE", "course": { "code": "ECE 3710" } },
+            { "type": "COURSE", "course": { "code": "ECE 3741" } },
+            { "type": "COURSE", "course": { "code": "ME 4171" } },
+            { "type": "COURSE", "course": { "code": "ME 4172" } },
+            { "type": "COURSE", "course": { "code": "ME 4782" } }
+          ],
+          "footnote_refs": ["4"]
+        }
+      ]
+    },
+
+    {
+      "section": "Approved Electives",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "approved-electives",
+          "type": "SELECT_HOURS",
+          "name": "Approved Electives",
+          "hours_required": 6,
+          "constraints": {
+            "notes": [
+              "Maximum of 3 credit hours of CEE 2699 may be applied.",
+              "Excluded: MATH 1113 and PHYS 2XXX (AP Credit)."
+            ]
+          },
+          "footnote_refs": ["5"]
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "pass_fail_allowed": false,
+    "notes": [
+      "No pass-fail grading allowed for any required course. CS 1171 is the only exception (pass-fail allowed), but it is not a required course for this program.",
+      "CEE 4801 may not be applied toward the degree.",
+      "Students must earn a 2.0 average in all CEE courses.",
+      "Students must earn a minimum of 49 credit hours from the College of Engineering (40 credit hours of required courses plus a minimum of nine credit hours from electives).",
+      "Ethics course (footnote 1) satisfies hours within Arts, Humanities, and Ethics (HUM) section and is not counted separately in Major Requirements hours.",
+      "Economics course (footnote 6) may be applied toward 3 of the 9 Core IMPACTS Social Sciences hours and is not counted separately in Major Requirements hours.",
+      "MATH 1553 (2h) is the baseline linear algebra option; MATH 1554 or MATH 1564 (4h each) may be taken instead, adding 2 extra hours to the degree total. The catalog total of 129 corresponds to MATH 1553.",
+      "If PHYS 2231 is taken instead of PHYS 2211, the extra 1 credit hour goes to Free Electives (footnote 2)."
+    ]
+  },
+
+  "conditional_rules": [],
+
+  "footnotes": {
+    "1": "Students must complete one Ethics course during their program. For the complete list of Ethics courses see GT catalog. The Ethics course satisfies credit hours within the Arts, Humanities, and Ethics (HUM) section.",
+    "2": "If PHYS 2231 is taken, the extra credit hour goes to Free Electives.",
+    "3": "Minimum grade of C required.",
+    "4": "Technical Electives Focus may be chosen from the approved list. Maximum of 3 credit hours of CEE 4699 and CEE 4900 combined. See full list in catalog footnote 4.",
+    "5": "Maximum 3 credit hours of CEE 2699. Excluded: MATH 1113 and PHYS 2XXX (AP Credit).",
+    "6": "Students must complete one of: ECON 2100, ECON 2101, ECON 2105, or ECON 2106. This course may also be applied toward Core IMPACTS Social Science credit hours. Discuss with academic advisor."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/environmental-engineering-bs/",
+    "catalog_notes": "First CEE program file. Single-thread (no thread selection). 15 sections. TMS section_hours=12 uses MATH 1553 (2h) as baseline; MATH 1554/1564 (4h) would add 2h to degree total. Ethics and Economics cross-fulfill HUM and SS sections respectively and are not included in Major Requirements section_hours (32). No pass-fail allowed except CS 1171 (not a required course)."
+  }
+}

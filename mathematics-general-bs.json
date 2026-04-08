@@ -1,0 +1,339 @@
+{
+  "id": "mathematics-general-bs",
+  "name": "Bachelor of Science in Mathematics",
+  "concentration": "General",
+  "total_hours": 122,
+  "max_hours_pass_fail": 11,
+  "sections": [
+    {
+      "id": "wellness",
+      "title": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 2,
+          "options": [
+            { "type": "COURSE", "code": "APPH 1040", "title": "Scientific Foundations of Health", "hours": 2 },
+            { "type": "COURSE", "code": "APPH 1050", "title": "The Science of Physical Activity and Health", "hours": 2 },
+            { "type": "COURSE", "code": "APPH 1060", "title": "Flourishing: Strategies for Well-being and Resilience", "hours": 2 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "title": "Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        { "type": "COURSE", "code": "CS 1301", "title": "Introduction to Computing", "hours": 3 }
+      ]
+    },
+    {
+      "id": "math-quantitative",
+      "title": "Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        { "type": "COURSE", "code": "MATH 1552", "title": "Integral Calculus", "hours": 4 }
+      ]
+    },
+    {
+      "id": "political-science",
+      "title": "Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "code": "HIST 2111", "title": "The United States to 1877", "hours": 3 },
+            { "type": "COURSE", "code": "HIST 2112", "title": "The United States since 1877", "hours": 3 },
+            { "type": "COURSE", "code": "INTA 1200", "title": "American Government in Comparative Perspective", "hours": 3 },
+            { "type": "COURSE", "code": "POL 1101", "title": "Government of the United States", "hours": 3 },
+            { "type": "COURSE", "code": "PUBP 3000", "title": "American Constitutional Issues", "hours": 3 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "humanities",
+      "title": "Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Arts, Humanities, and Ethics",
+          "hours": 6,
+          "notes": "Any approved humanities, arts, or ethics courses."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "type": "COURSE", "code": "ENGL 1101", "title": "English Composition I", "hours": 3 },
+        { "type": "COURSE", "code": "ENGL 1102", "title": "English Composition II", "hours": 3 }
+      ]
+    },
+    {
+      "id": "tech-math-sci",
+      "title": "Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "notes": "Lab Science (8 hrs): two approved 4-credit laboratory science courses. Differential Calculus slot: MATH 1551 or MATH 1550 (2 hrs each). Linear Algebra slot standard = 2 hrs (MATH 1553); if MATH 1554 (4 hrs) or MATH 1564 (4 hrs) is chosen instead, the extra 2 credit hours above the 2-hr slot count toward Free Electives. Footnote 1: if PHYS 2231 is taken as one of the lab sciences, the extra credit hour above what is needed for this section goes toward Free Electives.",
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Laboratory Science",
+          "hours": 8,
+          "footnote_refs": ["1"],
+          "notes": "Two approved laboratory science courses with laboratory components (4 credit hours each). If PHYS 2231 is taken, the extra credit hour above the requirement goes toward Free Electives (footnote 1)."
+        },
+        {
+          "type": "OR",
+          "hours": 2,
+          "options": [
+            { "type": "COURSE", "code": "MATH 1551", "title": "Differential Calculus", "hours": 2 },
+            { "type": "COURSE", "code": "MATH 1550", "title": "Introduction to Differential Calculus", "hours": 2 }
+          ]
+        },
+        {
+          "type": "OR",
+          "hours": 2,
+          "notes": "Standard 2-hr slot. MATH 1554 and MATH 1564 are 4 credit hours — if either is chosen, the 2 extra hours count toward Free Electives rather than this section.",
+          "options": [
+            { "type": "COURSE", "code": "MATH 1553", "title": "Introduction to Linear Algebra", "hours": 2 },
+            { "type": "COURSE", "code": "MATH 1554", "title": "Linear Algebra", "hours": 4 },
+            { "type": "COURSE", "code": "MATH 1564", "title": "Linear Algebra with Abstract Vector Spaces", "hours": 4 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social-sciences",
+      "title": "Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Social Sciences",
+          "hours": 9,
+          "notes": "Any 9 hours from the approved Social Sciences course list."
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "title": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        { "type": "COURSE", "code": "CS 1331", "title": "Introduction to Object-Oriented Programming", "hours": 3 },
+        {
+          "type": "COURSE",
+          "code": "PHYS 2212",
+          "title": "Introduction to Physics II",
+          "hours": 4,
+          "footnote_refs": ["1"],
+          "notes": "If PHYS 2231 (Introduction to Physics II with Lab) is taken instead, the extra credit hour goes toward Free Electives (footnote 1)."
+        },
+        {
+          "type": "OR",
+          "hours": 4,
+          "options": [
+            { "type": "COURSE", "code": "MATH 2551", "title": "Multivariable Calculus", "hours": 4 },
+            { "type": "COURSE", "code": "MATH 2561", "title": "Honors Multivariable Calculus", "hours": 4 }
+          ]
+        },
+        {
+          "type": "OR",
+          "hours": 4,
+          "options": [
+            { "type": "COURSE", "code": "MATH 2552", "title": "Differential Equations", "hours": 4 },
+            { "type": "COURSE", "code": "MATH 2562", "title": "Honors Differential Equations", "hours": 4 }
+          ]
+        },
+        { "type": "COURSE", "code": "MATH 2106", "title": "Foundations of Mathematical Proof", "hours": 3 }
+      ]
+    },
+    {
+      "id": "bridging-courses",
+      "title": "Bridging Courses",
+      "section_hours": 9,
+      "requirements": [
+        { "type": "COURSE", "code": "MATH 3012", "title": "Applied Combinatorics", "hours": 3 },
+        { "type": "COURSE", "code": "MATH 3235", "title": "Linear Algebra", "hours": 3 },
+        { "type": "COURSE", "code": "MATH 3406", "title": "Applied Differential Equations", "hours": 3 }
+      ]
+    },
+    {
+      "id": "upper-level-foundation",
+      "title": "Upper Level Foundation Courses",
+      "section_hours": 9,
+      "requirements": [
+        { "type": "COURSE", "code": "MATH 4107", "title": "Abstract Algebra I", "hours": 3, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "MATH 4317", "title": "Introduction to Real Analysis", "hours": 3, "min_grade": "C", "footnote_refs": ["2"] },
+        { "type": "COURSE", "code": "MATH 4320", "title": "Complex Analysis", "hours": 3, "min_grade": "C", "footnote_refs": ["2"] }
+      ]
+    },
+    {
+      "id": "general-mathematics",
+      "title": "General Mathematics",
+      "section_hours": 21,
+      "notes": "Two-part requirement. Part 1: exactly 4 courses (12 hrs) from Group A. Part 2: 3 additional courses (9 hrs) from Group A or Group B — a course used in Part 1 may not be reused in Part 2. Minimum of 4 courses from Group A must be completed across Parts 1 and 2 combined (Part 1 already guarantees this minimum). MATH 4699 must be an approved topic related to the General Mathematics concentration and may be used at most once across both parts (footnote 3).",
+      "requirements": [
+        {
+          "type": "SELECT_N",
+          "title": "Group A Required Courses (4 courses, 12 hrs)",
+          "count": 4,
+          "hours": 12,
+          "footnote_refs": ["3"],
+          "notes": "All 4 courses must come from Group A. Each is 3 credit hours.",
+          "options": [
+            { "type": "COURSE", "code": "MATH 3236", "title": "Real Analysis I", "hours": 3 },
+            { "type": "COURSE", "code": "MATH 4022", "title": "Introduction to Graph Theory", "hours": 3 },
+            { "type": "COURSE", "code": "MATH 4032", "title": "Combinatorics", "hours": 3 },
+            { "type": "COURSE", "code": "MATH 4108", "title": "Abstract Algebra II", "hours": 3 },
+            { "type": "COURSE", "code": "MATH 4150", "title": "Introduction to Number Theory", "hours": 3 },
+            { "type": "COURSE", "code": "MATH 4210", "title": "Differential Geometry I", "hours": 3 },
+            { "type": "COURSE", "code": "MATH 4221", "title": "[title TBD]", "hours": 3 },
+            { "type": "COURSE", "code": "MATH 4261", "title": "Mathematical Statistics I", "hours": 3 },
+            { "type": "COURSE", "code": "MATH 4318", "title": "Analysis II", "hours": 3 },
+            { "type": "COURSE", "code": "MATH 4347", "title": "Partial Differential Equations I", "hours": 3 },
+            { "type": "COURSE", "code": "MATH 4431", "title": "[title TBD]", "hours": 3 },
+            { "type": "COURSE", "code": "MATH 4432", "title": "[title TBD]", "hours": 3 },
+            { "type": "COURSE", "code": "MATH 4441", "title": "[title TBD]", "hours": 3 },
+            { "type": "COURSE", "code": "MATH 4541", "title": "Dynamics and Bifurcations I", "hours": 3 },
+            { "type": "COURSE", "code": "MATH 4640", "title": "Numerical Analysis I", "hours": 3 }
+          ]
+        },
+        {
+          "type": "SELECT_N",
+          "title": "Group A or Group B Additional Courses (3 courses, 9 hrs)",
+          "count": 3,
+          "hours": 9,
+          "footnote_refs": ["3"],
+          "notes": "Select 3 courses (9 hrs) from Group A or Group B. A course already used in the Group A Required section above may not be reused here. MATH 4699 may only be used once across both parts (footnote 3). CS 4530 appears in the catalog course table but not in the Group B footnote — verify eligibility (see updates.md). MATH 4080 and MATH 4090 count together as a single 3-credit selection; combined hours need verification.",
+          "options": [
+            { "type": "COURSE", "code": "MATH 3236", "title": "Real Analysis I", "hours": 3, "notes": "Group A" },
+            { "type": "COURSE", "code": "MATH 4022", "title": "Introduction to Graph Theory", "hours": 3, "notes": "Group A" },
+            { "type": "COURSE", "code": "MATH 4032", "title": "Combinatorics", "hours": 3, "notes": "Group A" },
+            { "type": "COURSE", "code": "MATH 4108", "title": "Abstract Algebra II", "hours": 3, "notes": "Group A" },
+            { "type": "COURSE", "code": "MATH 4150", "title": "Introduction to Number Theory", "hours": 3, "notes": "Group A" },
+            { "type": "COURSE", "code": "MATH 4210", "title": "Differential Geometry I", "hours": 3, "notes": "Group A" },
+            { "type": "COURSE", "code": "MATH 4221", "title": "[title TBD]", "hours": 3, "notes": "Group A" },
+            { "type": "COURSE", "code": "MATH 4261", "title": "Mathematical Statistics I", "hours": 3, "notes": "Group A" },
+            { "type": "COURSE", "code": "MATH 4318", "title": "Analysis II", "hours": 3, "notes": "Group A" },
+            { "type": "COURSE", "code": "MATH 4347", "title": "Partial Differential Equations I", "hours": 3, "notes": "Group A" },
+            { "type": "COURSE", "code": "MATH 4431", "title": "[title TBD]", "hours": 3, "notes": "Group A" },
+            { "type": "COURSE", "code": "MATH 4432", "title": "[title TBD]", "hours": 3, "notes": "Group A" },
+            { "type": "COURSE", "code": "MATH 4441", "title": "[title TBD]", "hours": 3, "notes": "Group A" },
+            { "type": "COURSE", "code": "MATH 4541", "title": "Dynamics and Bifurcations I", "hours": 3, "notes": "Group A" },
+            { "type": "COURSE", "code": "MATH 4640", "title": "Numerical Analysis I", "hours": 3, "notes": "Group A" },
+            { "type": "COURSE", "code": "MATH 4012", "title": "[title TBD]", "hours": 3, "notes": "Group B" },
+            {
+              "type": "AND",
+              "hours": 3,
+              "footnote_refs": ["3"],
+              "notes": "Group B — MATH 4080 and MATH 4090 taken together count as one 3-credit selection. Combined credit hours need verification.",
+              "options": [
+                { "type": "COURSE", "code": "MATH 4080", "title": "[title TBD]" },
+                { "type": "COURSE", "code": "MATH 4090", "title": "[title TBD]" }
+              ]
+            },
+            { "type": "COURSE", "code": "MATH 4222", "title": "[title TBD]", "hours": 3, "notes": "Group B" },
+            { "type": "COURSE", "code": "MATH 4255", "title": "[title TBD]", "hours": 3, "notes": "Group B" },
+            { "type": "COURSE", "code": "MATH 4262", "title": "[title TBD]", "hours": 3, "notes": "Group B" },
+            { "type": "COURSE", "code": "MATH 4280", "title": "[title TBD]", "hours": 3, "notes": "Group B" },
+            { "type": "COURSE", "code": "MATH 4348", "title": "Partial Differential Equations II", "hours": 3, "notes": "Group B" },
+            { "type": "COURSE", "code": "MATH 4542", "title": "Dynamics and Bifurcations II", "hours": 3, "notes": "Group B" },
+            { "type": "COURSE", "code": "MATH 4580", "title": "Linear Programming", "hours": 3, "notes": "Group B" },
+            { "type": "COURSE", "code": "MATH 4581", "title": "[title TBD]", "hours": 3, "notes": "Group B" },
+            { "type": "COURSE", "code": "MATH 4641", "title": "Numerical Methods for ODEs", "hours": 3, "notes": "Group B" },
+            { "type": "COURSE", "code": "MATH 4699", "title": "Undergraduate Research", "hours": 3, "footnote_refs": ["3"], "notes": "Group B — approved topic required; may be used at most once across both General Mathematics parts." },
+            { "type": "COURSE", "code": "MATH 4755", "title": "[title TBD]", "hours": 3, "notes": "Group B" },
+            { "type": "COURSE", "code": "MATH 4777", "title": "[title TBD]", "hours": 3, "notes": "Group B" },
+            { "type": "COURSE", "code": "MATH 4782", "title": "[title TBD]", "hours": 3, "notes": "Group B" },
+            { "type": "COURSE", "code": "MATH 4801", "title": "Special Topics", "hours": 3, "notes": "Group B" },
+            { "type": "COURSE", "code": "MATH 4802", "title": "Special Topics", "hours": 3, "notes": "Group B" },
+            {
+              "type": "OR",
+              "hours": 3,
+              "notes": "Group B — Design and Analysis of Algorithms or Honors equivalent.",
+              "options": [
+                { "type": "COURSE", "code": "CS 3510", "title": "Design and Analysis of Algorithms", "hours": 3 },
+                { "type": "COURSE", "code": "CS 3511", "title": "Design and Analysis of Algorithms (Honors)", "hours": 3 }
+              ]
+            },
+            { "type": "COURSE", "code": "CS 4510", "title": "Automata and Complexity", "hours": 3, "notes": "Group B" },
+            { "type": "COURSE", "code": "CS 4530", "title": "[title TBD]", "hours": 3, "notes": "Group B — appears in catalog course table but not in Group B footnote. Verify eligibility." },
+            { "type": "COURSE", "code": "CS 4540", "title": "Advanced Algorithms", "hours": 3, "notes": "Group B" },
+            { "type": "COURSE", "code": "CS 4641", "title": "Machine Learning", "hours": 3, "notes": "Group B" },
+            { "type": "COURSE", "code": "CX 4140", "title": "[title TBD]", "hours": 3, "notes": "Group B" },
+            { "type": "COURSE", "code": "CX 4240", "title": "[title TBD]", "hours": 3, "notes": "Group B" },
+            { "type": "COURSE", "code": "ECON 3161", "title": "[title TBD]", "hours": 3, "notes": "Group B" },
+            { "type": "COURSE", "code": "ECON 4180", "title": "[title TBD]", "hours": 3, "notes": "Group B" },
+            { "type": "COURSE", "code": "ISYE 3133", "title": "Engineering Optimization", "hours": 3, "notes": "Group B" },
+            { "type": "COURSE", "code": "ISYE 4031", "title": "Regression and Forecasting", "hours": 3, "notes": "Group B" },
+            { "type": "COURSE", "code": "ISYE 4133", "title": "[title TBD]", "hours": 3, "notes": "Group B" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eng-sci-electives",
+      "title": "Engineering or Science Electives",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Engineering or Science Electives",
+          "hours": 9,
+          "footnote_refs": ["4", "5"],
+          "notes": "Must be 3000-level or higher from: BIOS, CHEM, EAS, PHYS, PSYC, ECON, CS, CX, AE, BMED, CEE, CHBE, ECE, ISYE, MSE, ME. Excluded: CEE 3770, ISYE 3770, CS 4001, CS 4002 (footnote 4). At least two of the three courses must be from the same school/department (footnote 5)."
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "title": "Free Electives",
+      "section_hours": 11,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Free Electives",
+          "hours": 11,
+          "pass_fail_allowed": true,
+          "footnote_refs": ["6"],
+          "notes": "Pass/fail grading allowed. Excluded: MATH 1113, MATH 11X3 (any 1000-level MATH course matching the 11x3 pattern), MATH 3670, CEE 3770, ISYE 3770 (footnote 6). If PHYS 2231 taken instead of PHYS 2212, the extra 1 credit hour applies here. If MATH 1554 or MATH 1564 chosen in TMS, the extra 2 credit hours apply here."
+        }
+      ]
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "1",
+      "text": "If PHYS 2231 (Introduction to Physics II with Lab) is taken instead of PHYS 2212 (Introduction to Physics II), the extra credit hour goes toward Free Electives. Similarly, if PHYS 2231 is taken as one of the TMS Lab Science courses, any credit hour above what is needed for the TMS Lab Science slot goes toward Free Electives."
+    },
+    {
+      "id": "2",
+      "text": "Minimum grade of C required for MATH 4107, MATH 4317, and MATH 4320."
+    },
+    {
+      "id": "3",
+      "text": "MATH 4699 (Undergraduate Research) must be an approved topic related to the General Mathematics concentration and may be used at most once across the two General Mathematics parts (Group A Required + Group A or B Additional)."
+    },
+    {
+      "id": "4",
+      "text": "Engineering or Science Electives must be 3000-level or higher from the following departments: BIOS, CHEM, EAS, PHYS, PSYC, ECON, CS, CX, AE, BMED, CEE, CHBE, ECE, ISYE, MSE, ME. CEE 3770, ISYE 3770, CS 4001, and CS 4002 are not allowed toward this requirement."
+    },
+    {
+      "id": "5",
+      "text": "At least two of the three Engineering or Science Elective courses must be from the same school/department."
+    },
+    {
+      "id": "6",
+      "text": "The following courses are not allowed as Free Electives: MATH 1113, MATH 11X3 (any 1000-level MATH course with the 11x3 pattern), MATH 3670, CEE 3770, ISYE 3770."
+    }
+  ]
+}

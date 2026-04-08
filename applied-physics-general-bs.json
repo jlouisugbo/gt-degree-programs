@@ -1,0 +1,231 @@
+{
+  "program_id": "applied-physics-general-bs",
+  "program_name": "Bachelor of Science in Applied Physics - General",
+  "program_url": "",
+  "college": "College of Sciences",
+  "school": "School of Physics",
+  "degree_type": "BS",
+  "total_hours": 122,
+  "catalog_year": "2025-2026",
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040", "name": "Scientific Foundations of Health", "hours": 2 } },
+            { "type": "COURSE", "course": { "code": "APPH 1050", "name": "The Science of Physical Activity and Health", "hours": 2 } },
+            { "type": "COURSE", "course": { "code": "APPH 1060", "name": "Flourishing: Strategies for Well-being and Resilience", "hours": 2 } }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "OR",
+          "name": "Institutional Priority",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 1301", "name": "Introduction to Computing", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "CS 1371", "name": "Computing for Engineers", "hours": 3 } }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552", "name": "Integral Calculus", "hours": 4 }
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111", "name": "The United States to 1877", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "HIST 2112", "name": "The United States since 1877", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "INTA 1200", "name": "American Government in Comparative Perspective", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "POL 1101", "name": "Government of the United States", "hours": 3 } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000", "name": "American Constitutional Issues", "hours": 3 } }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101", "name": "English Composition I", "hours": 3 } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102", "name": "English Composition II", "hours": 3 } }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "requirements": [
+        { "type": "COURSE", "course": { "code": "PHYS 2211", "name": "Principles of Physics I", "hours": 4 }, "footnote_refs": ["1"] },
+        { "type": "COURSE", "course": { "code": "PHYS 2212", "name": "Principles of Physics II", "hours": 4 }, "footnote_refs": ["5"] },
+        { "type": "COURSE", "course": { "code": "MATH 1551", "name": "Differential Calculus", "hours": 2 } },
+        {
+          "id": "linear-algebra",
+          "type": "OR",
+          "name": "Linear Algebra",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1553", "name": "Introduction to Linear Algebra", "hours": 2 } },
+            { "type": "COURSE", "course": { "code": "MATH 1554", "name": "Linear Algebra", "hours": 4 } },
+            { "type": "COURSE", "course": { "code": "MATH 1564", "name": "Linear Algebra with Abstract Vector Spaces", "hours": 4 } }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9
+        }
+      ]
+    },
+    {
+      "section": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        { "type": "COURSE", "course": { "code": "MATH 2551", "name": "Multivariable Calculus", "hours": 4 } },
+        { "type": "COURSE", "course": { "code": "MATH 2552", "name": "Differential Equations", "hours": 4 } },
+        {
+          "id": "chem-1310",
+          "type": "OR",
+          "name": "General Chemistry",
+          "hours": 4,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 1310", "name": "Principles of General Chemistry for Engineers", "hours": 4 } },
+            { "type": "COURSE", "course": { "code": "CHEM 1211K", "name": "Chemical Principles I", "hours": 4 } }
+          ]
+        },
+        { "type": "COURSE", "course": { "code": "PHYS 2213", "name": "Introduction to Modern Physics", "hours": 3 } },
+        {
+          "id": "phys-2xxx-math-2106",
+          "type": "SELECT_HOURS",
+          "name": "Any PHYS 2XXX not specified or MATH 2106",
+          "hours_required": 3,
+          "options": []
+        }
+      ]
+    },
+    {
+      "section": "Upper-Level Physics",
+      "section_hours": 29,
+      "requirements": [
+        { "type": "COURSE", "course": { "code": "PHYS 3120", "name": "Computational Physics", "hours": 3 } },
+        { "type": "COURSE", "course": { "code": "PHYS 3122", "name": "Electrostatics and Magnetostatics", "hours": 3 } },
+        { "type": "COURSE", "course": { "code": "PHYS 3123", "name": "Electrodynamics", "hours": 3 } },
+        { "type": "COURSE", "course": { "code": "PHYS 3141", "name": "Thermodynamics", "hours": 3 } },
+        { "type": "COURSE", "course": { "code": "PHYS 3143", "name": "Quantum Mechanics I", "hours": 3 } },
+        { "type": "COURSE", "course": { "code": "PHYS 3201", "name": "Classical Mechanics I", "hours": 3 } },
+        { "type": "COURSE", "course": { "code": "PHYS 3208", "name": "Modern Optics Laboratory", "hours": 3 } },
+        { "type": "COURSE", "course": { "code": "PHYS 3209", "name": "Electronics I", "hours": 3 } },
+        { "type": "COURSE", "course": { "code": "PHYS 4321", "name": "Advanced Laboratory I", "hours": 3 } },
+        { "type": "COURSE", "course": { "code": "PHYS 4604", "name": "Professional Development", "hours": 1 } },
+        { "type": "COURSE", "course": { "code": "PHYS 4605", "name": "Scientific Communication", "hours": 1 } }
+      ]
+    },
+    {
+      "section": "Physics or Technical Electives",
+      "section_hours": 15,
+      "requirements": [
+        {
+          "id": "physics-technical-electives",
+          "type": "SELECT_HOURS",
+          "name": "Physics or Technical Electives",
+          "hours_required": 15,
+          "options": [],
+          "notes": [
+            "Any PHYS course, CHEM 3411, CHEM 3412, CHEM 3511, EAS 2750, EAS 4300, EAS 4430, MATH 2106, MATH 3215, MATH 3235, MATH 4320, MATH 4347, MATH 4348, MATH 4581, NRE 3301, NRE 4610",
+            "Maximum of six credit hours below 3000-level",
+            "Maximum of nine credit hours of PHYS 2699 or PHYS 4699"
+          ],
+          "footnote_refs": ["2", "3", "4"]
+        }
+      ]
+    },
+    {
+      "section": "Free Electives",
+      "section_hours": 15,
+      "requirements": [
+        {
+          "id": "free-electives",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives",
+          "hours_required": 15,
+          "pass_fail_allowed": true,
+          "options": []
+        }
+      ]
+    }
+  ],
+  "global_constraints": {
+    "min_grade_upper_physics": "2.0 in all PHYS classes 3000-level or higher"
+  },
+  "conditional_rules": [
+    {
+      "if_completed": { "code": "PHYS 2231" },
+      "additional_hours_to": "physics-technical-electives",
+      "description": "If PHYS 2231 is taken, extra hour goes towards Physics or Technical Electives"
+    },
+    {
+      "if_completed": { "code": "PHYS 2232" },
+      "additional_hours_to": "physics-technical-electives",
+      "description": "If PHYS 2232 is taken, extra hour goes toward Physics Electives"
+    }
+  ],
+  "footnotes": {
+    "1": "If PHYS 2231 is taken, extra hour goes towards Physics or Technical Electives",
+    "2": "Any PHYS course, CHEM 3411, CHEM 3412, CHEM 3511, EAS 2750, EAS 4300, EAS 4430, MATH 2106, MATH 3215, MATH 3235, MATH 4320, MATH 4347, MATH 4348, MATH 4581, NRE 3301, NRE 4610",
+    "3": "Maximum of six credit hours below 3000-level",
+    "4": "Maximum of nine credit hours of PHYS 2699 or PHYS 4699",
+    "5": "If PHYS 2232 is taken, extra hour goes toward Physics Electives"
+  },
+  "metadata": {
+    "last_updated": "2025-02-20",
+    "version": "1.0.0"
+  }
+}

@@ -1,0 +1,452 @@
+{
+  "program_id": "civil-engineering-construction-infrastructure-bs",
+  "program_name": "Bachelor of Science in Civil Engineering - Construction and Infrastructure Systems Engineering",
+  "program_url": "https://catalog.gatech.edu/programs/civil-engineering-construction-infrastructure-bs/",
+  "college": "College of Engineering",
+  "school": "School of Civil and Environmental Engineering",
+  "degree_type": "BS",
+  "total_hours": 128,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "COURSE",
+          "course": { "code": "CS 1371" }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552" },
+          "min_grade": "C",
+          "footnote_refs": ["3"]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "phys-2211",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2211" },
+          "min_grade": "C",
+          "footnote_refs": ["2", "3"]
+        },
+        {
+          "id": "phys-2212",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2212" }
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551" },
+          "min_grade": "C",
+          "footnote_refs": ["3"]
+        },
+        {
+          "id": "linear-algebra",
+          "type": "OR",
+          "name": "Linear Algebra",
+          "hours": 2,
+          "min_grade": "C",
+          "footnote_refs": ["3"],
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1553" } },
+            { "type": "COURSE", "course": { "code": "MATH 1554" } },
+            { "type": "COURSE", "course": { "code": "MATH 1564" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9,
+          "notes": [
+            "The required Economics course (ECON 2100, 2101, 2105, or 2106) may also be applied toward 3 of these 9 hours. Discuss with your advisor to plan the most efficient path."
+          ],
+          "footnote_refs": ["6"]
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "coe-2001",
+          "type": "COURSE",
+          "course": { "code": "COE 2001" },
+          "min_grade": "C",
+          "footnote_refs": ["3"]
+        },
+        {
+          "id": "math-2551",
+          "type": "COURSE",
+          "course": { "code": "MATH 2551" }
+        },
+        {
+          "id": "math-2552",
+          "type": "COURSE",
+          "course": { "code": "MATH 2552" },
+          "min_grade": "C",
+          "footnote_refs": ["3"]
+        },
+        {
+          "id": "chem-1310",
+          "type": "COURSE",
+          "course": { "code": "CHEM 1310" },
+          "min_grade": "C",
+          "footnote_refs": ["3"]
+        },
+        {
+          "id": "biology-earth-elective",
+          "type": "OR",
+          "name": "Biology or Earth Science",
+          "hours": 4,
+          "children": [
+            {
+              "type": "AND",
+              "children": [
+                { "type": "COURSE", "course": { "code": "BIOS 1107" } },
+                { "type": "COURSE", "course": { "code": "BIOS 1107L" } }
+              ]
+            },
+            {
+              "type": "AND",
+              "children": [
+                { "type": "COURSE", "course": { "code": "BIOS 1108" } },
+                { "type": "COURSE", "course": { "code": "BIOS 1108L" } }
+              ]
+            },
+            { "type": "COURSE", "course": { "code": "EAS 2600" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Major Requirements",
+      "section_hours": 32,
+      "requirements": [
+        {
+          "id": "ethics-req",
+          "type": "SELECT_HOURS",
+          "name": "Ethics Requirement",
+          "hours_required": 3,
+          "footnote_refs": ["1"],
+          "notes": [
+            "One Ethics course required. See https://catalog.gatech.edu for the approved Ethics course list."
+          ],
+          "options": []
+        },
+        {
+          "id": "economics-req",
+          "type": "OR",
+          "name": "Economics Requirement",
+          "hours": 3,
+          "footnote_refs": ["6"],
+          "children": [
+            { "type": "COURSE", "course": { "code": "ECON 2100" } },
+            { "type": "COURSE", "course": { "code": "ECON 2101" } },
+            { "type": "COURSE", "course": { "code": "ECON 2105" } },
+            { "type": "COURSE", "course": { "code": "ECON 2106" } }
+          ]
+        },
+        {
+          "id": "cee-1070",
+          "type": "COURSE",
+          "course": { "code": "CEE 1070" }
+        },
+        {
+          "id": "cee-1090",
+          "type": "COURSE",
+          "course": { "code": "CEE 1090" }
+        },
+        {
+          "id": "cee-2040",
+          "type": "COURSE",
+          "course": { "code": "CEE 2040" }
+        },
+        {
+          "id": "cee-2090",
+          "type": "COURSE",
+          "course": { "code": "CEE 2090" }
+        },
+        {
+          "id": "cee-2300",
+          "type": "COURSE",
+          "course": { "code": "CEE 2300" }
+        },
+        {
+          "id": "cee-3020",
+          "type": "COURSE",
+          "course": { "code": "CEE 3020" }
+        },
+        {
+          "id": "cee-3040",
+          "type": "COURSE",
+          "course": { "code": "CEE 3040" }
+        },
+        {
+          "id": "cee-3090",
+          "type": "COURSE",
+          "course": { "code": "CEE 3090" }
+        },
+        {
+          "id": "stats",
+          "type": "OR",
+          "name": "Statistics",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CEE 3770" } },
+            { "type": "COURSE", "course": { "code": "ISYE 3770" } },
+            { "type": "COURSE", "course": { "code": "MATH 3670" } }
+          ]
+        },
+        {
+          "id": "cee-4090",
+          "type": "COURSE",
+          "course": { "code": "CEE 4090" }
+        }
+      ]
+    },
+
+    {
+      "section": "College of Engineering Requirements",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "coe-3001",
+          "type": "COURSE",
+          "course": { "code": "COE 3001" }
+        }
+      ]
+    },
+
+    {
+      "section": "Construction and Infrastructure Systems Engineering Concentration",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "cee-4100",
+          "type": "COURSE",
+          "course": { "code": "CEE 4100" }
+        },
+        {
+          "id": "concentration-electives",
+          "type": "SELECT_N",
+          "name": "Concentration Electives",
+          "count": 3,
+          "hours": 9,
+          "notes": [
+            "Graduate-level courses (CEE 6xxx, CEE 8813 special topics) require advisor approval and may not appear in the standard course catalog."
+          ],
+          "options": [
+            { "type": "COURSE", "course": { "code": "CEE 4050" } },
+            { "type": "COURSE", "course": { "code": "CEE 4110" } },
+            { "type": "COURSE", "course": { "code": "CEE 4120" } },
+            { "type": "COURSE", "course": { "code": "CEE 4130" } },
+            { "type": "COURSE", "course": { "code": "CEE 4140" } },
+            { "type": "COURSE", "course": { "code": "CEE 4150" } },
+            { "type": "COURSE", "course": { "code": "CEE 4160" } },
+            { "type": "COURSE", "course": { "code": "CEE 4161" } },
+            { "type": "COURSE", "course": { "code": "CEE 4170" } },
+            { "type": "COURSE", "course": { "code": "CEE 4180" } },
+            { "type": "COURSE", "course": { "code": "CEE 4005" } },
+            { "type": "COURSE", "course": { "code": "CEE 4803" } },
+            { "type": "COURSE", "course": { "code": "CEE 6125" } },
+            { "type": "COURSE", "course": { "code": "CEE 6651" } },
+            { "type": "COURSE", "course": { "code": "CEE 6652" } },
+            { "type": "COURSE", "course": { "code": "CEE 6185" } },
+            { "type": "COURSE", "course": { "code": "CEE 8813" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "CE Breadth Electives",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "ce-breadth-electives",
+          "type": "SELECT_N",
+          "name": "CE Breadth Electives",
+          "count": 2,
+          "hours": 6,
+          "options": [
+            { "type": "COURSE", "course": { "code": "CEE 3051" } },
+            { "type": "COURSE", "course": { "code": "CEE 4200" } },
+            { "type": "COURSE", "course": { "code": "CEE 4300" } },
+            { "type": "COURSE", "course": { "code": "CEE 3400" } },
+            { "type": "COURSE", "course": { "code": "CEE 4600" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "CE Technical Electives",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "ce-technical-electives",
+          "type": "SELECT_HOURS",
+          "name": "CE Electives",
+          "hours_required": 9,
+          "footnote_refs": ["4"],
+          "constraints": "Any 3000-level or higher CEE course except CEE 4801, CEE 8811, and CEE 8812. Maximum 3 credit hours of CEE 4699 and CEE 4900 combined. Only one non-CEE course allowed, from: CHBE 2130, ME 3322, MSE 3001, COA 4010, CP 4010, CP 4020, CP 4310, CP 4510.",
+          "options": []
+        }
+      ]
+    },
+
+    {
+      "section": "Approved Electives",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "approved-electives",
+          "type": "SELECT_HOURS",
+          "name": "Approved Electives",
+          "hours_required": 6,
+          "footnote_refs": ["5"],
+          "constraints": "Maximum 3 credit hours of CEE 2699 allowed. MATH 1113, PHYS 2802, and PHYS 2XXX AP credit are not allowed.",
+          "options": []
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "max_hours_pass_fail": 0,
+    "excluded_courses": ["CEE 4801"],
+    "notes": [
+      "No pass-fail allowed except CS 1171. Students must earn a 2.0 average in all CEE courses."
+    ]
+  },
+
+  "conditional_rules": [
+    {
+      "if_completed": { "code": "ECON 2100" },
+      "then_fulfills": ["social-sciences"],
+      "description": "ECON 2100 (Economics Requirement) also satisfies 3 hours of Core IMPACTS Social Science."
+    },
+    {
+      "if_completed": { "code": "ECON 2101" },
+      "then_fulfills": ["social-sciences"],
+      "description": "ECON 2101 (Economics Requirement) also satisfies 3 hours of Core IMPACTS Social Science."
+    },
+    {
+      "if_completed": { "code": "ECON 2105" },
+      "then_fulfills": ["social-sciences"],
+      "description": "ECON 2105 (Economics Requirement) also satisfies 3 hours of Core IMPACTS Social Science."
+    },
+    {
+      "if_completed": { "code": "ECON 2106" },
+      "then_fulfills": ["social-sciences"],
+      "description": "ECON 2106 (Economics Requirement) also satisfies 3 hours of Core IMPACTS Social Science."
+    }
+  ],
+
+  "footnotes": {
+    "1": "Students must complete one Ethics course during their program. See the GT catalog Ethics course list for approved options.",
+    "2": "If PHYS 2231 (5 credit hours) is taken in place of PHYS 2211, the extra credit hour applies to Approved Electives.",
+    "3": "Minimum grade of C is required.",
+    "4": "CE Technical Electives: any 3000-level or higher CEE course, except CEE 4801, CEE 8811, and CEE 8812. Maximum of 3 credit hours of CEE 4699 and CEE 4900 combined. Only one non-CEE course is allowed, chosen from: CHBE 2130, ME 3322, MSE 3001, COA 4010, CP 4010, CP 4020, CP 4310, CP 4510.",
+    "5": "Approved Electives: maximum 3 credit hours of CEE 2699 allowed. MATH 1113, PHYS 2802, and PHYS 2XXX AP credit are not allowed.",
+    "6": "Students must complete one course from ECON 2100, 2101, 2105, or 2106. Any of these courses may also be applied toward 3 hours of Core IMPACTS Social Science credit. Discuss with your advisor to plan the most efficient path."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/civil-engineering-construction-infrastructure-bs/"
+  }
+}

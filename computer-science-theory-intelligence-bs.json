@@ -1,0 +1,368 @@
+{
+  "id": "computer-science-theory-intelligence-bs",
+  "name": "Bachelor of Science in Computer Science",
+  "concentration": "Thread: Theory and Intelligence",
+  "total_hours": 126,
+  "max_hours_pass_fail": 7,
+  "sections": [
+    {
+      "id": "wellness",
+      "title": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 2,
+          "options": [
+            { "type": "COURSE", "code": "APPH 1040", "title": "Scientific Foundations of Health", "hours": 2 },
+            { "type": "COURSE", "code": "APPH 1050", "title": "The Science of Physical Activity and Health", "hours": 2 },
+            { "type": "COURSE", "code": "APPH 1060", "title": "Flourishing: Strategies for Well-being and Resilience", "hours": 2 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutional-priority",
+      "title": "Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        { "type": "COURSE", "code": "CS 1301", "title": "Introduction to Computing", "hours": 3, "footnote_refs": ["1"], "min_grade": "C" }
+      ]
+    },
+    {
+      "id": "math-quantitative",
+      "title": "Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        { "type": "COURSE", "code": "MATH 1552", "title": "Integral Calculus", "hours": 4 }
+      ]
+    },
+    {
+      "id": "political-science",
+      "title": "Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "type": "OR",
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "code": "HIST 2111", "title": "The United States to 1877", "hours": 3 },
+            { "type": "COURSE", "code": "HIST 2112", "title": "The United States since 1877", "hours": 3 },
+            { "type": "COURSE", "code": "INTA 1200", "title": "American Government in Comparative Perspective", "hours": 3 },
+            { "type": "COURSE", "code": "POL 1101", "title": "Government of the United States", "hours": 3 },
+            { "type": "COURSE", "code": "PUBP 3000", "title": "American Constitutional Issues", "hours": 3 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "humanities",
+      "title": "Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        { "type": "CATEGORY", "title": "Any Humanities", "hours": 6 }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "type": "COURSE", "code": "ENGL 1101", "title": "English Composition I", "hours": 3 },
+        { "type": "COURSE", "code": "ENGL 1102", "title": "English Composition II", "hours": 3 }
+      ]
+    },
+    {
+      "id": "tech-math-sci",
+      "title": "Technology, Mathematics, and Sciences",
+      "section_hours": 14,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Lab Sciences",
+          "hours": 8,
+          "footnote_refs": ["2"],
+          "notes": "Two of the three lab sciences taken (including PHYS 2211 in Field of Study) must form a sequence."
+        },
+        { "type": "COURSE", "code": "MATH 1551", "title": "Differential Calculus", "hours": 2 },
+        {
+          "type": "OR",
+          "hours": 4,
+          "footnote_refs": ["4"],
+          "options": [
+            {
+              "type": "COURSE",
+              "code": "MATH 1554",
+              "title": "Linear Algebra",
+              "hours": 4,
+              "notes": "2 of the 4 credit hours may count toward Field of Study per footnote 4."
+            },
+            { "type": "COURSE", "code": "MATH 1564", "title": "Linear Algebra with Abstract Vector Spaces", "hours": 4 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social-sciences",
+      "title": "Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Any Social Sciences",
+          "hours": 9,
+          "footnote_refs": ["5"],
+          "notes": "PSYC 1101 is highly encouraged — it is a prerequisite for PSYC 3040 (Embodied Intelligence option in Concentration) and may satisfy 3 Social Sciences credit hours."
+        }
+      ]
+    },
+    {
+      "id": "field-of-study",
+      "title": "Field of Study",
+      "section_hours": 16,
+      "requirements": [
+        {
+          "type": "COURSE",
+          "code": "PHYS 2211",
+          "title": "Principles of Physics I",
+          "hours": 4,
+          "footnote_refs": ["2"],
+          "notes": "Counts as one lab science toward the two-of-three sequence requirement."
+        },
+        { "type": "COURSE", "code": "CS 1100", "title": "Freshman Leap Seminar", "hours": 1 },
+        { "type": "COURSE", "code": "CS 1331", "title": "Introduction to Object Oriented Programming", "hours": 3, "footnote_refs": ["1"], "min_grade": "C" },
+        { "type": "COURSE", "code": "CS 1332", "title": "Data Structures and Algorithms for Applications", "hours": 3, "footnote_refs": ["1"], "min_grade": "C" },
+        {
+          "type": "OR",
+          "hours": 3,
+          "footnote_refs": ["1"],
+          "min_grade": "C",
+          "options": [
+            { "type": "COURSE", "code": "CS 2050", "title": "Introduction to Discrete Mathematics for Computer Science", "hours": 3 },
+            { "type": "COURSE", "code": "CS 2051", "title": "Honors - Introduction to Discrete Mathematics for Computer Science", "hours": 3 }
+          ]
+        },
+        {
+          "type": "COURSE",
+          "code": "MATH 2550",
+          "title": "Introduction to Multivariable Calculus",
+          "hours": 2,
+          "footnote_refs": ["4"],
+          "notes": "When MATH 1554 is taken, 2 hrs may count here per footnote 4."
+        }
+      ]
+    },
+    {
+      "id": "major-requirements",
+      "title": "Major Requirements",
+      "section_hours": 12,
+      "requirements": [
+        { "type": "COURSE", "code": "CS 2340", "title": "Objects and Design", "hours": 3, "footnote_refs": ["1"], "min_grade": "C" },
+        {
+          "type": "SELECT_N",
+          "id": "professionalism-ethics",
+          "title": "Professionalism/Ethics (select one)",
+          "count": 1,
+          "hours": 3,
+          "footnote_refs": ["1"],
+          "min_grade": "C",
+          "options": [
+            { "type": "COURSE", "code": "CS 3001", "title": "Computing, Society, and Professionalism", "hours": 3 },
+            { "type": "COURSE", "code": "CS 4001", "title": "Computing, Society, and Professionalism", "hours": 3 },
+            { "type": "COURSE", "code": "CS 4002", "title": "Robots and Society", "hours": 3 },
+            { "type": "COURSE", "code": "CS 4003", "title": "AI, Ethics, and Society", "hours": 3 },
+            { "type": "COURSE", "code": "CS 4726", "title": "Privacy, Technology, Policy, and Law", "hours": 3 },
+            { "type": "COURSE", "code": "SLS 3110", "title": "Technology and Sustainable Community Development", "hours": 3 }
+          ]
+        },
+        {
+          "type": "SPECIALIZATION",
+          "id": "junior-design",
+          "title": "Junior Design Options (Capstone)",
+          "hours": 6,
+          "footnote_refs": ["3"],
+          "notes": "Students must pick one option and may not change. Six credits count toward Major Requirements.",
+          "tracks": [
+            {
+              "id": "option-1",
+              "title": "Option 1 — Junior Design Studios",
+              "hours": 6,
+              "courses": [
+                { "type": "COURSE", "code": "LMC 3432", "title": "Writing for New Media", "hours": 2 },
+                { "type": "COURSE", "code": "LMC 3431", "title": "Writing for New Media I", "hours": 2 },
+                { "type": "COURSE", "code": "CS 3311", "title": "Junior Design: Computing and Society", "hours": 1 },
+                { "type": "COURSE", "code": "CS 3312", "title": "Junior Design: Technical Communication for Computing", "hours": 1 }
+              ]
+            },
+            {
+              "id": "option-2",
+              "title": "Option 2 — VIP + Communication",
+              "hours": 8,
+              "notes": "5 total VIP credit hours (at least 3 semesters). 6 hours count toward Junior Design; 2 VIP hours may be used as free electives.",
+              "courses": [
+                { "type": "CATEGORY", "title": "ECE VIP Courses (3 semesters minimum, 5 total credit hours)", "hours": 5 },
+                { "type": "COURSE", "code": "LMC 3403", "title": "Technical Communication for CS", "hours": 3 }
+              ]
+            },
+            {
+              "id": "option-3",
+              "title": "Option 3 — Georgia Tech Research Option",
+              "hours": 6,
+              "courses": [
+                { "type": "CATEGORY", "title": "Georgia Tech Research Option", "hours": 6 }
+              ]
+            },
+            {
+              "id": "option-4",
+              "title": "Option 4 — CREATE-X / I2P",
+              "hours": 9,
+              "notes": "9 total hours. 6 count toward Junior Design; 3 extra CREATE-X/I2P hours may be used as free electives.",
+              "courses": [
+                { "type": "CATEGORY", "title": "CREATE-X Start-up Lab (CS 2701) and/or I2P (CS 4699-I2P) — at least 3 hrs must be I2P", "hours": 6 },
+                { "type": "COURSE", "code": "LMC 3403", "title": "Technical Communication for CS", "hours": 3 }
+              ]
+            },
+            {
+              "id": "option-5",
+              "title": "Option 5 — CS 4723 + Communication",
+              "hours": 6,
+              "courses": [
+                { "type": "COURSE", "code": "CS 4723", "title": "Junior Design Studio", "hours": 3 },
+                { "type": "COURSE", "code": "LMC 3403", "title": "Technical Communication for CS", "hours": 3 }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "concentration",
+      "title": "Concentration",
+      "section_hours": 31,
+      "notes": "CS 2200 (Computer Systems and Networks) is not required in this thread — unique among CS BS dual-thread programs.",
+      "requirements": [
+        { "type": "COURSE", "code": "CS 2110", "title": "Computer Organization and Programming", "hours": 4, "footnote_refs": ["1"], "min_grade": "C" },
+        {
+          "type": "OR",
+          "hours": 3,
+          "footnote_refs": ["1"],
+          "min_grade": "C",
+          "options": [
+            { "type": "COURSE", "code": "CS 3510", "title": "Design and Analysis of Algorithms", "hours": 3 },
+            { "type": "COURSE", "code": "CS 3511", "title": "Design and Analysis of Algorithms, Honors", "hours": 3 }
+          ]
+        },
+        { "type": "COURSE", "code": "CS 3600", "title": "Introduction to Artificial Intelligence", "hours": 3, "footnote_refs": ["1"], "min_grade": "C" },
+        { "type": "COURSE", "code": "CS 4510", "title": "Automata and Complexity Theory", "hours": 3, "footnote_refs": ["1"], "min_grade": "C" },
+        { "type": "COURSE", "code": "CS 4540", "title": "Advanced Algorithms", "hours": 3, "footnote_refs": ["1"], "min_grade": "C" },
+        { "type": "COURSE", "code": "MATH 3406", "title": "A Second Course in Linear Algebra", "hours": 3, "footnote_refs": ["1"], "min_grade": "C" },
+        {
+          "type": "SELECT_N",
+          "id": "advanced-mathematics",
+          "title": "Advanced Mathematics (select one)",
+          "count": 1,
+          "hours": 3,
+          "footnote_refs": ["1"],
+          "min_grade": "C",
+          "options": [
+            { "type": "COURSE", "code": "MATH 4022", "title": "Introduction to Graph Theory", "hours": 3 },
+            { "type": "COURSE", "code": "MATH 4032", "title": "Combinatorial Analysis", "hours": 3 },
+            { "type": "COURSE", "code": "MATH 4150", "title": "Introduction to Number Theory", "hours": 3 }
+          ]
+        },
+        {
+          "type": "SELECT_N",
+          "id": "embodied-intelligence",
+          "title": "Embodied Intelligence (select one)",
+          "count": 1,
+          "hours": 3,
+          "footnote_refs": ["1"],
+          "min_grade": "C",
+          "notes": "PSYC 3040 requires PSYC 1101 as a prerequisite. PSYC 1101 is highly encouraged as a Social Sciences course (footnote 5).",
+          "options": [
+            { "type": "COURSE", "code": "CS 3630", "title": "Introduction to Perception and Robotics", "hours": 3 },
+            { "type": "COURSE", "code": "CS 3790", "title": "Introduction to Cognitive Science", "hours": 3 },
+            { "type": "COURSE", "code": "PSYC 3040", "title": "Sensation and Perception", "hours": 3 }
+          ]
+        },
+        {
+          "type": "SELECT_N",
+          "id": "approaches-intelligence",
+          "title": "Approaches to Intelligence (select two)",
+          "count": 2,
+          "hours": 6,
+          "footnote_refs": ["1"],
+          "min_grade": "C",
+          "options": [
+            { "type": "COURSE", "code": "CS 4476", "title": "Introduction to Computer Vision", "hours": 3 },
+            { "type": "COURSE", "code": "CS 4635", "title": "Knowledge-Based Artificial Intelligence", "hours": 3 },
+            { "type": "COURSE", "code": "CS 4641", "title": "Machine Learning", "hours": 3 },
+            { "type": "COURSE", "code": "CS 4644", "title": "Deep Learning", "hours": 3 },
+            { "type": "COURSE", "code": "CS 4646", "title": "Machine Learning for Trading", "hours": 3 },
+            { "type": "COURSE", "code": "CS 4649", "title": "Robot Intelligence Planning", "hours": 3 },
+            { "type": "COURSE", "code": "CS 4650", "title": "Natural Language Understanding", "hours": 3 },
+            { "type": "COURSE", "code": "CS 4731", "title": "Game AI", "hours": 3 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other-required",
+      "title": "Other Required Courses",
+      "section_hours": 6,
+      "requirements": [
+        { "type": "COURSE", "code": "MATH 3012", "title": "Applied Combinatorics", "hours": 3 },
+        {
+          "type": "SELECT_N",
+          "id": "prob-stats",
+          "title": "Probability and Statistics (select one)",
+          "count": 1,
+          "hours": 3,
+          "notes": "If selecting ISYE 2027 & ISYE 3030, the pair totals 6 credit hours but satisfies the 3-hr requirement; extra 3 hrs may apply as free electives.",
+          "options": [
+            { "type": "COURSE", "code": "MATH 3215", "title": "Introduction to Probability and Statistics", "hours": 3 },
+            { "type": "COURSE", "code": "MATH 3670", "title": "Probability and Statistics with Applications", "hours": 3 },
+            { "type": "COURSE", "code": "CEE 3770", "title": "Statistics and Applications", "hours": 3 },
+            { "type": "COURSE", "code": "ISYE 3770", "title": "Statistics and Applications", "hours": 3 },
+            {
+              "type": "AND",
+              "hours": 6,
+              "options": [
+                { "type": "COURSE", "code": "ISYE 2027", "title": "Probability with Applications", "hours": 3 },
+                { "type": "COURSE", "code": "ISYE 3030", "title": "Basic Statistical Methods", "hours": 3 }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "free-electives",
+      "title": "Free Electives",
+      "section_hours": 14,
+      "requirements": [
+        {
+          "type": "CATEGORY",
+          "title": "Free Electives",
+          "hours": 14,
+          "notes": "Maximum 6 credit hours may be taken pass-fail. CS 1100 may also be taken pass-fail."
+        }
+      ]
+    }
+  ],
+
+  "footnotes": {
+    "1": "Minimum grade of C required.",
+    "2": "Two of the three lab science courses (8 hrs from TMS and PHYS 2211 from Field of Study) must form a recognized sequence.",
+    "3": "Junior Design Options: (1) LMC 3432 + LMC 3431 + CS 3311 + CS 3312 = 6h; (2) ECE VIP (5h across ≥3 semesters) + LMC 3403 = 8h total, 6h count; (3) Georgia Tech Research Option = 6h; (4) CREATE-X/I2P + LMC 3403 = 9h total, 6h count; (5) CS 4723 + LMC 3403 = 6h. Six credits count toward Major Requirements; overage may be used as free electives.",
+    "4": "Two credit hours of MATH 1554 may count along with MATH 2550 to give Field of Study 18 credit hours.",
+    "5": "PSYC 1101 is highly encouraged as it is a prerequisite for PSYC 3040 (Embodied Intelligence option) and other required courses."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "catalog_year": "2025-2026",
+    "catalog_url": "https://catalog.gatech.edu/programs/computer-science-theory-intelligence-bs/"
+  }
+}

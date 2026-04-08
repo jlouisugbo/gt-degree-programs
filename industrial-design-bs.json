@@ -1,0 +1,333 @@
+{
+  "program_id": "industrial-design-bs",
+  "program_name": "Bachelor of Science in Industrial Design",
+  "program_url": "https://catalog.gatech.edu/programs/industrial-design-bs/",
+  "college": "College of Design",
+  "school": "School of Industrial Design",
+  "degree_type": "BS",
+  "total_hours": 130,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "COURSE",
+          "course": { "code": "CS 1315" }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552" }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "lab-science",
+          "type": "SELECT_HOURS",
+          "name": "Lab Science",
+          "hours_required": 8
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551" }
+        },
+        {
+          "id": "math-1553",
+          "type": "COURSE",
+          "course": { "code": "MATH 1553" }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        { "id": "id-1011", "type": "COURSE", "course": { "code": "ID 1011" }, "min_grade": "C" },
+        { "id": "id-1012", "type": "COURSE", "course": { "code": "ID 1012" }, "min_grade": "C" },
+        { "id": "id-1101", "type": "COURSE", "course": { "code": "ID 1101" }, "min_grade": "C" },
+        { "id": "id-1102", "type": "COURSE", "course": { "code": "ID 1102" }, "min_grade": "C" },
+        { "id": "id-1401", "type": "COURSE", "course": { "code": "ID 1401" }, "min_grade": "C" },
+        { "id": "id-1402", "type": "COURSE", "course": { "code": "ID 1402" }, "min_grade": "C" },
+        { "id": "id-1418", "type": "COURSE", "course": { "code": "ID 1418" }, "min_grade": "C" },
+        { "id": "id-2023", "type": "COURSE", "course": { "code": "ID 2023" }, "min_grade": "C" },
+        { "id": "id-2024", "type": "COURSE", "course": { "code": "ID 2024" }, "min_grade": "C" },
+        { "id": "id-2242", "type": "COURSE", "course": { "code": "ID 2242" }, "min_grade": "C" }
+      ]
+    },
+
+    {
+      "section": "Major Requirements",
+      "section_hours": 46,
+      "notes": "All required Industrial Design courses must be completed with a grade of C or higher. A student may not enter a more advanced studio design course until this requirement is met; students with academic deficiencies may be required to delay studies for one year. Studio design courses must be taken in sequence beginning fall semester.",
+      "requirements": [
+        {
+          "id": "id-1419",
+          "type": "COURSE",
+          "course": { "code": "ID 1419" },
+          "min_grade": "C"
+        },
+        {
+          "id": "id-2101",
+          "type": "COURSE",
+          "course": { "code": "ID 2101" },
+          "min_grade": "C"
+        },
+        {
+          "id": "id-2102",
+          "type": "COURSE",
+          "course": { "code": "ID 2102" },
+          "min_grade": "C"
+        },
+        {
+          "id": "id-2202",
+          "type": "COURSE",
+          "course": { "code": "ID 2202" },
+          "min_grade": "C"
+        },
+        {
+          "id": "id-2320",
+          "type": "COURSE",
+          "course": { "code": "ID 2320" },
+          "min_grade": "C"
+        },
+        {
+          "id": "id-2325",
+          "type": "COURSE",
+          "course": { "code": "ID 2325" },
+          "min_grade": "C"
+        },
+        {
+          "id": "id-2510",
+          "type": "COURSE",
+          "course": { "code": "ID 2510" },
+          "min_grade": "C"
+        },
+        {
+          "id": "id-studio-1",
+          "type": "SELECT_N",
+          "name": "Design Studio 1 — select one",
+          "count": 1,
+          "hours": 4,
+          "min_grade": "C",
+          "notes": ["Must be taken in sequence beginning fall semester. Cannot advance to more advanced studio without C or higher."],
+          "options": [
+            { "type": "COURSE", "course": { "code": "ID 3031" } },
+            { "type": "COURSE", "course": { "code": "ID 3041" } },
+            { "type": "COURSE", "course": { "code": "ID 3051" } }
+          ]
+        },
+        {
+          "id": "id-studio-2",
+          "type": "SELECT_N",
+          "name": "Design Studio 2 — select one",
+          "count": 1,
+          "hours": 4,
+          "min_grade": "C",
+          "notes": ["Must follow completion of Design Studio 1 with C or higher. Must be taken in sequence."],
+          "options": [
+            { "type": "COURSE", "course": { "code": "ID 3032" } },
+            { "type": "COURSE", "course": { "code": "ID 3042" } },
+            { "type": "COURSE", "course": { "code": "ID 3052" } }
+          ]
+        },
+        {
+          "id": "id-3301",
+          "type": "COURSE",
+          "course": { "code": "ID 3301" },
+          "min_grade": "C"
+        },
+        {
+          "id": "id-3302",
+          "type": "COURSE",
+          "course": { "code": "ID 3302" },
+          "min_grade": "C"
+        },
+        {
+          "id": "id-capstone-1",
+          "type": "SELECT_N",
+          "name": "ID Capstone Design Studio 1 — select one",
+          "count": 1,
+          "hours": 4,
+          "min_grade": "C",
+          "notes": ["Capstone studios must be taken in sequence. Must complete prior studio requirements with C or higher."],
+          "options": [
+            { "type": "COURSE", "course": { "code": "ID 4061" } },
+            { "type": "COURSE", "course": { "code": "ID 4071" } },
+            { "type": "COURSE", "course": { "code": "ID 4081" } }
+          ]
+        },
+        {
+          "id": "id-capstone-2",
+          "type": "SELECT_N",
+          "name": "ID Capstone Design Studio 2 — select one",
+          "count": 1,
+          "hours": 4,
+          "min_grade": "C",
+          "notes": ["Must follow Capstone Studio 1 with C or higher."],
+          "options": [
+            { "type": "COURSE", "course": { "code": "ID 4062" } },
+            { "type": "COURSE", "course": { "code": "ID 4072" } },
+            { "type": "COURSE", "course": { "code": "ID 4082" } }
+          ]
+        },
+        {
+          "id": "id-3320",
+          "type": "COURSE",
+          "course": { "code": "ID 3320" },
+          "min_grade": "C"
+        },
+        {
+          "id": "id-4206",
+          "type": "COURSE",
+          "course": { "code": "ID 4206" },
+          "min_grade": "C"
+        }
+      ]
+    },
+
+    {
+      "section": "Departmental Electives",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "departmental-electives",
+          "type": "SELECT_HOURS",
+          "name": "Departmental Electives — Any ID Course",
+          "hours_required": 12,
+          "notes": ["Any ID-prefix course may be applied toward Departmental Electives."]
+        }
+      ]
+    },
+
+    {
+      "section": "Free Electives",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "free-electives",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives",
+          "hours_required": 9,
+          "pass_fail_allowed": true,
+          "notes": ["Pass-fail grading is permitted for Free Electives only."]
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "pass_fail_sections": ["Free Electives"],
+    "notes": [
+      "Pass-fail grading is only permitted for Free Electives. All required Industrial Design courses require a letter grade.",
+      "All required Industrial Design courses must be completed with a grade of C or higher.",
+      "A student may not enter a more advanced studio design course until the C-or-higher requirement is met.",
+      "Students with academic deficiencies in studio courses may be required to delay their studies for one year.",
+      "Studio design courses must be taken in sequence beginning fall semester."
+    ]
+  },
+
+  "conditional_rules": [],
+
+  "footnotes": {},
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/industrial-design-bs/",
+    "catalog_notes": "First College of Design program file. Total hours = 130. Studio courses (Design Studio 1/2 and Capstone Studio 1/2) are select-one groups with strict sequential progression requirement. TMS uses a single 8h Lab Science requirement (not two separate 4h). Departmental Electives = any ID-prefix course (12h)."
+  }
+}

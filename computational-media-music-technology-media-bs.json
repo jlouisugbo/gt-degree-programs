@@ -1,0 +1,451 @@
+{
+  "program_id": "computational-media-music-technology-media-bs",
+  "program_name": "Bachelor of Science in Computational Media - Music Technology",
+  "program_url": "https://catalog.gatech.edu/programs/computational-media-bs/",
+  "college": "College of Computing",
+  "school": "School of Literature, Media, and Communication",
+  "degree_type": "BS",
+  "total_hours": 122,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "OR",
+          "name": "Institutional Priority",
+          "hours": 3,
+          "min_grade": "C",
+          "footnote_refs": ["1"],
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 1301" } },
+            { "type": "COURSE", "course": { "code": "CS 1315" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552" }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 14,
+      "requirements": [
+        {
+          "id": "lab-science",
+          "type": "SELECT_HOURS",
+          "name": "Lab Science",
+          "hours_required": 8,
+          "options": [],
+          "constraints": "Any approved natural sciences lab courses totaling 8 credit hours."
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551" }
+        },
+        {
+          "id": "linear-algebra",
+          "type": "OR",
+          "name": "Linear Algebra",
+          "hours": 4,
+          "footnote_refs": ["4"],
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1554" } },
+            { "type": "COURSE", "course": { "code": "MATH 1564" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 17,
+      "requirements": [
+        {
+          "id": "cs-1331",
+          "type": "COURSE",
+          "course": { "code": "CS 1331" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "cs-1332",
+          "type": "COURSE",
+          "course": { "code": "CS 1332" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "cs-2050",
+          "type": "COURSE",
+          "course": { "code": "CS 2050" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "cs-2340",
+          "type": "COURSE",
+          "course": { "code": "CS 2340" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "lmc-2700",
+          "type": "COURSE",
+          "course": { "code": "LMC 2700" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "math-2550",
+          "type": "COURSE",
+          "course": { "code": "MATH 2550" },
+          "footnote_refs": ["4"]
+        }
+      ]
+    },
+
+    {
+      "section": "Junior Design Options (Capstone)",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "junior-design",
+          "type": "SPECIALIZATION",
+          "name": "Junior Design Options",
+          "hours": 6,
+          "select_count": 1,
+          "min_grade": "C",
+          "footnote_refs": ["1", "3"],
+          "notes": [
+            "Six credits count toward major requirements. Overage hours (from VIP or CREATE-X) may be applied to Free Electives. Students must pick one option and may not change. See advisor for VIP, Research Option, CREATE-X, and MUSI 4705/4706 substitutions."
+          ],
+          "tracks": [
+            {
+              "name": "Option 1 - Traditional Junior Design",
+              "requirements": [
+                {
+                  "type": "AND",
+                  "children": [
+                    { "type": "COURSE", "course": { "code": "LMC 3432" } },
+                    { "type": "COURSE", "course": { "code": "LMC 3431" } },
+                    { "type": "COURSE", "course": { "code": "CS 3311" } },
+                    { "type": "COURSE", "course": { "code": "CS 3312" } }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Option 2 - VIP (ECE VIP + LMC 3403)",
+              "requirements": [
+                {
+                  "type": "AND",
+                  "notes": [
+                    "Complete at least 3 semesters of ECE VIP (VIP 1+2+3, total 5 credit hours) + LMC 3403 (3 hrs) = 8 hrs total. Six hours count toward Junior Design; 2 hrs VIP overage go to Free Electives."
+                  ],
+                  "children": [
+                    { "type": "COURSE", "course": { "code": "LMC 3403" } }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Option 3 - Georgia Tech Research Option",
+              "requirements": [
+                {
+                  "type": "CATEGORY",
+                  "category_code": "RESEARCH_OPTION",
+                  "category_name": "Georgia Tech Research Option",
+                  "hours_required": 0
+                }
+              ]
+            },
+            {
+              "name": "Option 4 - CREATE-X (I2P)",
+              "requirements": [
+                {
+                  "type": "AND",
+                  "notes": [
+                    "At least 6 hours of CREATE-X Start-up Lab + I2P (3 hrs must be I2P) + LMC 3403 (3 hrs) = 9 hrs total. 6 hrs count for Junior Design; extra 3 hrs go to Free Electives.",
+                    "Path A: CS 2701 (3 hrs) + CS 4699-I2P (3 hrs) + LMC 3403 (3 hrs) = 9 hrs.",
+                    "Path B: CS 4699-I2P (6 hrs) + LMC 3403 (3 hrs) = 9 hrs."
+                  ],
+                  "children": [
+                    { "type": "COURSE", "course": { "code": "LMC 3403" } },
+                    { "type": "COURSE", "course": { "code": "CS 4699" } }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Option 5 - CS 4723 + LMC 3403",
+              "requirements": [
+                {
+                  "type": "AND",
+                  "children": [
+                    { "type": "COURSE", "course": { "code": "CS 4723" } },
+                    { "type": "COURSE", "course": { "code": "LMC 3403" } }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Option 6 - MUSI 4705 / MUSI 4706 (Music Capstone)",
+              "requirements": [
+                {
+                  "type": "AND",
+                  "notes": [
+                    "Music Technology-specific capstone option. Requires advisor approval. MUSI 4705 and/or MUSI 4706 may substitute for Junior Design for Music Technology students."
+                  ],
+                  "children": [
+                    { "type": "COURSE", "course": { "code": "MUSI 4705" } },
+                    { "type": "COURSE", "course": { "code": "MUSI 4706" } }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Media Requirements",
+      "section_hours": 16,
+      "requirements": [
+        {
+          "id": "cs-2261",
+          "type": "COURSE",
+          "course": { "code": "CS 2261" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "computing-ethics",
+          "type": "OR",
+          "name": "Computing, Society, and Professionalism",
+          "hours": 3,
+          "min_grade": "C",
+          "footnote_refs": ["1"],
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 4001" } },
+            { "type": "COURSE", "course": { "code": "CS 3001" } },
+            { "type": "COURSE", "course": { "code": "CS 4726" } },
+            { "type": "COURSE", "course": { "code": "SLS 3110" } }
+          ]
+        },
+        {
+          "id": "media-technology",
+          "type": "SELECT_N",
+          "name": "Media Technology",
+          "count": 3,
+          "hours": 9,
+          "min_grade": "C",
+          "footnote_refs": ["1"],
+          "options": [
+            { "type": "COURSE", "course": { "code": "CS 3451" } },
+            { "type": "COURSE", "course": { "code": "CS 4455" } },
+            { "type": "COURSE", "course": { "code": "CS 4460" } },
+            { "type": "COURSE", "course": { "code": "CS 4464" } },
+            { "type": "COURSE", "course": { "code": "CS 4475" } },
+            { "type": "COURSE", "course": { "code": "CS 4480" } },
+            { "type": "COURSE", "course": { "code": "CS 4488" } },
+            { "type": "COURSE", "course": { "code": "CS 4496" } },
+            { "type": "COURSE", "course": { "code": "CS 4590" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Music Technology Requirements",
+      "section_hours": 28,
+      "requirements": [
+        {
+          "id": "musi-2010",
+          "type": "COURSE",
+          "course": { "code": "MUSI 2010" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "musi-2011",
+          "type": "COURSE",
+          "course": { "code": "MUSI 2011" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "musi-2525",
+          "type": "COURSE",
+          "course": { "code": "MUSI 2525" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "musi-2526",
+          "type": "COURSE",
+          "course": { "code": "MUSI 2526" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "musi-3770",
+          "type": "COURSE",
+          "course": { "code": "MUSI 3770" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "music-thread-electives",
+          "type": "SELECT_HOURS",
+          "name": "Music Thread Electives",
+          "hours_required": 12,
+          "min_grade": "C",
+          "footnote_refs": ["1", "5"],
+          "notes": [
+            "Maximum 4 credit hours of Ensemble courses may count toward these 12 elective hours."
+          ],
+          "options": [
+            { "type": "COURSE", "course": { "code": "MUSI 4450" } },
+            { "type": "COURSE", "course": { "code": "MUSI 4456" } },
+            { "type": "COURSE", "course": { "code": "MUSI 4457" } },
+            { "type": "COURSE", "course": { "code": "MUSI 4458" } },
+            { "type": "COURSE", "course": { "code": "MUSI 4459" } },
+            { "type": "COURSE", "course": { "code": "MUSI 4630" } },
+            { "type": "COURSE", "course": { "code": "MUSI 4650" } },
+            { "type": "COURSE", "course": { "code": "MUSI 4670" } },
+            { "type": "COURSE", "course": { "code": "MUSI 4677" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Free Electives",
+      "section_hours": 8,
+      "requirements": [
+        {
+          "id": "free-electives",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives",
+          "hours_required": 8,
+          "pass_fail_allowed": true,
+          "options": [],
+          "constraints": {
+            "notes": "Pass-fail grading is allowed for Free Electives."
+          }
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "excluded_courses": []
+  },
+
+  "conditional_rules": [],
+
+  "footnotes": {
+    "1": "Minimum grade of C required.",
+    "3": "Junior Design options (student must pick one and may not change): Option 1 — LMC 3432, LMC 3431, CS 3311, CS 3312. Option 2 — ECE VIP (min. 3 semesters, 5 credit hours total) + LMC 3403; 6 hours count toward Junior Design, 2 hrs VIP overage to Free Electives. Option 3 — Satisfy the Georgia Tech Research Option. Option 4 — CREATE-X: at least 6 hours of CREATE-X (including I2P) + LMC 3403 (3 hrs) = 9 hrs; extra 3 hrs go to Free Electives. Option 5 — CS 4723 (3 hrs) + LMC 3403 (3 hrs) = 6 hrs. Option 6 — MUSI 4705/MUSI 4706 (music-specific capstone; advisor approval required).",
+    "4": "Two credit hours of MATH 1554 may count along with MATH 2550 to give Field of Study 18 credit hours. MATH 1554 is a 4-credit course; 2 of those hours may also be credited toward Field of Study when combined with MATH 2550.",
+    "5": "Maximum 4 credit hours of Ensemble courses may count toward Music Thread Electives."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/computational-media-bs/"
+  }
+}

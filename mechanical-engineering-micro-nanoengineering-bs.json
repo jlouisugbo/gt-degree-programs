@@ -1,0 +1,400 @@
+{
+  "program_id": "mechanical-engineering-micro-nanoengineering-bs",
+  "program_name": "Bachelor of Science in Mechanical Engineering - Micro- and Nanoengineering",
+  "program_url": "https://catalog.gatech.edu/programs/mechanical-engineering-micro-nanoengineering-bs/",
+  "college": "College of Engineering",
+  "school": "George W. Woodruff School of Mechanical Engineering",
+  "degree_type": "BS",
+  "total_hours": 129,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "COURSE",
+          "course": { "code": "CS 1371" }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552" },
+          "min_grade": "C"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 12,
+      "requirements": [
+        {
+          "id": "phys-2211",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2211" },
+          "min_grade": "C"
+        },
+        {
+          "id": "phys-2212",
+          "type": "COURSE",
+          "course": { "code": "PHYS 2212" }
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551" },
+          "min_grade": "C"
+        },
+        {
+          "id": "math-1553",
+          "type": "OR",
+          "name": "Linear Algebra",
+          "hours": 2,
+          "min_grade": "C",
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1553" } },
+            { "type": "COURSE", "course": { "code": "MATH 1554" } },
+            { "type": "COURSE", "course": { "code": "MATH 1564" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "chem-1310",
+          "type": "OR",
+          "name": "General Chemistry",
+          "hours": 4,
+          "notes": ["CHEM 1211K may substitute for CHEM 1310. CHEM 1211K and CHEM 1212K are recommended for pre-health students."],
+          "children": [
+            { "type": "COURSE", "course": { "code": "CHEM 1310" } },
+            { "type": "COURSE", "course": { "code": "CHEM 1211K" } }
+          ]
+        },
+        {
+          "id": "me-1670",
+          "type": "COURSE",
+          "course": { "code": "ME 1670" }
+        },
+        {
+          "id": "math-2551",
+          "type": "COURSE",
+          "course": { "code": "MATH 2551" },
+          "min_grade": "C"
+        },
+        {
+          "id": "math-2552",
+          "type": "COURSE",
+          "course": { "code": "MATH 2552" },
+          "min_grade": "C"
+        },
+        {
+          "id": "mse-2001",
+          "type": "COURSE",
+          "course": { "code": "MSE 2001" }
+        }
+      ]
+    },
+
+    {
+      "section": "Major Requirements",
+      "section_hours": 38,
+      "notes": "Student must earn a 2.0 GPA within Major Requirements and MSE 2001, ECE 3710, ECE 3741, and ISYE 3025. If a course is repeated, only the latest grade is included in the calculation of the Major Requirements GPA. Note: footnote 7 lists an Economics Requirement (ECON 2100, 2101, 2105, or 2106) but it does not appear in the catalog's Major Requirements course list for this program; consult your academic advisor.",
+      "requirements": [
+        {
+          "id": "ethics",
+          "type": "CATEGORY",
+          "category_code": "ETHICS",
+          "category_name": "Ethics Requirement",
+          "hours_required": 0,
+          "cross_fulfills": "Core IMPACTS - Arts, Humanities, and Ethics",
+          "pass_fail_allowed": true,
+          "notes": ["One ethics course must be completed during the program. The ethics course may count toward the HUM Core IMPACTS requirement. Pass-fail is permitted for this overlay only."]
+        },
+        {
+          "id": "coe-2001",
+          "type": "COURSE",
+          "course": { "code": "COE 2001" },
+          "min_grade": "C"
+        },
+        {
+          "id": "me-2016",
+          "type": "COURSE",
+          "course": { "code": "ME 2016" }
+        },
+        {
+          "id": "me-2110",
+          "type": "COURSE",
+          "course": { "code": "ME 2110" }
+        },
+        {
+          "id": "me-2202",
+          "type": "COURSE",
+          "course": { "code": "ME 2202" }
+        },
+        {
+          "id": "me-3017",
+          "type": "COURSE",
+          "course": { "code": "ME 3017" }
+        },
+        {
+          "id": "me-3057",
+          "type": "COURSE",
+          "course": { "code": "ME 3057" }
+        },
+        {
+          "id": "me-3058",
+          "type": "COURSE",
+          "course": { "code": "ME 3058" }
+        },
+        {
+          "id": "me-3322",
+          "type": "COURSE",
+          "course": { "code": "ME 3322" }
+        },
+        {
+          "id": "me-3340",
+          "type": "COURSE",
+          "course": { "code": "ME 3340" }
+        },
+        {
+          "id": "me-3345",
+          "type": "COURSE",
+          "course": { "code": "ME 3345" }
+        },
+        {
+          "id": "coe-3001",
+          "type": "COURSE",
+          "course": { "code": "COE 3001" }
+        },
+        {
+          "id": "me-3210",
+          "type": "COURSE",
+          "course": { "code": "ME 3210" }
+        },
+        {
+          "id": "me-4182",
+          "type": "OR",
+          "name": "Capstone Design",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "ME 4182" } },
+            { "type": "COURSE", "course": { "code": "ME 4723" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Other Engineering Requirements",
+      "section_hours": 7,
+      "requirements": [
+        {
+          "id": "ece-3710",
+          "type": "COURSE",
+          "course": { "code": "ECE 3710" }
+        },
+        {
+          "id": "ece-3741",
+          "type": "COURSE",
+          "course": { "code": "ECE 3741" }
+        },
+        {
+          "id": "isye-3025",
+          "type": "COURSE",
+          "course": { "code": "ISYE 3025" }
+        },
+        {
+          "id": "prob-stats",
+          "type": "OR",
+          "name": "Probability and Statistics",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 3670" } },
+            { "type": "COURSE", "course": { "code": "ECE 3077" } },
+            { "type": "COURSE", "course": { "code": "ISYE 3770" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Micro- and Nanoengineering Concentration",
+      "section_hours": 15,
+      "requirements": [
+        {
+          "id": "me-4315",
+          "type": "COURSE",
+          "course": { "code": "ME 4315" },
+          "notes": ["ME 4315 is a required concentration course. It is a 3000-level ME course but may not satisfy the ≥3h ME 3000+ elective sub-requirement (footnote 3), which specifies Concentration Electives or Free Electives. Consult your academic advisor."]
+        },
+        {
+          "id": "conc-select",
+          "type": "SELECT_N",
+          "name": "Micro- and Nanoengineering Concentration Electives — select 4 courses (12 credits)",
+          "count": 4,
+          "hours": 12,
+          "notes": [
+            "ME 4699 must be on an approved topic in MEMs or Nano research.",
+            "ME 4766 is the only ME-prefix course in this pool and counts toward the ≥3h ME 3000+ elective requirement (footnote 3). All other pool courses are from other departments.",
+            "ME 4699 does not count toward the ≥3h ME 3000+ elective requirement (footnote 3).",
+            "At least 3 credit hours across Concentration Electives and Free Electives combined must be a 3000-level or higher ME course (ME 3141, 3700, 3720, 3743, 3744, 4699, 4741, 4742, 4753, 4903 excluded)."
+          ],
+          "options": [
+            { "type": "COURSE", "course": { "code": "CHBE 4020" } },
+            { "type": "COURSE", "course": { "code": "CHBE 4050" } },
+            { "type": "COURSE", "course": { "code": "CHEM 3412" } },
+            { "type": "COURSE", "course": { "code": "ME 4699" } },
+            { "type": "COURSE", "course": { "code": "ME 4766" } },
+            { "type": "COURSE", "course": { "code": "MSE 4325" } },
+            { "type": "COURSE", "course": { "code": "MSE 4330" } },
+            { "type": "COURSE", "course": { "code": "MSE 4335" } },
+            { "type": "COURSE", "course": { "code": "PHYS 4262" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Free Electives",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "free-electives",
+          "type": "SELECT_HOURS",
+          "name": "Free Electives",
+          "hours_required": 6,
+          "pass_fail_allowed": false,
+          "notes": [
+            "Cannot include CEE 2040, PHYS 2802, PHYS 2XXX (AP Credit), or MGT 2250.",
+            "VIP courses (ECE 2811, ECE 38X1, ECE 48X1): maximum 6 credit hours toward BSME.",
+            "Undergraduate research and special problems (2699, 4699, 4903 from any department): maximum 6 credit hours toward BSME.",
+            "Combined VIP and undergraduate research courses may not exceed 9 credit hours toward the BSME degree.",
+            "At least 3 credit hours across Concentration Electives and Free Electives combined must be a 3000-level or higher ME course (ME 3141, 3700, 3720, 3743, 3744, 4699, 4741, 4742, 4753, 4903 excluded)."
+          ]
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "pass_fail_sections": [],
+    "notes": [
+      "No pass-fail courses are allowed except for the Ethics overlay requirement.",
+      "Student must earn a 2.0 GPA within Major Requirements and MSE 2001, ECE 3710, ECE 3741, and ISYE 3025. If a course is repeated, only the latest grade is included in the GPA calculation.",
+      "Footnote 7 references an Economics Requirement (ECON 2100, 2101, 2105, or 2106 may count toward SS), but it is not explicitly listed in the Major Requirements course list for this program. Consult your academic advisor.",
+      "CHEM 1211K may substitute for CHEM 1310 in Field of Study.",
+      "At least 3 credit hours across Micro- and Nanoengineering Concentration Electives and Free Electives combined must be a 3000-level or higher ME course; ME 3141, 3700, 3720, 3743, 3744, 4699, 4741, 4742, 4753, and 4903 are excluded. ME 4766 is the primary concentration option satisfying this requirement.",
+      "Free Electives: CEE 2040, PHYS 2802, PHYS 2XXX (AP Credit), and MGT 2250 are excluded. VIP courses capped at 6h; undergraduate research/special problems capped at 6h; combined cap 9h toward BSME."
+    ]
+  },
+
+  "conditional_rules": [],
+
+  "footnotes": {
+    "1": "Students must complete one ethics course during their program. The ethics course satisfies the Ethics overlay and may count toward the HUM Core IMPACTS requirement. Pass-fail is permitted for the ethics overlay only.",
+    "2": "Minimum grade of C required for: MATH 1552, PHYS 2211, MATH 1551, MATH 1553 (or substitute), MATH 2551, MATH 2552, COE 2001.",
+    "3": "At least 3 credit hours in either the Concentration Electives or Free Electives must be a 3000-level or higher ME course. ME 3141, ME 3700, ME 3720, ME 3743, ME 3744, ME 4699, ME 4741, ME 4742, ME 4753, and ME 4903 are not allowed toward this requirement.",
+    "4": "Free Electives exclude CEE 2040, PHYS 2802, PHYS 2XXX (AP Credit), and MGT 2250.",
+    "5": "VIP courses (ECE 2811, ECE 38X1, ECE 48X1): maximum 6 credit hours toward BSME. Undergraduate research and special problems (2699, 4699, 4903, any department): maximum 6 credit hours. Combined cap: 9 credit hours toward BSME.",
+    "6": "CHEM 1211K can substitute for CHEM 1310. CHEM 1211K and CHEM 1212K are recommended for pre-health students.",
+    "7": "Economics Requirement (footnote present but not listed in Major Requirements course list for this program): Students must complete one course from ECON 2100, ECON 2101, ECON 2105, or ECON 2106. These courses may also be applied toward Core IMPACTS Social Science credit hours. Consult your academic advisor."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/mechanical-engineering-micro-nanoengineering-bs/",
+    "catalog_notes": "Fourth ME program file. Micro- and Nanoengineering concentration. Notable: Economics Requirement (footnote 7) is listed in footnotes but NOT in the Major Requirements course list — possible catalog omission; not modeled as a Major Req node. Major Req = 38h (Ethics 0h + 13 courses). Concentration = ME 4315 required (3h) + SELECT_N count=4 from 9-course cross-departmental pool (CHBE, CHEM, ME, MSE, PHYS). ME 4766 is the only ME-prefix course in the pool and is the primary way to satisfy the ≥3h ME 3000+ elective constraint. Free Electives = 6h single bucket. VIP course codes updated to ECE 2811/38X1/48X1 per footnote 5 (more specific than Automotive)."
+  }
+}

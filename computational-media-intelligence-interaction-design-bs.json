@@ -1,0 +1,448 @@
+{
+  "program_id": "computational-media-intelligence-interaction-design-bs",
+  "program_name": "Bachelor of Science in Computational Media - Intelligence-Interaction Design",
+  "program_url": "https://catalog.gatech.edu/programs/computational-media-intelligence-interaction-design-bs/",
+  "college": "Ivan Allen College of Liberal Arts",
+  "school": "School of Literature, Media, and Communication",
+  "degree_type": "BS",
+  "total_hours": 122,
+  "catalog_year": "2025-2026",
+
+  "requirements": [
+    {
+      "section": "Wellness Requirement",
+      "section_hours": 2,
+      "requirements": [
+        {
+          "id": "wellness",
+          "type": "OR",
+          "name": "Wellness",
+          "hours": 2,
+          "children": [
+            { "type": "COURSE", "course": { "code": "APPH 1040" } },
+            { "type": "COURSE", "course": { "code": "APPH 1050" } },
+            { "type": "COURSE", "course": { "code": "APPH 1060" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Institutional Priority",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "institutional-priority",
+          "type": "OR",
+          "name": "Institutional Priority",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 1301" } },
+            { "type": "COURSE", "course": { "code": "CS 1315" } }
+          ],
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Mathematics and Quantitative Skills",
+      "section_hours": 4,
+      "requirements": [
+        {
+          "id": "math-quant",
+          "type": "COURSE",
+          "course": { "code": "MATH 1552" }
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Political Science and U.S. History",
+      "section_hours": 3,
+      "requirements": [
+        {
+          "id": "poli-sci-history",
+          "type": "OR",
+          "name": "Political Science and U.S. History",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "HIST 2111" } },
+            { "type": "COURSE", "course": { "code": "HIST 2112" } },
+            { "type": "COURSE", "course": { "code": "INTA 1200" } },
+            { "type": "COURSE", "course": { "code": "POL 1101" } },
+            { "type": "COURSE", "course": { "code": "PUBP 3000" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Arts, Humanities, and Ethics",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "humanities",
+          "type": "CATEGORY",
+          "category_code": "HUM",
+          "category_name": "Arts, Humanities, and Ethics",
+          "hours_required": 6,
+          "category_url": "https://catalog.gatech.edu/academics/undergraduate/core-curriculum/core-area-c/"
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Communicating in Writing",
+      "section_hours": 6,
+      "requirements": [
+        { "id": "engl-1101", "type": "COURSE", "course": { "code": "ENGL 1101" } },
+        { "id": "engl-1102", "type": "COURSE", "course": { "code": "ENGL 1102" } }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Technology, Mathematics, and Sciences",
+      "section_hours": 14,
+      "requirements": [
+        {
+          "id": "lab-science",
+          "type": "SELECT_HOURS",
+          "name": "Lab Sciences",
+          "hours_required": 8,
+          "options": []
+        },
+        {
+          "id": "math-1551",
+          "type": "COURSE",
+          "course": { "code": "MATH 1551" }
+        },
+        {
+          "id": "linear-algebra",
+          "type": "OR",
+          "name": "Linear Algebra",
+          "hours": 4,
+          "children": [
+            { "type": "COURSE", "course": { "code": "MATH 1554" } },
+            { "type": "COURSE", "course": { "code": "MATH 1564" } }
+          ],
+          "footnote_refs": ["3"]
+        }
+      ]
+    },
+
+    {
+      "section": "Core IMPACTS - Social Sciences",
+      "section_hours": 9,
+      "requirements": [
+        {
+          "id": "social-sciences",
+          "type": "CATEGORY",
+          "category_code": "SS",
+          "category_name": "Social Sciences",
+          "hours_required": 9,
+          "notes": ["PSYC 1101 is not required but strongly recommended as a prerequisite for upper-level major courses; see footnote 4."],
+          "footnote_refs": ["4"]
+        }
+      ]
+    },
+
+    {
+      "section": "Field of Study",
+      "section_hours": 17,
+      "requirements": [
+        {
+          "id": "cs-1331",
+          "type": "COURSE",
+          "course": { "code": "CS 1331" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "cs-1332",
+          "type": "COURSE",
+          "course": { "code": "CS 1332" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "cs-2050",
+          "type": "COURSE",
+          "course": { "code": "CS 2050" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "cs-2340",
+          "type": "COURSE",
+          "course": { "code": "CS 2340" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "lmc-2700",
+          "type": "COURSE",
+          "course": { "code": "LMC 2700" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "math-2550",
+          "type": "COURSE",
+          "course": { "code": "MATH 2550" },
+          "footnote_refs": ["3"]
+        }
+      ]
+    },
+
+    {
+      "section": "Major Requirement",
+      "section_hours": 7,
+      "requirements": [
+        {
+          "id": "cs-2110",
+          "type": "COURSE",
+          "course": { "code": "CS 2110" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "computing-society",
+          "type": "OR",
+          "name": "Computing, Society, and Professionalism",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 4001" } },
+            { "type": "COURSE", "course": { "code": "CS 3001" } },
+            { "type": "COURSE", "course": { "code": "CS 4726" } },
+            { "type": "COURSE", "course": { "code": "SLS 3110" } }
+          ]
+        }
+      ]
+    },
+
+    {
+      "section": "Junior Design Options (Capstone)",
+      "section_hours": 6,
+      "requirements": [
+        {
+          "id": "junior-design",
+          "type": "SPECIALIZATION",
+          "name": "Junior Design Options (Capstone)",
+          "hours": 6,
+          "min_grade": "C",
+          "select_count": 1,
+          "tracks": [
+            {
+              "name": "Option 1 - Traditional Junior Design",
+              "requirements": [
+                {
+                  "type": "AND",
+                  "children": [
+                    { "type": "COURSE", "course": { "code": "LMC 3432" } },
+                    { "type": "COURSE", "course": { "code": "LMC 3431" } },
+                    { "type": "COURSE", "course": { "code": "CS 3311" } },
+                    { "type": "COURSE", "course": { "code": "CS 3312" } }
+                  ]
+                }
+              ],
+              "notes": ["Catalog text for this option was garbled in the source; four courses (LMC 3432, LMC 3431, CS 3311, CS 3312) are listed but exact credit allocation toward the 6-hr requirement is unverified. See advisor."]
+            },
+            {
+              "name": "Option 2 - VIP",
+              "requirements": [],
+              "notes": [
+                "Complete 3 semesters of ECE VIP courses (5 credit hours total: VIP 1 + VIP 2 + VIP 3) plus LMC 3403 (3 hours) = 8 total hours. Only 6 hours count toward this requirement; 2 excess hours may be used as free electives.",
+                "Students must complete at least three semesters of VIP."
+              ]
+            },
+            {
+              "name": "Option 3 - Research Option",
+              "requirements": [
+                {
+                  "type": "CATEGORY",
+                  "category_code": "RESEARCH_OPTION",
+                  "category_name": "Georgia Tech Research Option",
+                  "hours_required": 0
+                }
+              ]
+            },
+            {
+              "name": "Option 4 - CREATE-X",
+              "requirements": [
+                {
+                  "type": "AND",
+                  "children": [
+                    { "type": "COURSE", "course": { "code": "LMC 3403" } }
+                  ]
+                }
+              ],
+              "notes": [
+                "Take at least 6 hours of CREATE-X (Start-up Lab and Idea to Prototype), with at least 3 hours being CS 4699-I2P (Idea 2 Prototype). Path A: CS 2701 (3 hrs) + CS 4699-I2P (3 hrs) + LMC 3403 (3 hrs) = 9 hrs. Path B: CS 4699-I2P (6 hrs) + LMC 3403 (3 hrs) = 9 hrs.",
+                "Only 6 hours count toward Junior Design; the extra 3 hours may be used as free electives."
+              ]
+            },
+            {
+              "name": "Option 5 - CS 4723 + LMC 3403",
+              "requirements": [
+                {
+                  "type": "AND",
+                  "children": [
+                    { "type": "COURSE", "course": { "code": "CS 4723" } },
+                    { "type": "COURSE", "course": { "code": "LMC 3403" } }
+                  ]
+                }
+              ]
+            }
+          ],
+          "footnote_refs": ["1", "2"]
+        }
+      ]
+    },
+
+    {
+      "section": "Intelligence Requirements",
+      "section_hours": 18,
+      "requirements": [
+        {
+          "id": "cs-3510",
+          "type": "COURSE",
+          "course": { "code": "CS 3510" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "cs-3600",
+          "type": "COURSE",
+          "course": { "code": "CS 3600" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "embodied-intelligence",
+          "type": "OR",
+          "name": "Embodied Intelligence",
+          "hours": 3,
+          "children": [
+            { "type": "COURSE", "course": { "code": "CS 3630" } },
+            { "type": "COURSE", "course": { "code": "CS 3790" } },
+            { "type": "COURSE", "course": { "code": "PSYC 3040" } }
+          ],
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "approaches-to-intelligence",
+          "type": "SELECT_N",
+          "name": "Approaches to Intelligence",
+          "count": 3,
+          "hours": 9,
+          "options": [
+            { "type": "COURSE", "course": { "code": "CS 4476" } },
+            { "type": "COURSE", "course": { "code": "CS 4510" } },
+            { "type": "COURSE", "course": { "code": "CS 4635" } },
+            { "type": "COURSE", "course": { "code": "CS 4641" } },
+            { "type": "COURSE", "course": { "code": "CS 4649" } },
+            { "type": "COURSE", "course": { "code": "CS 4650" } },
+            { "type": "COURSE", "course": { "code": "CS 4731" } }
+          ],
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        }
+      ]
+    },
+
+    {
+      "section": "Interaction Design Requirements",
+      "section_hours": 27,
+      "requirements": [
+        {
+          "id": "lmc-3710",
+          "type": "COURSE",
+          "course": { "code": "LMC 3710" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "lmc-4813",
+          "type": "COURSE",
+          "course": { "code": "LMC 4813" },
+          "min_grade": "C",
+          "footnote_refs": ["1"]
+        },
+        {
+          "id": "design-course",
+          "type": "SELECT_N",
+          "name": "Design Course",
+          "count": 1,
+          "hours": 3,
+          "options": [
+            { "type": "COURSE", "course": { "code": "LMC 2720" } },
+            { "type": "COURSE", "course": { "code": "LMC 3705" } },
+            { "type": "COURSE", "course": { "code": "LMC 4730" } }
+          ],
+          "min_grade": "C",
+          "footnote_refs": ["1", "5"]
+        },
+        {
+          "id": "design-culture-courses",
+          "type": "SELECT_N",
+          "name": "Design and Culture Courses",
+          "count": 3,
+          "hours": 9,
+          "options": [
+            { "type": "COURSE", "course": { "code": "LMC 2730" } },
+            { "type": "COURSE", "course": { "code": "LMC 3206" } },
+            { "type": "COURSE", "course": { "code": "LMC 3314" } },
+            { "type": "COURSE", "course": { "code": "LMC 3705" } },
+            { "type": "COURSE", "course": { "code": "LMC 4730" } }
+          ],
+          "min_grade": "C",
+          "footnote_refs": ["1", "5"]
+        },
+        {
+          "id": "cm-media-courses",
+          "type": "SELECT_N",
+          "name": "CM or Media Courses",
+          "count": 3,
+          "hours": 9,
+          "options": [
+            { "type": "COURSE", "course": { "code": "LMC 2400" } },
+            { "type": "COURSE", "course": { "code": "LMC 2500" } },
+            { "type": "COURSE", "course": { "code": "LMC 3206" } },
+            { "type": "COURSE", "course": { "code": "LMC 3314" } },
+            { "type": "COURSE", "course": { "code": "LMC 3406" } },
+            { "type": "COURSE", "course": { "code": "LMC 3402" } }
+          ],
+          "constraints": "Any course from LMC 27XX, LMC 37XX, LMC 47XX, or LMC 325X also qualifies. LMC courses cannot be double-counted across Interaction Design thread areas.",
+          "min_grade": "C",
+          "footnote_refs": ["1", "5"]
+        }
+      ]
+    }
+  ],
+
+  "global_constraints": {
+    "max_hours_pass_fail": 0,
+    "excluded_courses": [],
+    "notes": "Pass/fail is permitted only for excess Junior Design credits used as free electives (maximum 2-3 hours depending on option chosen). No free elective section exists in this program."
+  },
+
+  "conditional_rules": [],
+
+  "footnotes": {
+    "1": "Minimum grade of C required.",
+    "2": "Junior Design Options: students must pick one option and may not change. Option 1: LMC 3432 + LMC 3431 + CS 3311 + CS 3312 (source text garbled — verify with advisor). Option 2: 3 semesters of ECE VIP (5 hrs) + LMC 3403 (3 hrs) = 8 hrs, 6 count toward degree. Option 3: Georgia Tech Research Option. Option 4: CREATE-X (6 hrs of Start-up Lab/I2P + LMC 3403) = 9 hrs, 6 count toward degree. Option 5: CS 4723 (3 hrs) + LMC 3403 (3 hrs) = 6 hrs.",
+    "3": "Two credits of MATH 1554 may count along with MATH 2550 toward Field of Study credit hours.",
+    "4": "PSYC 1101 is not required but strongly recommended as a prerequisite for many upper-level major course requirements.",
+    "5": "LMC courses cannot count in two Interaction Design thread areas at the same time. There is no double counting."
+  },
+
+  "metadata": {
+    "last_updated": "2026-02-23",
+    "version": "1.0.0",
+    "scraped_from": "https://catalog.gatech.edu/programs/computational-media-intelligence-interaction-design-bs/",
+    "notes": "Tech/Math/Sci is 14 hrs (not the standard 12) because this program requires MATH 1554 (4 hrs), not MATH 1553 (2 hrs). Field of Study is 17 hrs because MATH 2550 is 2 hrs (not MATH 2551 at 4 hrs). Footnote 3 references 'Field of Study 18 credit hours' when MATH 1554 overflow is applied — see updates.md for the accounting ambiguity."
+  }
+}
